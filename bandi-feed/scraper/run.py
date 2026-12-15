@@ -14,7 +14,12 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
 AN = CFG["analysis"]
 ITEMS_F, SEEN_F = ROOT / "data" / "items.json", ROOT / "data" / "seen.json"
-PRIMARY = [k.lower() for k in CFG["keywords"]["primary"]]
+def pat(t):
+    t = t.lower()
+    return r"\b" + re.escape(t) + (r"\b" if len(t) <= 4 else "")
+
+
+PRIMARY = [(pat(k), k) for k in CFG["keywords"]["primary"]]
 SECOND = [k.lower() for k in CFG["keywords"]["secondary"]]
 TODAY = dt.date.today().isoformat()
 FIELDS = ("ente", "tipo", "destinatari", "scadenza", "importo", "sintesi", "rilevanza", "perche")
@@ -29,21 +34,62 @@ def get(url):
     return r
 
 
+CUR = {"second": True}      # impostato per ogni fonte (richiedi_secondaria)
+MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
+
+
 def find_snippet(text, width=300):
-    """(estratto, parola) se una parola primary ha una secondary vicina."""
+    """(estratto, parola) se una parola primary c'è (e, se richiesto, ha una secondary vicina)."""
     low = text.lower()
-    for k in PRIMARY:
-        for m in re.finditer(re.escape(k), low):
+    for p, k in PRIMARY:
+        for m in re.finditer(p, low):
             a, b = max(0, m.start() - width), min(len(text), m.end() + width)
-            if any(s in low[a:b] for s in SECOND):
+            if not CUR["second"] or any(s in low[a:b] for s in SECOND):
                 return " ".join(text[a:b].split()), k
     return None
 
 
+def page_date(soup, text):
+    """Data di pubblicazione da meta, <time> o prima data nel testo; None se non trovata."""
+    for tag in (soup.find("meta", attrs={"property": "article:published_time"}),
+                soup.find("time", attrs={"datetime": True})):
+        v = (tag.get("content") or tag.get("datetime")) if tag else None
+        if v and re.match(r"20\d\d-\d\d-\d\d", v) and v[:10] <= TODAY:
+            return v[:10]
+    head = text[:3000].lower()
+    m = re.search(r"\b(\d{1,2})[/.](\d{1,2})[/.](20\d\d)\b", head)
+    if m:
+        d, mo, y = map(int, m.groups())
+    else:
+        m = re.search(r"\b(\d{1,2}) (" + "|".join(MESI) + r") (20\d\d)\b", head)
+        if not m:
+            return None
+        d, mo, y = int(m.group(1)), MESI[m.group(2)], int(m.group(3))
+    try:
+        iso = dt.date(y, mo, d).isoformat()
+    except ValueError:
+        return None
+    return iso if iso <= TODAY else None
+
+
+def score(it):
+    """Punteggio di priorità dai termini configurati (doppio se nel titolo)."""
+    text = " ".join(str(it.get(k) or "") for k in ("title", "sintesi", "snippet", "perche")).lower()
+    title = str(it.get("title") or "").lower()
+    pts, found = 0, []
+    for g in CFG["priority"]:
+        for t in g["termini"]:
+            if re.search(pat(t), text):
+                found.append(t)
+                pts += g["peso"] * (2 if re.search(pat(t), title) else 1)
+    it["termini"], it["punteggio"] = found[:8], pts
+    it["priorita"] = "alta" if pts >= 8 else "media" if pts >= 4 else "bassa"
+
+
 def to_items(source, url, date, text, title):
     """Schede per un testo: con Claude se c'è la chiave, altrimenti solo l'estratto."""
+    hit = find_snippet(text)
     if not analyze.enabled():
-        hit = find_snippet(text)
         return [{"id": url, "source": source, "url": url, "found": date, "title": title,
                  "snippet": hit[0]}] if hit else []
     out = []
@@ -94,8 +140,8 @@ def scrape_burc(src, seen):
 
 
 def scrape_site(src, seen):
-    host = urlparse(src["url"]).netloc
-    pats = [re.compile(p) for p in src["link_patterns"]]
+    hosts = src.get("hosts") or [urlparse(src["url"]).netloc.removeprefix("www.")]
+    pats = [re.compile(p) for p in src.get("link_patterns", [])]
     urls = []
     for lp in src["listing_pages"]:
         try:
@@ -105,7 +151,11 @@ def scrape_site(src, seen):
             continue
         for a in soup.find_all("a", href=True):
             u = urljoin(lp, a["href"]).split("#")[0].split("?")[0]
-            if urlparse(u).netloc == host and any(p.search(u) for p in pats) and u not in urls:
+            h = urlparse(u).netloc.removeprefix("www.")
+            # con i pattern: solo i link che li rispettano; senza: link con testo da titolo (30+ caratteri)
+            ok = any(p.search(u) for p in pats) if pats else len(a.get_text(strip=True)) >= 30
+            if (ok and any(h.endswith(x) for x in hosts) and u != lp and u not in urls
+                    and not u.lower().endswith((".pdf", ".zip", ".jpg", ".png"))):
                 urls.append(u)
     out = []
     for u in [u for u in urls if u not in seen][: src["max_pages_per_run"]]:
@@ -118,7 +168,7 @@ def scrape_site(src, seen):
             meta = soup.find("meta", attrs={"name": "description"})
             text = f"{title}. {meta.get('content', '') if meta else ''} {soup.get_text(' ')}"
             if find_snippet(text):
-                out += to_items(src["name"], u, TODAY, text, title)
+                out += to_items(src["name"], u, page_date(soup, text) or TODAY, text, title)
             seen.add(u)
         except Exception as e:
             print(f"  {u}: {e}")
@@ -133,13 +183,19 @@ def main():
     print("Analisi con Claude:", "attiva" if analyze.enabled() else "NON attiva (manca ANTHROPIC_API_KEY)")
     for src in CFG["sources"]:
         print(src["name"])
+        CUR["second"] = src.get("richiedi_secondaria", True)
         try:
             new = {"burc": scrape_burc, "site": scrape_site}[src["type"]](src, seen)
         except Exception as e:              # una fonte rotta non ferma le altre
             print(f"  ERRORE: {e}")
             continue
+        for i in new:
+            i.setdefault("regione", src.get("regione"))
+            i.setdefault("tema", src.get("tema"))
         items += [i for i in new if i["id"] not in known]
-    items.sort(key=lambda i: (i["found"], i.get("rilevanza") or 0), reverse=True)
+    for i in items:
+        score(i)
+    items.sort(key=lambda i: (i["found"], i.get("punteggio") or 0), reverse=True)
     ITEMS_F.write_text(json.dumps(items, ensure_ascii=False, indent=1), "utf-8")
     SEEN_F.write_text(json.dumps(sorted(seen), indent=0), "utf-8")
 
