@@ -1,35 +1,65 @@
-user_agent: "bandi-feed/0.2 (uso personale)"
+user_agent: "bandi-feed/0.3 (uso personale)"
 delay: 1
 
-# Filtro grossolano prima di Claude: una parola "primary" vicina a una "secondary".
+# Filtro grossolano prima di Claude. Una parola "primary" deve comparire nel testo;
+# se la fonte ha richiedi_secondaria: true (default) serve anche una "secondary" vicina.
 keywords:
-  primary: [formazione, formativ]
-  secondary: [bando, avviso, finanziament, contribut, incentiv, voucher, "manifestazione di interesse"]
+  primary: [formazione, formativ, politiche attive, gol, fse, apprendistato, voucher, reskilling, upskilling, "its academy", ifts, fondimpresa, fonarcom, fondirigenti, "fondi interprofessional", "fondo nuove competenze"]
+  secondary: [bando, avviso, finanziament, contribut, incentiv, voucher, proroga, scadenza, "manifestazione di interesse", catalogo, accreditament]
 
-# Analisi con Claude (serve il secret ANTHROPIC_API_KEY; senza, tiene solo gli estratti).
+# Priorità: ogni termine trovato vale il peso del gruppo (doppio se è nel titolo).
+# punteggio >= 8 alta, >= 4 media. I termini corti (<=4 lettere) sono cercati come parola intera.
+priority:
+  - gruppo: Bandi e programmi
+    peso: 3
+    termini: [gol, "garanzia di occupabilit", "fondi interprofessional", fondimpresa, fonarcom, fondirigenti, fse, pnrr, "avviso pubblico", "avvisi pubblici", "voucher formativ", "bando regional", "fondo nuove competenze", "formazione finanziata", "formazione gratuita", "corsi finanziati", "corsi gratuiti"]
+  - gruppo: Corsi e percorsi
+    peso: 2
+    termini: ["its academy", "istruzione tecnica superiore", ifts, "master universitar", "alta formazione", bootcamp, academy, apprendistato, tirocin]
+  - gruppo: Termini generali
+    peso: 1
+    termini: ["formazione professionale", "politiche attive", riqualificazione, reskilling, upskilling, orientamento, "competenze digitali", "soft skills", "hard skills", "apprendimento permanente", "lifelong learning", "certificazione delle competenze"]
+
 analysis:
   model: claude-haiku-5-5
-  min_rilevanza: 2          # da 1 a 5: sotto questa soglia il risultato viene scartato
+  min_rilevanza: 2
   profile: >
     Formatore e progettista formativo che lavora con enti di formazione e società di
-    somministrazione, in Campania e a livello nazionale. Interessano bandi, avvisi e
-    finanziamenti per corsi di formazione, FSE+, GOL/PNRR, voucher formativi, albi e
-    manifestazioni di interesse per enti o docenti. Non interessano concorsi pubblici,
-    appalti di lavori o forniture, nomine, graduatorie.
+    somministrazione. Interessano il Programma GOL (come ente accreditato per la formazione
+    e come docente: nuovi avvisi, proroghe, scadenze, cataloghi, accreditamenti, aggiornamenti
+    operativi), FSE+, formazione professionale, fondi interprofessionali, voucher, apprendistato,
+    ITS/IFTS, in Campania, Lazio, Lombardia, Piemonte e a livello nazionale. Non interessano
+    concorsi pubblici, appalti di lavori o forniture, nomine, graduatorie di singoli candidati.
 
 sources:
-  - name: BURC Campania
-    type: burc            # solo il bollettino PDF più recente
-    url: https://burc.regione.campania.it/eBurcWeb/publicContent/archivio/archivio.iface
-    max_pages: 40         # pagine candidate inviate a Claude per bollettino
+  - {name: "BURC Campania", regione: Campania, tema: BURC, type: burc, max_pages: 40,
+     url: "https://burc.regione.campania.it/eBurcWeb/publicContent/archivio/archivio.iface"}
 
-  - name: Invitalia
-    type: site
-    url: https://www.invitalia.it/
-    listing_pages:
-      - https://www.invitalia.it/news
-      - https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti
-      - https://www.invitalia.it/per-chi-vuole-fare-impresa/incentivi-e-strumenti
-      - https://www.invitalia.it/albi-fornitori-e-gare
-    link_patterns: ['/(incentivi-e-strumenti|news|albi-fornitori-e-gare)/[^/]+$']
-    max_pages_per_run: 60
+  - {name: "Invitalia", regione: Nazionale, tema: Incentivi, type: site, url: "https://www.invitalia.it/", max_pages_per_run: 60,
+     listing_pages: ["https://www.invitalia.it/news", "https://www.invitalia.it/per-le-imprese/incentivi-e-strumenti", "https://www.invitalia.it/per-chi-vuole-fare-impresa/incentivi-e-strumenti"],
+     link_patterns: ['/(incentivi-e-strumenti|news)/[^/]+$']}
+
+  - {name: "Ministero del Lavoro", regione: Nazionale, tema: GOL, type: site, url: "https://www.lavoro.gov.it/", hosts: [lavoro.gov.it], richiedi_secondaria: false, max_pages_per_run: 30,
+     listing_pages: ["https://www.lavoro.gov.it/taxonomy/term/106", "https://lavoro.gov.it/temi-e-priorita/occupazione/focus/pagine/programma-gol"],
+     link_patterns: ['/notizie/pagine/[^/]+$', '/stampa-e-media/comunicati/pagine/[^/]+$', '/node/\d+$']}
+
+  - {name: "Regione Campania · Lavoro e GOL", regione: Campania, tema: GOL, type: site, url: "https://lavoro.regione.campania.it/", richiedi_secondaria: false, max_pages_per_run: 30,
+     listing_pages: ["https://lavoro.regione.campania.it/"]}
+
+  - {name: "Regione Campania · FSE+", regione: Campania, tema: FSE+, type: site, url: "https://fse.regione.campania.it/", richiedi_secondaria: false, max_pages_per_run: 30,
+     listing_pages: ["https://fse.regione.campania.it/", "https://fse.regione.campania.it/priorita/priorita-4-occupazione-giovanile"]}
+
+  - {name: "Regione Lazio · Formazione", regione: Lazio, tema: Formazione, type: site, url: "https://www.regione.lazio.it/", hosts: [regione.lazio.it], richiedi_secondaria: false, max_pages_per_run: 30,
+     listing_pages: ["https://www.regione.lazio.it/cittadini/formazione", "https://www.regione.lazio.it/enti/formazione"],
+     link_patterns: ['/notizie/formazione/[^/]+$', '/notizie/lavoro/[^/]+$']}
+
+  - {name: "Regione Lombardia · Formazione e lavoro", regione: Lombardia, tema: Formazione, type: site, url: "https://www.regione.lombardia.it/", hosts: [regione.lombardia.it], richiedi_secondaria: false, max_pages_per_run: 40,
+     listing_pages: ["https://www.regione.lombardia.it/istruzione-formazione-e-lavoro", "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori", "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-per-il-lavoro"],
+     link_patterns: ['/istruzione-formazione-e-lavoro/.+', '/istruzione--formazione-e-lavoro/.+']}
+
+  - {name: "Regione Piemonte · Programma GOL", regione: Piemonte, tema: GOL, type: site, url: "https://www.regione.piemonte.it/", hosts: [regione.piemonte.it], richiedi_secondaria: false, max_pages_per_run: 30,
+     listing_pages: ["https://www.regione.piemonte.it/web/programma-gol-piemonte", "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro/programma-gol/programma-gol-piemonte"]}
+
+  - {name: "Regione Piemonte · Bandi", regione: Piemonte, tema: FSE+, type: site, url: "https://bandi.regione.piemonte.it/", hosts: [regione.piemonte.it], richiedi_secondaria: false, max_pages_per_run: 30,
+     listing_pages: ["https://bandi.regione.piemonte.it/contributi-finanziamenti"],
+     link_patterns: ['bandi\.regione\.piemonte\.it/contributi-finanziamenti/[^/]+$']}
