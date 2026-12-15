@@ -5,73 +5,113 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bandi e formazione</title>
 <style>
-:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--line:#ddd;--acc:#0b5cad}
-@media(prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#e8e8e8;--mut:#9aa4ad;--line:#2c3238;--acc:#6ab0ff}}
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#667085;--line:#e3e6ea;--acc:#1553a6;--hi:#c2410c;--md:#b7791f;--ok:#2f855a;--chip:#eef1f5}
+@media(prefers-color-scheme:dark){:root{--bg:#101316;--card:#181c20;--fg:#e9ecef;--mut:#98a2ad;--line:#2a3036;--acc:#7db4ff;--hi:#fb923c;--md:#e3b341;--ok:#68d391;--chip:#232930}}
+*{box-sizing:border-box}
 body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem}
-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
-h1{font-size:1.4rem;margin:0}
-.bar{display:flex;gap:.5rem;margin-bottom:.5rem;flex-wrap:wrap}
-input,select,button{font:inherit;padding:.4rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}
-input{flex:1;min-width:10rem}
-button{cursor:pointer;border-color:var(--acc);color:var(--acc)}
-button:disabled{opacity:.5;cursor:wait}
-#status{color:var(--mut);font-size:.9rem;min-height:1.4rem;margin-bottom:.5rem}
-article{padding:.9rem 0;border-top:1px solid var(--line)}
-article h2{font-size:1.05rem;margin:0}
-a{color:var(--acc)}
-.meta{color:var(--mut);font-size:.85rem}
-p{margin:.3rem 0 0;max-width:70ch}
-.why{color:var(--mut);font-size:.9rem}
+main{max-width:50rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+h1{font-size:1.35rem;margin:0}
+button,input{font:inherit;color:var(--fg)}
+.btn{padding:.45rem .9rem;border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:8px;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:wait}
+input[type=search]{width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.tabs{display:flex;gap:.25rem;margin:1rem 0 .6rem;border-bottom:1px solid var(--line)}
+.tab{padding:.45rem .9rem;border:0;background:none;color:var(--mut);cursor:pointer;border-bottom:2px solid transparent}
+.tab.on{color:var(--fg);border-color:var(--acc);font-weight:600}
+.row{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:.4rem 0}
+.row small{color:var(--mut);margin-right:.2rem}
+.chip{display:inline-block;padding:.12rem .6rem;border-radius:999px;background:var(--chip);font-size:.82rem;color:var(--mut);border:1px solid transparent}
+button.chip{cursor:pointer;color:var(--fg)}
+button.chip.on{background:var(--acc);color:var(--bg);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;padding:.9rem 1rem;margin:.7rem 0}
+.p-alta{border-left-color:var(--hi)}.p-media{border-left-color:var(--md)}
+.top{display:flex;justify-content:space-between;gap:.75rem;align-items:flex-start}
+.card h2{font-size:1.05rem;margin:0;line-height:1.35}
+.card a{color:var(--acc);text-decoration:none}.card a:hover{text-decoration:underline}
+.star{flex:none;border:1px solid var(--line);background:none;border-radius:8px;padding:.2rem .6rem;cursor:pointer;font-size:.85rem;color:var(--mut)}
+.star.on{color:var(--md);border-color:var(--md)}
+.chips{display:flex;gap:.35rem;flex-wrap:wrap;margin:.5rem 0 0}
+.date{color:var(--fg);font-weight:600}.reg{color:var(--acc)}
+.prio-alta{background:var(--hi);color:#fff}.prio-media{background:var(--md);color:#111}
+.warn{color:var(--hi);border-color:var(--hi)}.late{text-decoration:line-through}
+.term{font-size:.76rem}
+.card p{margin:.5rem 0 0;max-width:68ch}.why{color:var(--mut);font-size:.9rem}
+#status{color:var(--mut);font-size:.9rem;min-height:1.3rem}
+.empty{color:var(--mut);padding:2rem 0;text-align:center}
 </style>
 </head>
 <body>
 <main>
-<header><h1>Bandi e formazione</h1><button id="go">Aggiorna ora</button></header>
-<div class="bar">
-  <input id="q" type="search" placeholder="Filtra per testo" aria-label="Filtra per testo">
-  <select id="src" aria-label="Fonte"><option value="">Tutte le fonti</option></select>
-  <select id="rel" aria-label="Rilevanza minima">
-    <option value="0">Qualsiasi rilevanza</option><option value="3">Rilevanza 3+</option><option value="4">Rilevanza 4+</option>
-  </select>
-</div>
+<header><h1>Bandi e formazione</h1><button id="go" class="btn">Aggiorna ora</button></header>
+<input id="q" type="search" placeholder="Cerca per parola, ente, tema…" aria-label="Cerca">
+<div class="tabs" role="tablist"><button class="tab on" data-tab="tutte">Notizie</button><button class="tab" data-tab="salvate">Salvate <span id="n"></span></button></div>
+<div class="row" id="regs"><small>Regione</small></div>
+<div class="row" id="opts"><small>Ordina</small></div>
 <div id="status" role="status"></div>
 <div id="list"></div>
 </main>
 <script>
 const $ = id => document.getElementById(id);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const OWNER = location.hostname.split(".")[0], REPO = location.pathname.split("/")[1];
-let items = [];
+const SUB = location.pathname.split("/").slice(2).filter(p => p && !p.endsWith(".html")).join("/");
+const read = () => { try { return JSON.parse(localStorage.getItem("salvate")) || {}; } catch { return {}; } };
+let items = [], saved = read(), f = {reg: "", alta: false, sort: "prio", tab: "tutte"};
+const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("it-IT", {day: "numeric", month: "short", year: "numeric"});
+const status = t => $("status").textContent = t;
+
+function chip(text, cls) { return text ? el("span", "chip " + (cls || ""), text) : null; }
+function toggle(label, on, fn) { const b = el("button", "chip" + (on ? " on" : ""), label); b.onclick = fn; return b; }
+
+function controls() {
+  const regs = ["", ...new Set(items.map(i => i.regione).filter(Boolean))];
+  $("regs").replaceChildren($("regs").firstElementChild, ...regs.map(r => toggle(r || "Tutte", f.reg === r, () => { f.reg = r; render(); })));
+  $("opts").replaceChildren($("opts").firstElementChild,
+    toggle("Priorità", f.sort === "prio", () => { f.sort = "prio"; render(); }),
+    toggle("Più recenti", f.sort === "data", () => { f.sort = "data"; render(); }),
+    toggle("Solo priorità alta", f.alta, () => { f.alta = !f.alta; render(); }));
+  $("n").textContent = Object.keys(saved).length ? "(" + Object.keys(saved).length + ")" : "";
+}
+
+function card(i) {
+  const a = el("article", "card p-" + (i.priorita || "bassa")), top = el("div", "top"), h = el("h2"), l = el("a", "", i.title);
+  l.href = i.url; l.target = "_blank"; l.rel = "noopener"; h.append(l);
+  const s = el("button", "star" + (saved[i.id] ? " on" : ""), saved[i.id] ? "★ Salvata" : "☆ Salva");
+  s.title = "Salva tra le notizie di interesse";
+  s.onclick = () => { saved[i.id] ? delete saved[i.id] : (saved[i.id] = i); localStorage.setItem("salvate", JSON.stringify(saved)); render(); };
+  top.append(h, s);
+  const m = el("div", "chips");
+  let sc = null;
+  if (i.scadenza) { const d = Math.ceil((new Date(i.scadenza) - new Date()) / 864e5);
+    sc = chip(d < 0 ? "Scaduta " + fmt(i.scadenza) : "Scade " + fmt(i.scadenza) + (d <= 14 ? " (" + d + " gg)" : ""), d < 0 ? "late" : d <= 14 ? "warn" : ""); }
+  m.append(...[chip(fmt(i.found), "date"), i.priorita && i.priorita !== "bassa" ? chip("Priorità " + i.priorita, "prio-" + i.priorita) : null,
+    chip(i.regione, "reg"), chip(i.source), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
+  a.append(top, m);
+  for (const [t, c] of [[i.sintesi || (i.snippet && "…" + i.snippet + "…"), ""], [i.perche, "why"]]) if (t) a.append(el("p", c, t));
+  if ((i.termini || []).length) a.append(el("div", "chips")).lastChild.append(...i.termini.map(t => chip(t, "term")));
+  return a;
+}
 
 function render() {
-  const q = $("q").value.toLowerCase(), s = $("src").value, r = +$("rel").value;
-  const rows = items.filter(i => (!s || i.source === s) && (i.rilevanza || 0) >= r &&
-    JSON.stringify(i).toLowerCase().includes(q));
+  controls();
+  const q = $("q").value.toLowerCase();
+  const rows = (f.tab === "salvate" ? Object.values(saved) : items)
+    .filter(i => (!f.reg || i.regione === f.reg) && (!f.alta || i.priorita === "alta") && JSON.stringify(i).toLowerCase().includes(q))
+    .sort(f.sort === "prio" ? (a, b) => (b.punteggio || 0) - (a.punteggio || 0) || b.found.localeCompare(a.found) : (a, b) => b.found.localeCompare(a.found));
   const list = $("list"); list.replaceChildren();
-  if (!rows.length) { list.textContent = items.length ? "Nessun risultato con questi filtri." : "Ancora nessun dato: premi Aggiorna ora."; return; }
-  for (const i of rows) {
-    const a = document.createElement("article"), h = document.createElement("h2"), l = document.createElement("a");
-    l.href = i.url; l.textContent = i.title; l.target = "_blank"; l.rel = "noopener"; h.append(l);
-    const m = document.createElement("div"); m.className = "meta";
-    m.textContent = [i.ente, i.tipo, i.scadenza && "scadenza " + i.scadenza, i.importo, i.rilevanza && "rilevanza " + i.rilevanza,
-      i.source + ", " + new Date(i.found).toLocaleDateString("it-IT")].filter(Boolean).join(" · ");
-    a.append(h, m);
-    for (const [t, c] of [[i.sintesi || (i.snippet && "…" + i.snippet + "…"), ""], [i.perche, "why"]]) {
-      if (!t) continue; const p = document.createElement("p"); p.className = c; p.textContent = t; a.append(p);
-    }
-    list.append(a);
-  }
+  if (!rows.length) { list.append(el("div", "empty", f.tab === "salvate" ? "Nessuna notizia salvata: usa «Salva» sulle schede." : items.length ? "Nessun risultato con questi filtri." : "Ancora nessun dato: premi «Aggiorna ora».")); return; }
+  rows.forEach(i => list.append(card(i)));
 }
-function setItems(d) {
-  items = d; const sel = $("src");
-  sel.length = 1; for (const s of [...new Set(d.map(i => i.source))]) sel.add(new Option(s, s));
-  render();
-}
-const status = t => $("status").textContent = t;
+
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  f.tab = b.dataset.tab; document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b)); render(); });
+$("q").oninput = render;
+function setItems(d) { items = d; render(); }
+
 const gh = (path, opt = {}) => fetch(`https://api.github.com/repos/${OWNER}/${REPO}${path}`, {...opt,
   headers: {Authorization: "Bearer " + localStorage.getItem("ghToken"), Accept: "application/vnd.github+json", ...opt.headers}});
 const wait = ms => new Promise(r => setTimeout(r, ms));
-
 async function refresh() {
   if (!localStorage.getItem("ghToken")) {
     const t = prompt("Token GitHub (fine-grained, solo questo repository, permesso Actions: lettura e scrittura):");
@@ -82,21 +122,20 @@ async function refresh() {
     const since = Date.now() - 60000;
     const r = await gh("/actions/workflows/scrape.yml/dispatches", {method: "POST", body: JSON.stringify({ref: "main"})});
     if (!r.ok) { if (r.status < 500) localStorage.removeItem("ghToken"); throw new Error("richiesta rifiutata (" + r.status + "): controlla token e permessi"); }
-    for (let n = 0; n < 60; n++) {                       // fino a ~10 minuti
+    for (let n = 0; n < 60; n++) {
       await wait(10000); status("Ricerca in corso…");
       const runs = await (await gh("/actions/runs?event=workflow_dispatch&per_page=3")).json();
       const run = (runs.workflow_runs || []).find(x => Date.parse(x.created_at) >= since);
       if (run && run.status === "completed") {
         if (run.conclusion !== "success") throw new Error("la ricerca è terminata con errore: " + run.html_url);
-        const d = await (await gh("/contents/data/items.json", {headers: {Accept: "application/vnd.github.raw+json"}})).json();
+        const d = await (await gh("/contents/" + (SUB ? SUB + "/" : "") + "data/items.json", {headers: {Accept: "application/vnd.github.raw+json"}})).json();
         setItems(d); status("Aggiornato."); return;
       }
     }
-    status("La ricerca sta richiedendo più tempo del previsto: ricarica la pagina tra poco.");
+    status("La ricerca richiede più tempo del previsto: ricarica la pagina tra poco.");
   } catch (e) { status("Errore: " + e.message); } finally { $("go").disabled = false; }
 }
 $("go").onclick = refresh;
-$("q").oninput = $("src").onchange = $("rel").onchange = render;
 fetch("data/items.json").then(r => r.json()).then(setItems).catch(() => status("Impossibile caricare data/items.json."));
 </script>
 </body>
