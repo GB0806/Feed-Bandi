@@ -7,7 +7,7 @@ permissions:
 concurrency: scrape
 defaults:
   run:
-    working-directory: bandi
+    working-directory: bandi-feed
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: bandi/requirements.txt
+          cache-dependency-path: bandi-feed/requirements.txt
       - run: pip install -r requirements.txt
       - run: python scraper/run.py
         env:
