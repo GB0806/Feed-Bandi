@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Legge le fonti in config.yaml, analizza con Claude e aggiorna data/items.json."""
+import datetime as dt, io, json, re, time
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
+import requests, yaml
+from bs4 import BeautifulSoup
+from pypdf import PdfReader
+
+import analyze
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+AN = CFG["analysis"]
+ITEMS_F, SEEN_F = ROOT / "data" / "items.json", ROOT / "data" / "seen.json"
+PRIMARY = [k.lower() for k in CFG["keywords"]["primary"]]
+SECOND = [k.lower() for k in CFG["keywords"]["secondary"]]
+TODAY = dt.date.today().isoformat()
+FIELDS = ("ente", "tipo", "destinatari", "scadenza", "importo", "sintesi", "rilevanza", "perche")
+S = requests.Session()
+S.headers["User-Agent"] = CFG.get("user_agent", "bandi-feed")
+
+
+def get(url):
+    r = S.get(url, timeout=90)
+    r.raise_for_status()
+    time.sleep(CFG.get("delay", 1))
+    return r
+
+
+def find_snippet(text, width=300):
+    """(estratto, parola) se una parola primary ha una secondary vicina."""
+    low = text.lower()
+    for k in PRIMARY:
+        for m in re.finditer(re.escape(k), low):
+            a, b = max(0, m.start() - width), min(len(text), m.end() + width)
+            if any(s in low[a:b] for s in SECOND):
+                return " ".join(text[a:b].split()), k
+    return None
+
+
+def to_items(source, url, date, text, title):
+    """Schede per un testo: con Claude se c'è la chiave, altrimenti solo l'estratto."""
+    if not analyze.enabled():
+        hit = find_snippet(text)
+        return [{"id": url, "source": source, "url": url, "found": date, "title": title,
+                 "snippet": hit[0]}] if hit else []
+    out = []
+    for s in analyze.analyze(text, source, AN):
+        try:
+            if int(s.get("rilevanza") or 0) < AN["min_rilevanza"]:
+                continue
+        except (TypeError, ValueError):
+            continue
+        out.append({"id": f"{url}::{str(s['titolo'])[:80]}", "source": source, "url": url,
+                    "found": date, "title": s["titolo"], **{k: s.get(k) for k in FIELDS}})
+    return out
+
+
+def scrape_burc(src, seen):
+    soup = BeautifulSoup(get(src["url"]).text, "html.parser")
+    a = soup.find("a", href=re.compile("BurcPdfOutput"))        # il primo è il più recente
+    if not a:
+        print("  nessun bollettino trovato")
+        return []
+    pdf = urljoin(src["url"], a["href"]).split(";jsessionid")[0]
+    stem = pdf.rsplit("/", 1)[-1].removesuffix(".pdf")           # Burc_2026_12_14_15_38
+    if stem in seen:
+        print(f"  {stem}: già analizzato")
+        return []
+    y, mo, d = stem.split("_")[1:4]
+    date = f"{y}-{int(mo):02d}-{int(d):02d}"
+    row = a.find_parent(["tr", "li", "div"])
+    m = re.search(r"BURC n\.\s*(\d+)", row.get_text(" ") if row else "")
+    label = f"BURC n. {m.group(1)}" if m else stem
+    pages = [p.extract_text() or "" for p in PdfReader(io.BytesIO(get(pdf).content)).pages]
+    cands = [n for n, t in enumerate(pages) if find_snippet(t)]
+    out, titles, errors = [], set(), 0
+    for n in cands[: src["max_pages"]]:
+        text = pages[n] + "\n" + (pages[n + 1] if n + 1 < len(pages) else "")  # gli avvisi continuano
+        try:
+            for it in to_items(src["name"], f"{pdf}#page={n + 1}", date, text, f"{label}, pag. {n + 1}"):
+                if it["title"].lower() not in titles:
+                    titles.add(it["title"].lower())
+                    out.append(it)
+        except Exception as e:
+            errors += 1
+            print(f"  pag. {n + 1}: {e}")
+    if not errors:
+        seen.add(stem)                      # se ci sono stati errori, riprova alla prossima esecuzione
+    print(f"  {label}: {len(pages)} pagine, {len(cands)} candidate, {len(out)} risultati")
+    return out
+
+
+def scrape_site(src, seen):
+    host = urlparse(src["url"]).netloc
+    pats = [re.compile(p) for p in src["link_patterns"]]
+    urls = []
+    for lp in src["listing_pages"]:
+        try:
+            soup = BeautifulSoup(get(lp).text, "html.parser")
+        except Exception as e:
+            print(f"  {lp}: {e}")
+            continue
+        for a in soup.find_all("a", href=True):
+            u = urljoin(lp, a["href"]).split("#")[0].split("?")[0]
+            if urlparse(u).netloc == host and any(p.search(u) for p in pats) and u not in urls:
+                urls.append(u)
+    out = []
+    for u in [u for u in urls if u not in seen][: src["max_pages_per_run"]]:
+        try:
+            soup = BeautifulSoup(get(u).text, "html.parser")
+            for t in soup(["nav", "header", "footer", "script", "style"]):
+                t.decompose()
+            h1 = soup.find("h1")
+            title = " ".join(h1.get_text().split()) if h1 else u
+            meta = soup.find("meta", attrs={"name": "description"})
+            text = f"{title}. {meta.get('content', '') if meta else ''} {soup.get_text(' ')}"
+            if find_snippet(text):
+                out += to_items(src["name"], u, TODAY, text, title)
+            seen.add(u)
+        except Exception as e:
+            print(f"  {u}: {e}")
+    print(f"  {len(urls)} link trovati, {len(out)} risultati")
+    return out
+
+
+def main():
+    items = json.loads(ITEMS_F.read_text("utf-8"))
+    seen = set(json.loads(SEEN_F.read_text("utf-8")))
+    known = {i["id"] for i in items}
+    print("Analisi con Claude:", "attiva" if analyze.enabled() else "NON attiva (manca ANTHROPIC_API_KEY)")
+    for src in CFG["sources"]:
+        print(src["name"])
+        try:
+            new = {"burc": scrape_burc, "site": scrape_site}[src["type"]](src, seen)
+        except Exception as e:              # una fonte rotta non ferma le altre
+            print(f"  ERRORE: {e}")
+            continue
+        items += [i for i in new if i["id"] not in known]
+    items.sort(key=lambda i: (i["found"], i.get("rilevanza") or 0), reverse=True)
+    ITEMS_F.write_text(json.dumps(items, ensure_ascii=False, indent=1), "utf-8")
+    SEEN_F.write_text(json.dumps(sorted(seen), indent=0), "utf-8")
+
+
+if __name__ == "__main__":
+    main()
