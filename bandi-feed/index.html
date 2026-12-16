@@ -34,7 +34,7 @@ button.chip.on{background:var(--acc);color:var(--bg);font-weight:600}
 .chips{display:flex;gap:.35rem;flex-wrap:wrap;margin:.5rem 0 0}
 .date{color:var(--fg);font-weight:600}.reg{color:var(--acc)}
 .prio-alta{background:var(--hi);color:#fff}.prio-media{background:var(--md);color:#111}
-.warn{color:var(--hi);border-color:var(--hi)}.late{text-decoration:line-through}
+.role{color:var(--ok);border-color:var(--ok)}.warn{color:var(--hi);border-color:var(--hi)}.late{text-decoration:line-through}
 .term{font-size:.76rem}
 .card p{margin:.5rem 0 0;max-width:68ch}.why{color:var(--mut);font-size:.9rem}
 #status{color:var(--mut);font-size:.9rem;min-height:1.3rem}
@@ -45,7 +45,8 @@ button.chip.on{background:var(--acc);color:var(--bg);font-weight:600}
 <main>
 <header><h1>Bandi e formazione</h1><button id="go" class="btn">Aggiorna ora</button></header>
 <input id="q" type="search" placeholder="Cerca per parola, ente, tema…" aria-label="Cerca">
-<div class="tabs" role="tablist"><button class="tab on" data-tab="tutte">Notizie</button><button class="tab" data-tab="salvate">Salvate <span id="n"></span></button></div>
+<div class="tabs" role="tablist"><button class="tab on" data-tab="tutte">Notizie</button><button class="tab" data-tab="salvate">Cartella priorità <span id="n"></span></button></div>
+<div class="row" id="roles"><small>Opportunità per</small></div>
 <div class="row" id="regs"><small>Regione</small></div>
 <div class="row" id="opts"><small>Ordina</small></div>
 <div id="status" role="status"></div>
@@ -57,19 +58,21 @@ const el = (t, c, x) => { const e = document.createElement(t); if (c) e.classNam
 const OWNER = location.hostname.split(".")[0], REPO = location.pathname.split("/")[1];
 const SUB = location.pathname.split("/").slice(2).filter(p => p && !p.endsWith(".html")).join("/");
 const read = () => { try { return JSON.parse(localStorage.getItem("salvate")) || {}; } catch { return {}; } };
-let items = [], saved = read(), f = {reg: "", alta: false, sort: "prio", tab: "tutte"};
+let items = [], saved = read(), f = {reg: "", ruolo: "", alta: false, sort: "data", tab: "tutte"};
 const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("it-IT", {day: "numeric", month: "short", year: "numeric"});
+const R = {"": "Tutte", formatore: "Formatore / docente", ente: "Ente di formazione", progettista: "Progettista / aziende"};
 const status = t => $("status").textContent = t;
 
 function chip(text, cls) { return text ? el("span", "chip " + (cls || ""), text) : null; }
 function toggle(label, on, fn) { const b = el("button", "chip" + (on ? " on" : ""), label); b.onclick = fn; return b; }
 
 function controls() {
+  $("roles").replaceChildren($("roles").firstElementChild, ...Object.entries(R).map(([k, v]) => toggle(v, f.ruolo === k, () => { f.ruolo = k; render(); })));
   const regs = ["", ...new Set(items.map(i => i.regione).filter(Boolean))];
   $("regs").replaceChildren($("regs").firstElementChild, ...regs.map(r => toggle(r || "Tutte", f.reg === r, () => { f.reg = r; render(); })));
   $("opts").replaceChildren($("opts").firstElementChild,
-    toggle("Priorità", f.sort === "prio", () => { f.sort = "prio"; render(); }),
     toggle("Più recenti", f.sort === "data", () => { f.sort = "data"; render(); }),
+    toggle("Priorità", f.sort === "prio", () => { f.sort = "prio"; render(); }),
     toggle("Solo priorità alta", f.alta, () => { f.alta = !f.alta; render(); }));
   $("n").textContent = Object.keys(saved).length ? "(" + Object.keys(saved).length + ")" : "";
 }
@@ -86,7 +89,7 @@ function card(i) {
   if (i.scadenza) { const d = Math.ceil((new Date(i.scadenza) - new Date()) / 864e5);
     sc = chip(d < 0 ? "Scaduta " + fmt(i.scadenza) : "Scade " + fmt(i.scadenza) + (d <= 14 ? " (" + d + " gg)" : ""), d < 0 ? "late" : d <= 14 ? "warn" : ""); }
   m.append(...[chip(fmt(i.found), "date"), i.priorita && i.priorita !== "bassa" ? chip("Priorità " + i.priorita, "prio-" + i.priorita) : null,
-    chip(i.regione, "reg"), chip(i.source), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
+    chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
   a.append(top, m);
   for (const [t, c] of [[i.sintesi || (i.snippet && "…" + i.snippet + "…"), ""], [i.perche, "why"]]) if (t) a.append(el("p", c, t));
   if ((i.termini || []).length) a.append(el("div", "chips")).lastChild.append(...i.termini.map(t => chip(t, "term")));
@@ -97,10 +100,10 @@ function render() {
   controls();
   const q = $("q").value.toLowerCase();
   const rows = (f.tab === "salvate" ? Object.values(saved) : items)
-    .filter(i => (!f.reg || i.regione === f.reg) && (!f.alta || i.priorita === "alta") && JSON.stringify(i).toLowerCase().includes(q))
+    .filter(i => (!f.reg || i.regione === f.reg) && (!f.ruolo || (i.ruoli || []).includes(f.ruolo)) && (!f.alta || i.priorita === "alta") && JSON.stringify(i).toLowerCase().includes(q))
     .sort(f.sort === "prio" ? (a, b) => (b.punteggio || 0) - (a.punteggio || 0) || b.found.localeCompare(a.found) : (a, b) => b.found.localeCompare(a.found));
   const list = $("list"); list.replaceChildren();
-  if (!rows.length) { list.append(el("div", "empty", f.tab === "salvate" ? "Nessuna notizia salvata: usa «Salva» sulle schede." : items.length ? "Nessun risultato con questi filtri." : "Ancora nessun dato: premi «Aggiorna ora».")); return; }
+  if (!rows.length) { list.append(el("div", "empty", f.tab === "salvate" ? "Cartella vuota: usa «Salva» sulle schede di interesse." : items.length ? "Nessun risultato con questi filtri." : "Ancora nessun dato: premi «Aggiorna ora».")); return; }
   rows.forEach(i => list.append(card(i)));
 }
 
