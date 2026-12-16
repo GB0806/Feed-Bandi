@@ -19,10 +19,8 @@ def pat(t):
     return r"\b" + re.escape(t) + (r"\b" if len(t) <= 4 else "")
 
 
-PRIMARY = [(pat(k), k) for k in CFG["keywords"]["primary"]]
-SECOND = [k.lower() for k in CFG["keywords"]["secondary"]]
 TODAY = dt.date.today().isoformat()
-FIELDS = ("ente", "tipo", "destinatari", "scadenza", "importo", "sintesi", "rilevanza", "perche")
+FIELDS = ("ente", "tipo", "destinatari", "scadenza", "importo", "sintesi", "rilevanza", "perche", "ruoli")
 S = requests.Session()
 S.headers["User-Agent"] = CFG.get("user_agent", "bandi-feed")
 
@@ -34,19 +32,28 @@ def get(url):
     return r
 
 
-CUR = {"second": True}      # impostato per ogni fonte (richiedi_secondaria)
 MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
 
 
+def text_hits(text):
+    """(punti, termini) dei termini configurati trovati nel testo, in ordine di peso."""
+    low, pts, terms = text.lower(), 0, []
+    for g in CFG["priority"]:
+        for t in g["termini"]:
+            if re.search(pat(t), low):
+                pts += g["peso"]
+                terms.append(t)
+    return pts, terms
+
+
 def find_snippet(text, width=300):
-    """(estratto, parola) se una parola primary c'è (e, se richiesto, ha una secondary vicina)."""
-    low = text.lower()
-    for p, k in PRIMARY:
-        for m in re.finditer(p, low):
-            a, b = max(0, m.start() - width), min(len(text), m.end() + width)
-            if not CUR["second"] or any(s in low[a:b] for s in SECOND):
-                return " ".join(text[a:b].split()), k
-    return None
+    """(estratto, termine) se il testo supera la soglia; l'estratto è centrato sul termine più pesante."""
+    pts, terms = text_hits(text)
+    if pts < CFG.get("soglia", 2):
+        return None
+    m = re.search(pat(terms[0]), text.lower())
+    a, b = max(0, m.start() - width), min(len(text), m.end() + width)
+    return " ".join(text[a:b].split()), terms[0]
 
 
 def page_date(soup, text):
@@ -84,6 +91,11 @@ def score(it):
                 pts += g["peso"] * (2 if re.search(pat(t), title) else 1)
     it["termini"], it["punteggio"] = found[:8], pts
     it["priorita"] = "alta" if pts >= 8 else "media" if pts >= 4 else "bassa"
+    r = {x for x in (it.get("ruoli") or []) if x in CFG["ruoli"]}
+    for ruolo, termini in CFG["ruoli"].items():
+        if any(re.search(pat(t), text) for t in termini):
+            r.add(ruolo)
+    it["ruoli"] = sorted(r)
 
 
 def to_items(source, url, date, text, title):
@@ -183,7 +195,6 @@ def main():
     print("Analisi con Claude:", "attiva" if analyze.enabled() else "NON attiva (manca ANTHROPIC_API_KEY)")
     for src in CFG["sources"]:
         print(src["name"])
-        CUR["second"] = src.get("richiedi_secondaria", True)
         try:
             new = {"burc": scrape_burc, "site": scrape_site}[src["type"]](src, seen)
         except Exception as e:              # una fonte rotta non ferma le altre
