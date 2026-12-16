@@ -1,22 +1,5 @@
 [
  {
-  "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/piano-integrato-autoimpiego-oltre-3200-progetti-finanziati-un-anno",
-  "source": "Ministero del Lavoro",
-  "url": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/piano-integrato-autoimpiego-oltre-3200-progetti-finanziati-un-anno",
-  "found": "2026-12-16",
-  "title": "Piano Integrato Autoimpiego, oltre 3200 progetti finanziati in un anno",
-  "snippet": "66%). Circa l’80% delle agevolazioni concesse è destinato al Sud. Particolare rilievo assume la partecipazione delle donne : il 39% delle domande presentate riguarda iniziative a guida femminile, con un’incidenza più elevata nelle regioni del Mezzogiorno. Prosegue parallelamente poi l’attività di formazione per chi voglia partecipare ai bandi di finanziamento, gestita dall’Ente Nazionale Microcredito (ENM), finanziata nell'ambito del Piano Nazionale di Ripresa e Resilienza (PNRR) – Programma Garanzia di Occupabilità dei Lavoratori (GOL). In poco più di 5 mesi, dei 9860 allievi entrati in formazione",
-  "regione": "Nazionale",
-  "tema": "GOL",
-  "termini": [
-   "gol",
-   "garanzia di occupabilit",
-   "pnrr"
-  ],
-  "punteggio": 9,
-  "priorita": "alta"
- },
- {
   "id": "https://www.regione.piemonte.it/loghi/loghi.shtml",
   "source": "Regione Piemonte · Programma GOL",
   "url": "https://www.regione.piemonte.it/loghi/loghi.shtml",
@@ -26,61 +9,16 @@
   "regione": "Piemonte",
   "tema": "GOL",
   "termini": [
-   "gol",
-   "fse",
-   "pnrr"
+   "Programma GOL",
+   "FSE+",
+   "PNRR"
   ],
-  "punteggio": 9,
-  "priorita": "alta"
- },
- {
-  "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/costruire-percorsi-di-autonomia-la-storia-di-francesco-tra-adi-e-gol",
-  "source": "Ministero del Lavoro",
-  "url": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/costruire-percorsi-di-autonomia-la-storia-di-francesco-tra-adi-e-gol",
-  "found": "2026-12-16",
-  "title": "Costruire percorsi di autonomia: la storia di Francesco tra ADI e Programma GOL",
-  "snippet": "possono trovare spazio le politiche attive del lavoro, secondo modalità coerenti con le caratteristiche, le capacità e le aspirazioni della persona. Nell’ambito del Programma GOL – Garanzia Occupabilità dei Lavoratori della Regione Basilicata , per Francesco è prevista l’attivazione di un corso di formazione come pasticcere: un’opportunità per acquisire nuove competenze, sperimentarsi in un contesto formativo e ampliare progressivamente le occasioni di partecipazione e di avvicinamento al mondo del lavoro. La storia completa di Francesco è disponibile cliccando qui . L’iniziativa “Storie dal territori",
-  "regione": "Nazionale",
-  "tema": "GOL",
-  "termini": [
-   "gol",
-   "politiche attive"
-  ],
-  "punteggio": 7,
-  "priorita": "media"
- },
- {
-  "id": "https://lavoro.regione.campania.it/index.php/home/lavoro1/lavoro/quaderni-del-mercato-del-lavoro",
-  "source": "Regione Campania · Lavoro e GOL",
-  "url": "https://lavoro.regione.campania.it/index.php/home/lavoro1/lavoro/quaderni-del-mercato-del-lavoro",
-  "found": "2026-12-16",
-  "title": "https://lavoro.regione.campania.it/index.php/home/lavoro1/lavoro/quaderni-del-mercato-del-lavoro",
-  "snippet": "IFEL Campania (III trimestre 2022) 15. Aggiornamento dati 2021 Rapporto Annuale IFEL Campania - Giugno 2022 16. Instant Book sul Mercato del Lavoro in Campania 2004/2019 Regione Lavoro Programma Garanzia Giovani Programma GOL Programma Ricollocami Programma Benessere Giovani Programma Garanzia In Apprendistato Quaderni del Mercato del Lavoro Incentivi Caivano Academy di Filiera torna all'inizio del contenuto I cookie rendono più facile per noi fornirti i nostri ser",
-  "regione": "Campania",
-  "tema": "GOL",
-  "termini": [
-   "gol",
-   "academy",
-   "apprendistato"
-  ],
-  "punteggio": 7,
-  "priorita": "media"
- },
- {
-  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/gol-garanzia-di-occupabilita-dei-lavoratori/red-garanzia-occupabilita-lavoratori-ifl",
-  "source": "Regione Lombardia · Formazione e lavoro",
-  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/gol-garanzia-di-occupabilita-dei-lavoratori/red-garanzia-occupabilita-lavoratori-ifl",
-  "found": "2026-12-16",
-  "title": "Garanzia per l’Occupabilità dei Lavoratori (GOL)",
-  "snippet": "a Garanzia per l’Occupabilità dei Lavoratori (GOL) è un’offerta di servizi per l’inserimento o il reinserimento lavorativo e la qualificazione o riqualificazione professionale dei lavoratori. Descrizione Il Programma GOL concorre allo sviluppo di un’offerta integrata di servizi per il lavoro e la formazione in funzione dell’emersione dei bisogni della persona, in raccordo con le politiche sociali e di sostegno allo sviluppo. Ha l’obiettivo di migliorare le opportunità di ricerca e accompagnamento al lavoro dei cittadini in cerca di una nuova occupazione. Beneficiari Possono accedere al programma GOL l",
-  "regione": "Lombardia",
-  "tema": "Formazione",
-  "termini": [
-   "gol",
-   "riqualificazione"
-  ],
-  "punteggio": 7,
-  "priorita": "media"
+  "punteggio": 3,
+  "priorita": "alta",
+  "criteri": 3,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/assessori-regionali-al-ministero-progettare-le-nuove-politiche",
@@ -92,27 +30,96 @@
   "regione": "Nazionale",
   "tema": "GOL",
   "termini": [
-   "fondo nuove competenze",
-   "formazione professionale",
-   "politiche attive"
+   "Fondo Nuove Competenze",
+   "Formazione professionale",
+   "Politiche attive del lavoro"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 3,
+  "priorita": "alta",
+  "criteri": 3,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
-  "id": "https://lavoro.regione.campania.it/index.php/home/pnrr/potenziamento-centri-per-l-impiego",
-  "source": "Regione Campania · Lavoro e GOL",
-  "url": "https://lavoro.regione.campania.it/index.php/home/pnrr/potenziamento-centri-per-l-impiego",
+  "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/piano-integrato-autoimpiego-oltre-3200-progetti-finanziati-un-anno",
+  "source": "Ministero del Lavoro",
+  "url": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/piano-integrato-autoimpiego-oltre-3200-progetti-finanziati-un-anno",
   "found": "2026-12-16",
-  "title": "https://lavoro.regione.campania.it/index.php/home/pnrr/potenziamento-centri-per-l-impiego",
-  "snippet": "rafforzare i Centri per l'Impiego per garantire l'effettivo servizio a favore di disoccupati e imprese. La misura include investimenti infrastrutturali, lo sviluppo di osservatori regionali del mercato del lavoro e dell'interoperabilità tra i sistemi informativi regionali e nazionali, l'attività di formazione per gli operatori dei centri.Nell'investimento è anche compreso lo sviluppo di canali di comunicazione sui contenuti offerti. Per tale investimento sono previste risorse per un totale di 600 milioni di euro per l'intero Paese. Piano Regiona",
+  "title": "Piano Integrato Autoimpiego, oltre 3200 progetti finanziati in un anno",
+  "snippet": "66%). Circa l’80% delle agevolazioni concesse è destinato al Sud. Particolare rilievo assume la partecipazione delle donne : il 39% delle domande presentate riguarda iniziative a guida femminile, con un’incidenza più elevata nelle regioni del Mezzogiorno. Prosegue parallelamente poi l’attività di formazione per chi voglia partecipare ai bandi di finanziamento, gestita dall’Ente Nazionale Microcredito (ENM), finanziata nell'ambito del Piano Nazionale di Ripresa e Resilienza (PNRR) – Programma Garanzia di Occupabilità dei Lavoratori (GOL). In poco più di 5 mesi, dei 9860 allievi entrati in formazione",
+  "regione": "Nazionale",
+  "tema": "GOL",
+  "termini": [
+   "Programma GOL",
+   "PNRR"
+  ],
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/costruire-percorsi-di-autonomia-la-storia-di-francesco-tra-adi-e-gol",
+  "source": "Ministero del Lavoro",
+  "url": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/costruire-percorsi-di-autonomia-la-storia-di-francesco-tra-adi-e-gol",
+  "found": "2026-12-16",
+  "title": "Costruire percorsi di autonomia: la storia di Francesco tra ADI e Programma GOL",
+  "snippet": "possono trovare spazio le politiche attive del lavoro, secondo modalità coerenti con le caratteristiche, le capacità e le aspirazioni della persona. Nell’ambito del Programma GOL – Garanzia Occupabilità dei Lavoratori della Regione Basilicata , per Francesco è prevista l’attivazione di un corso di formazione come pasticcere: un’opportunità per acquisire nuove competenze, sperimentarsi in un contesto formativo e ampliare progressivamente le occasioni di partecipazione e di avvicinamento al mondo del lavoro. La storia completa di Francesco è disponibile cliccando qui . L’iniziativa “Storie dal territori",
+  "regione": "Nazionale",
+  "tema": "GOL",
+  "termini": [
+   "Programma GOL",
+   "Politiche attive del lavoro"
+  ],
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://lavoro.regione.campania.it/index.php/home/lavoro1/lavoro/quaderni-del-mercato-del-lavoro",
+  "source": "Regione Campania · Lavoro e GOL",
+  "url": "https://lavoro.regione.campania.it/index.php/home/lavoro1/lavoro/quaderni-del-mercato-del-lavoro",
+  "found": "2026-12-16",
+  "title": "https://lavoro.regione.campania.it/index.php/home/lavoro1/lavoro/quaderni-del-mercato-del-lavoro",
+  "snippet": "IFEL Campania (III trimestre 2022) 15. Aggiornamento dati 2021 Rapporto Annuale IFEL Campania - Giugno 2022 16. Instant Book sul Mercato del Lavoro in Campania 2004/2019 Regione Lavoro Programma Garanzia Giovani Programma GOL Programma Ricollocami Programma Benessere Giovani Programma Garanzia In Apprendistato Quaderni del Mercato del Lavoro Incentivi Caivano Academy di Filiera torna all'inizio del contenuto I cookie rendono più facile per noi fornirti i nostri ser",
   "regione": "Campania",
   "tema": "GOL",
   "termini": [
-   "pnrr"
+   "Programma GOL",
+   "Apprendistato / Tirocini formativi"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/gol-garanzia-di-occupabilita-dei-lavoratori/red-garanzia-occupabilita-lavoratori-ifl",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/gol-garanzia-di-occupabilita-dei-lavoratori/red-garanzia-occupabilita-lavoratori-ifl",
+  "found": "2026-12-16",
+  "title": "Garanzia per l’Occupabilità dei Lavoratori (GOL)",
+  "snippet": "a Garanzia per l’Occupabilità dei Lavoratori (GOL) è un’offerta di servizi per l’inserimento o il reinserimento lavorativo e la qualificazione o riqualificazione professionale dei lavoratori. Descrizione Il Programma GOL concorre allo sviluppo di un’offerta integrata di servizi per il lavoro e la formazione in funzione dell’emersione dei bisogni della persona, in raccordo con le politiche sociali e di sostegno allo sviluppo. Ha l’obiettivo di migliorare le opportunità di ricerca e accompagnamento al lavoro dei cittadini in cerca di una nuova occupazione. Beneficiari Possono accedere al programma GOL l",
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "termini": [
+   "Programma GOL",
+   "Riqualificazione / Reskilling / Upskilling"
+  ],
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/priorita/priorita-3-inclusione-sociale/",
@@ -124,71 +131,13 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "pnrr",
-   "tirocin"
+   "PNRR",
+   "Apprendistato / Tirocini formativi"
   ],
-  "punteggio": 5,
-  "priorita": "media"
- },
- {
-  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/percorsi-di-istruzione-e-formazione-tecnica-superiore-(ifts)",
-  "source": "Regione Lombardia · Formazione e lavoro",
-  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/percorsi-di-istruzione-e-formazione-tecnica-superiore-(ifts)",
-  "found": "2026-12-16",
-  "title": "Percorsi di Istruzione e Formazione Tecnica Superiore (IFTS)",
-  "snippet": "Percorsi di Istruzione e Formazione Tecnica Superiore (IFTS). I percorsi IFTS danno molto spazio ai laboratori e non ripetono il modello della scuola superiore. Costruiscono le professionalità richieste dal mercato del lavoro. Il nuovo catalogo 2025/2026 è disponibile online. Percorsi di Istruzione e Formazione Tecnica Supe",
-  "regione": "Lombardia",
-  "tema": "Formazione",
-  "termini": [
-   "ifts"
-  ],
-  "punteggio": 4,
-  "priorita": "media"
- },
- {
-  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/ser-26082024-its-ifl",
-  "source": "Regione Lombardia · Formazione e lavoro",
-  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/ser-26082024-its-ifl",
-  "found": "2026-12-16",
-  "title": "Percorsi di Alta Formazione: Istituti Tecnici Superiori (ITS)",
-  "snippet": "Percorsi di Alta Formazione: Istituti Tecnici Superiori (ITS). Con l’offerta ITS - Istituti Tecnologici Superiori - i giovani lombardi possono accedere a una specializzazione tecnica di alto livello, progettata e realizzata in collaborazione con imprese, università, sistema scolastico e formativo. Il nuovo catal Per",
-  "regione": "Lombardia",
-  "tema": "Formazione",
-  "termini": [
-   "alta formazione"
-  ],
-  "punteggio": 4,
-  "priorita": "media"
- },
- {
-  "id": "https://fse.regione.campania.it/priorita/priorita-2-istruzione-e-formazione/",
-  "source": "Regione Campania · FSE+",
-  "url": "https://fse.regione.campania.it/priorita/priorita-2-istruzione-e-formazione/",
-  "found": "2026-12-16",
-  "title": "PRIORITA’ 2 – Istruzione e formazione",
-  "snippet": "PRIORITA’ 2 – Istruzione e formazione. PRIORITA’ 2 – Istruzione e formazione – FSE+ PR Campania 2021/2027",
-  "regione": "Campania",
-  "tema": "FSE+",
-  "termini": [
-   "fse"
-  ],
-  "punteggio": 3,
-  "priorita": "bassa"
- },
- {
-  "id": "https://fse.regione.campania.it/priorita/priorita-6-assistenza-tecnica/",
-  "source": "Regione Campania · FSE+",
-  "url": "https://fse.regione.campania.it/priorita/priorita-6-assistenza-tecnica/",
-  "found": "2026-12-16",
-  "title": "PRIORITA’ 6 – Assistenza Tecnica",
-  "snippet": "rdo al pilastro europeo dei diritti sociali e sostenga l’occupazione di qualità, l’istruzione, le competenze professionali, l’inclusione sociale e un equo accesso alla sanità. Il PR Campania FSE+ 2021-2027 è il Programma della Regione Campania a sostegno dell’occupazione, dell’istruzione, della formazione e dell’inclusione sociale dei cittadini campani. La dotazione finanziaria è di € 1.438.496.089,00 dei quali € 1.006.947.262,00 di risorse europee del FSE+ e € 431.548.827,00 di fondi nazionali. Area riservata PR Campania FSE+ 2021-2027 Note legali Politica Privacy Politi",
-  "regione": "Campania",
-  "tema": "FSE+",
-  "termini": [
-   "fse"
-  ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/inserimento-lavorativo-persone-con-disabilita/dote-impresa",
@@ -200,56 +149,15 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "tirocin",
-   "orientamento"
+   "Apprendistato / Tirocini formativi",
+   "Orientamento professionale"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
- },
- {
-  "id": "https://www.regione.piemonte.it/web/contenuti-per",
-  "source": "Regione Piemonte · Programma GOL",
-  "url": "https://www.regione.piemonte.it/web/contenuti-per",
-  "found": "2026-12-16",
-  "title": "Contenuti",
-  "snippet": "o Regionale Enoturismo Enti locali Integrazione in Piemonte Lacuale e fluviale non navigabile Legalità Mobilità elettrica Operazioni di importanza strategica Patrimonio mobiliare Pianificazione paesaggistica Piano di Sviluppo e Coesione 2000-2020 Presidi tecnici territoriali Professioni forestali e formazione Progettazione dei percorsi formativi Programma GOL Programmi accesso diretto in Piemonte Rapporti d'evento Rifiuti Salute e interventi socio-sanitari Spettacolo dal vivo Squadre forestali regionali Strategia regionale Strumenti operativi Strumenti per la competitività delle imprese Strumenti per la",
-  "regione": "Piemonte",
-  "tema": "GOL",
-  "termini": [
-   "gol"
-  ],
-  "punteggio": 3,
-  "priorita": "bassa"
- },
- {
-  "id": "https://www.regione.piemonte.it/web/media/49683/download",
-  "source": "Regione Piemonte · Programma GOL",
-  "url": "https://www.regione.piemonte.it/web/media/49683/download",
-  "found": "2026-12-16",
-  "title": "https://www.regione.piemonte.it/web/media/49683/download",
-  "snippet": "���}^����]6�*�~F>,m��Ѷ8�B�f�# Y��,4ݩ��L��)��\"\u0012? ���s�?��׏�wG�m8hc�Z����V� m� _R��LGg_\u0004v���\u0013��q ���76k/ j4e��ZUY æi�J�`)��N�*:��{�BU�����Y\u0010�)�����e�.\\ɥ������hrl*w{��7�%��WK3�������7�mڳ,7ڕ|�O�\u0007��g����rߛ8�q�ݲ��C� �����ѯ��'\u0002βܖn����4�N�+����䙺��z���Y�[\u001b�i�i\\�\u0013�\u001b4�3�Q��j�6ϳlת�*��@ϴ֞rZh�}\u0011+��^�F�˴��&mӭ��gol�tӺƾ;YU'�1m��p�P��/�_���/�J$�X����\u000f�g-.�J;�\u0004V�d���TE*0j�(O\u001bw� ���D��\\�����`\u0016��) 3_�l2�����bS���s$���\u0004����* 7v2j,R���Ɲӟ�4�C�AKQ��P�f#��4{=O�]��^R�u�p\u0000�*O]�Pe\u0016Uv�2�rO�R���m�^BSi+���N��A��J����_iIUU*{>i�q�L�\u0003�'h��\u0018Q�n)' �.+�ZG�\u0012�)K �o@F´�jV���P�����# _C8\u0011�|\u0010񭸚��\u0011��D�\u0007��/�Xd��i�o�I��\u0011��ԏ�p_V�;��{��)��]��",
-  "regione": "Piemonte",
-  "tema": "GOL",
-  "termini": [
-   "gol"
-  ],
-  "punteggio": 3,
-  "priorita": "bassa"
- },
- {
-  "id": "https://www.regione.piemonte.it/web/media/49288/download",
-  "source": "Regione Piemonte · Programma GOL",
-  "url": "https://www.regione.piemonte.it/web/media/49288/download",
-  "found": "2026-12-16",
-  "title": "https://www.regione.piemonte.it/web/media/49288/download",
-  "snippet": "\u0001qC�S]\u000f�XW����}*�yK�\u001a�\"�p�S��U�+n=8���>���۝u~�;����z�݇��&����N+���\u0005罽pz�w^�>�vҝԙѦԛ_��K�����)3\u0017��o���.�\u001b�뫿i^��ۻ\u000e<V����K�|]�>#�]W�|�W<k�zl�\u0010Q�\u0001��;3�������7}�X������&\u000fp�SU�BWs1m�M\u001b����k�'\u0007\u0017K�Q59YW W�>oڭ\u001by���ک]۬\u000eI7��J��)��pEG����U�z��zU�]�o�S�g�\"��*�{�}�G;��x�Q k4n��ߚ����a��-�z��^}��:o� �gOL���\u000e\u0003v�����zc��:�XY�ށ <��^���7_Y�� wd�ި�y�͟�,z&��+�~��3�\u001b��;�\u0001 ���gF�C$�\u001a���E���G�щ�F�Ό�H�h�\u0005�IH��H\u0004#\u0004Q.��D�\u0012%�I�F�ܛ��[�o�o}�-�2{���9g����+c�+��tI�\u0012�O�-��\u0013M5ꁙ�o�� �DT��ۺ^�\u0017����HZe�z-��A3s5�����ǖ}\u0005\u0017��\u001b3��d�{<am=���x�/t��6�6]=Az>�ha�r1�FL�\u0006��7Y� �]#S��P�V4�\u0016.]s\u0012 0�l,�5��`�P�d�eAJ�2��9Ei�r�����\u0003t$ �V�p� \u0005��$_��",
-  "regione": "Piemonte",
-  "tema": "GOL",
-  "termini": [
-   "gol"
-  ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/priorita/priorita-4-occupazione-giovanile/",
@@ -261,71 +169,15 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "formazione professionale",
-   "orientamento"
+   "Formazione professionale",
+   "Orientamento professionale"
   ],
   "punteggio": 2,
-  "priorita": "bassa"
- },
- {
-  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/istruzione-e-formazione-professionale---iefp--che-cos---",
-  "source": "Regione Lombardia · Formazione e lavoro",
-  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/istruzione-e-formazione-professionale---iefp--che-cos---",
-  "found": "2026-12-16",
-  "title": "Istruzione e formazione professionale - IeFP: che cos’è?",
-  "snippet": "Istruzione e formazione professionale - IeFP: che cos’è?. Hai finito la scuola secondaria di primo grado? È il momento di progettare il tuo domani. Ecco tutto ciò che c’è da sapere su come funziona l’istruzione e formazione professionale (IeFP). Istruzione e formazione professionale - IeFP: che cos’è? - Regione",
-  "regione": "Lombardia",
-  "tema": "Formazione",
-  "termini": [
-   "formazione professionale"
-  ],
-  "punteggio": 2,
-  "priorita": "bassa"
- },
- {
-  "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
-  "source": "Ministero del Lavoro",
-  "url": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
-  "found": "2026-12-16",
-  "title": "Il Ministro Calderone a Firenze per il Festival delle Regioni: “Fondamentale lavorare insieme”",
-  "snippet": "elle Politiche Sociali Marina Calderone ha partecipato oggi alla cerimonia di apertura del quinto Festival delle Regioni, nel salone dei Cinquecento a Palazzo Vecchio, alla presenza del capo dello Stato Sergio Mattarella . Nel pomeriggio poi è intervenuta alla riunione della Commissione Lavoro e Formazione Professionale della Conferenza delle Regioni e delle Province Autonome alla presenza degli assessori al lavoro regionali e di Alberto Lenzi , Coordinatore della Commissione e Assessore della Regione Toscana. Il Ministro Calderone ha sottolineato il fondamentale ruolo della collaborazione trasversa",
-  "regione": "Nazionale",
-  "tema": "GOL",
-  "termini": [
-   "formazione professionale"
-  ],
-  "punteggio": 1,
-  "priorita": "bassa"
- },
- {
-  "id": "https://lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
-  "source": "Ministero del Lavoro",
-  "url": "https://lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
-  "found": "2026-12-16",
-  "title": "Il Ministro Calderone a Firenze per il Festival delle Regioni: “Fondamentale lavorare insieme”",
-  "snippet": "elle Politiche Sociali Marina Calderone ha partecipato oggi alla cerimonia di apertura del quinto Festival delle Regioni, nel salone dei Cinquecento a Palazzo Vecchio, alla presenza del capo dello Stato Sergio Mattarella . Nel pomeriggio poi è intervenuta alla riunione della Commissione Lavoro e Formazione Professionale della Conferenza delle Regioni e delle Province Autonome alla presenza degli assessori al lavoro regionali e di Alberto Lenzi , Coordinatore della Commissione e Assessore della Regione Toscana. Il Ministro Calderone ha sottolineato il fondamentale ruolo della collaborazione trasversa",
-  "regione": "Nazionale",
-  "tema": "GOL",
-  "termini": [
-   "formazione professionale"
-  ],
-  "punteggio": 1,
-  "priorita": "bassa"
- },
- {
-  "id": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/scuola-in-chiaro-cerca-un-istituto",
-  "source": "Regione Campania · Lavoro e GOL",
-  "url": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/scuola-in-chiaro-cerca-un-istituto",
-  "found": "2026-12-16",
-  "title": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/scuola-in-chiaro-cerca-un-istituto",
-  "snippet": ", dell'Università e della Ricerca (MIUR) che nasce per rispondere all’esigenza di mettere a disposizione della collettività tutte le informazioni disponibili relative alle scuole italiane di ogni ordine e grado. L'applicazione Scuola in Chiaro permette di: cercare una scuola o un centro di formazione professionale regionale sul territorio nazionale; conoscere tutte le informazioni disponibili sugli istituti scolastici di ogni ordine e grado e sui centri di formazione professionale ricercati; mettere a confronto l’offerta formativa delle scuole e dei centri di formazione selezionati; acc",
-  "regione": "Campania",
-  "tema": "GOL",
-  "termini": [
-   "formazione professionale"
-  ],
-  "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/comunicazione/opla",
@@ -337,10 +189,252 @@
   "regione": "Piemonte",
   "tema": "GOL",
   "termini": [
-   "orientamento"
+   "FSE+",
+   "Orientamento professionale"
+  ],
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-per-il-lavoro/il-quadro-regionale-degli-standard-professionali",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-per-il-lavoro/il-quadro-regionale-degli-standard-professionali",
+  "found": "2026-12-16",
+  "title": "Il Quadro Regionale degli Standard Professionali",
+  "snippet": "one delle competenze: permette di valorizzare il proprio capitale umano e professionale in competenze, conoscenze e abilità; garantisce la spendibilità delle competenze acquisite anche a livello nazionale ed europeo; tiene conto delle competenze acquisite in tutti i contesti, nella prospettiva dell’apprendimento permanente . Tutti gli approfondimenti sono disponibili sul sito Quadro Regionale degli Standard Professionali Figure normate Regione Lombardia ha normato un insieme eterogeneo di percorsi relativi a figure professionali, alcune delle quali regolamentate da leggi statali e/o Accordo",
+  "testo": "Il QRSP è costruito in coerenza con il repertorio Nazionale dei titoli e delle qualificazioni professionali. Il QRSP rappresenta, per tutti i centri accreditati al sistema lombardo di istruzione, formazione e lavoro, il riferimento comune per: progettare i percorsi formativi di specializzazione e di formazione continua e permanente; certificare le competenze acquisite in ambito formale (percorsi formativi), non formale (lavoro) e informale (esperienze di vita); facilitare l’incontro tra la domanda e l’offerta di lavoro e la spendibilità delle competenze acquisite. Tutti gli approfondimenti sono disponibili sul sito Quadro Regionale degli Standard Professionali Regione Lombardia ha normato un insieme eterogeneo di percorsi relativi a figure professionali, alcune delle quali regolamentate da leggi statali e/o Accordo Stato Regioni (per esempio, Acconciatore, OSS), altre definite sulla base di profili caratteristici e operanti nel mondo del lavoro lombardo (per esempio, ASA). Ciascun percorso formativo riconosciuto da Regione Lombardia, che risponde agli standard minimi definiti dalla normativa statale, è valido ai fini dell’abilitazione professionale e permette di accedere all'esercizio di attività professionali, anche attraverso l'iscrizione ad albi. In rapporto a particolari profili caratteristici, operanti nel mercato del lavoro lombardo, Regione Lombardia ha definito una specifica regolamentazione per l’organizzazione dei percorsi, stabilendo requisiti di ammissione ai mede",
+  "termini": [
+   "Apprendimento permanente",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 2,
+  "punteggio": 2,
+  "priorita": "media",
+  "ruoli": [
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://lavoro.regione.campania.it/index.php/home/pnrr/potenziamento-centri-per-l-impiego",
+  "source": "Regione Campania · Lavoro e GOL",
+  "url": "https://lavoro.regione.campania.it/index.php/home/pnrr/potenziamento-centri-per-l-impiego",
+  "found": "2026-12-16",
+  "title": "https://lavoro.regione.campania.it/index.php/home/pnrr/potenziamento-centri-per-l-impiego",
+  "snippet": "rafforzare i Centri per l'Impiego per garantire l'effettivo servizio a favore di disoccupati e imprese. La misura include investimenti infrastrutturali, lo sviluppo di osservatori regionali del mercato del lavoro e dell'interoperabilità tra i sistemi informativi regionali e nazionali, l'attività di formazione per gli operatori dei centri.Nell'investimento è anche compreso lo sviluppo di canali di comunicazione sui contenuti offerti. Per tale investimento sono previste risorse per un totale di 600 milioni di euro per l'intero Paese. Piano Regiona",
+  "regione": "Campania",
+  "tema": "GOL",
+  "termini": [
+   "PNRR"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/percorsi-di-istruzione-e-formazione-tecnica-superiore-(ifts)",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/percorsi-di-istruzione-e-formazione-tecnica-superiore-(ifts)",
+  "found": "2026-12-16",
+  "title": "Percorsi di Istruzione e Formazione Tecnica Superiore (IFTS)",
+  "snippet": "Percorsi di Istruzione e Formazione Tecnica Superiore (IFTS). I percorsi IFTS danno molto spazio ai laboratori e non ripetono il modello della scuola superiore. Costruiscono le professionalità richieste dal mercato del lavoro. Il nuovo catalogo 2025/2026 è disponibile online. Percorsi di Istruzione e Formazione Tecnica Supe",
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "termini": [
+   "IFTS"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/ser-26082024-its-ifl",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/ser-26082024-its-ifl",
+  "found": "2026-12-16",
+  "title": "Percorsi di Alta Formazione: Istituti Tecnici Superiori (ITS)",
+  "snippet": "Percorsi di Alta Formazione: Istituti Tecnici Superiori (ITS). Con l’offerta ITS - Istituti Tecnologici Superiori - i giovani lombardi possono accedere a una specializzazione tecnica di alto livello, progettata e realizzata in collaborazione con imprese, università, sistema scolastico e formativo. Il nuovo catal Per",
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "termini": [
+   "Master universitari / Alta formazione"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://fse.regione.campania.it/priorita/priorita-2-istruzione-e-formazione/",
+  "source": "Regione Campania · FSE+",
+  "url": "https://fse.regione.campania.it/priorita/priorita-2-istruzione-e-formazione/",
+  "found": "2026-12-16",
+  "title": "PRIORITA’ 2 – Istruzione e formazione",
+  "snippet": "PRIORITA’ 2 – Istruzione e formazione. PRIORITA’ 2 – Istruzione e formazione – FSE+ PR Campania 2021/2027",
+  "regione": "Campania",
+  "tema": "FSE+",
+  "termini": [
+   "FSE+"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://fse.regione.campania.it/priorita/priorita-6-assistenza-tecnica/",
+  "source": "Regione Campania · FSE+",
+  "url": "https://fse.regione.campania.it/priorita/priorita-6-assistenza-tecnica/",
+  "found": "2026-12-16",
+  "title": "PRIORITA’ 6 – Assistenza Tecnica",
+  "snippet": "rdo al pilastro europeo dei diritti sociali e sostenga l’occupazione di qualità, l’istruzione, le competenze professionali, l’inclusione sociale e un equo accesso alla sanità. Il PR Campania FSE+ 2021-2027 è il Programma della Regione Campania a sostegno dell’occupazione, dell’istruzione, della formazione e dell’inclusione sociale dei cittadini campani. La dotazione finanziaria è di € 1.438.496.089,00 dei quali € 1.006.947.262,00 di risorse europee del FSE+ e € 431.548.827,00 di fondi nazionali. Area riservata PR Campania FSE+ 2021-2027 Note legali Politica Privacy Politi",
+  "regione": "Campania",
+  "tema": "FSE+",
+  "termini": [
+   "FSE+"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/contenuti-per",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/contenuti-per",
+  "found": "2026-12-16",
+  "title": "Contenuti",
+  "snippet": "o Regionale Enoturismo Enti locali Integrazione in Piemonte Lacuale e fluviale non navigabile Legalità Mobilità elettrica Operazioni di importanza strategica Patrimonio mobiliare Pianificazione paesaggistica Piano di Sviluppo e Coesione 2000-2020 Presidi tecnici territoriali Professioni forestali e formazione Progettazione dei percorsi formativi Programma GOL Programmi accesso diretto in Piemonte Rapporti d'evento Rifiuti Salute e interventi socio-sanitari Spettacolo dal vivo Squadre forestali regionali Strategia regionale Strumenti operativi Strumenti per la competitività delle imprese Strumenti per la",
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "termini": [
+   "Programma GOL"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/media/49683/download",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/media/49683/download",
+  "found": "2026-12-16",
+  "title": "https://www.regione.piemonte.it/web/media/49683/download",
+  "snippet": "���}^����]6�*�~F>,m��Ѷ8�B�f�# Y��,4ݩ��L��)��\"\u0012? ���s�?��׏�wG�m8hc�Z����V� m� _R��LGg_\u0004v���\u0013��q ���76k/ j4e��ZUY æi�J�`)��N�*:��{�BU�����Y\u0010�)�����e�.\\ɥ������hrl*w{��7�%��WK3�������7�mڳ,7ڕ|�O�\u0007��g����rߛ8�q�ݲ��C� �����ѯ��'\u0002βܖn����4�N�+����䙺��z���Y�[\u001b�i�i\\�\u0013�\u001b4�3�Q��j�6ϳlת�*��@ϴ֞rZh�}\u0011+��^�F�˴��&mӭ��gol�tӺƾ;YU'�1m��p�P��/�_���/�J$�X����\u000f�g-.�J;�\u0004V�d���TE*0j�(O\u001bw� ���D��\\�����`\u0016��) 3_�l2�����bS���s$���\u0004����* 7v2j,R���Ɲӟ�4�C�AKQ��P�f#��4{=O�]��^R�u�p\u0000�*O]�Pe\u0016Uv�2�rO�R���m�^BSi+���N��A��J����_iIUU*{>i�q�L�\u0003�'h��\u0018Q�n)' �.+�ZG�\u0012�)K �o@F´�jV���P�����# _C8\u0011�|\u0010񭸚��\u0011��D�\u0007��/�Xd��i�o�I��\u0011��ԏ�p_V�;��{��)��]��",
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "termini": [
+   "Programma GOL"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/media/49288/download",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/media/49288/download",
+  "found": "2026-12-16",
+  "title": "https://www.regione.piemonte.it/web/media/49288/download",
+  "snippet": "\u0001qC�S]\u000f�XW����}*�yK�\u001a�\"�p�S��U�+n=8���>���۝u~�;����z�݇��&����N+���\u0005罽pz�w^�>�vҝԙѦԛ_��K�����)3\u0017��o���.�\u001b�뫿i^��ۻ\u000e<V����K�|]�>#�]W�|�W<k�zl�\u0010Q�\u0001��;3�������7}�X������&\u000fp�SU�BWs1m�M\u001b����k�'\u0007\u0017K�Q59YW W�>oڭ\u001by���ک]۬\u000eI7��J��)��pEG����U�z��zU�]�o�S�g�\"��*�{�}�G;��x�Q k4n��ߚ����a��-�z��^}��:o� �gOL���\u000e\u0003v�����zc��:�XY�ށ <��^���7_Y�� wd�ި�y�͟�,z&��+�~��3�\u001b��;�\u0001 ���gF�C$�\u001a���E���G�щ�F�Ό�H�h�\u0005�IH��H\u0004#\u0004Q.��D�\u0012%�I�F�ܛ��[�o�o}�-�2{���9g����+c�+��tI�\u0012�O�-��\u0013M5ꁙ�o�� �DT��ۺ^�\u0017����HZe�z-��A3s5�����ǖ}\u0005\u0017��\u001b3��d�{<am=���x�/t��6�6]=Az>�ha�r1�FL�\u0006��7Y� �]#S��P�V4�\u0016.]s\u0012 0�l,�5��`�P�d�eAJ�2��9Ei�r�����\u0003t$ �V�p� \u0005��$_��",
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "termini": [
+   "Programma GOL"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/istruzione-e-formazione-professionale---iefp--che-cos---",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/istruzione-e-formazione-professionale---iefp--che-cos---",
+  "found": "2026-12-16",
+  "title": "Istruzione e formazione professionale - IeFP: che cos’è?",
+  "snippet": "Istruzione e formazione professionale - IeFP: che cos’è?. Hai finito la scuola secondaria di primo grado? È il momento di progettare il tuo domani. Ecco tutto ciò che c’è da sapere su come funziona l’istruzione e formazione professionale (IeFP). Istruzione e formazione professionale - IeFP: che cos’è? - Regione",
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "termini": [
+   "Formazione professionale"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
+  "source": "Ministero del Lavoro",
+  "url": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
+  "found": "2026-12-16",
+  "title": "Il Ministro Calderone a Firenze per il Festival delle Regioni: “Fondamentale lavorare insieme”",
+  "snippet": "elle Politiche Sociali Marina Calderone ha partecipato oggi alla cerimonia di apertura del quinto Festival delle Regioni, nel salone dei Cinquecento a Palazzo Vecchio, alla presenza del capo dello Stato Sergio Mattarella . Nel pomeriggio poi è intervenuta alla riunione della Commissione Lavoro e Formazione Professionale della Conferenza delle Regioni e delle Province Autonome alla presenza degli assessori al lavoro regionali e di Alberto Lenzi , Coordinatore della Commissione e Assessore della Regione Toscana. Il Ministro Calderone ha sottolineato il fondamentale ruolo della collaborazione trasversa",
+  "regione": "Nazionale",
+  "tema": "GOL",
+  "termini": [
+   "Formazione professionale"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
+  "source": "Ministero del Lavoro",
+  "url": "https://lavoro.gov.it/stampa-e-media/comunicati/pagine/il-ministro-calderone-firenze-il-festival-delle-regioni",
+  "found": "2026-12-16",
+  "title": "Il Ministro Calderone a Firenze per il Festival delle Regioni: “Fondamentale lavorare insieme”",
+  "snippet": "elle Politiche Sociali Marina Calderone ha partecipato oggi alla cerimonia di apertura del quinto Festival delle Regioni, nel salone dei Cinquecento a Palazzo Vecchio, alla presenza del capo dello Stato Sergio Mattarella . Nel pomeriggio poi è intervenuta alla riunione della Commissione Lavoro e Formazione Professionale della Conferenza delle Regioni e delle Province Autonome alla presenza degli assessori al lavoro regionali e di Alberto Lenzi , Coordinatore della Commissione e Assessore della Regione Toscana. Il Ministro Calderone ha sottolineato il fondamentale ruolo della collaborazione trasversa",
+  "regione": "Nazionale",
+  "tema": "GOL",
+  "termini": [
+   "Formazione professionale"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/scuola-in-chiaro-cerca-un-istituto",
+  "source": "Regione Campania · Lavoro e GOL",
+  "url": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/scuola-in-chiaro-cerca-un-istituto",
+  "found": "2026-12-16",
+  "title": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/scuola-in-chiaro-cerca-un-istituto",
+  "snippet": ", dell'Università e della Ricerca (MIUR) che nasce per rispondere all’esigenza di mettere a disposizione della collettività tutte le informazioni disponibili relative alle scuole italiane di ogni ordine e grado. L'applicazione Scuola in Chiaro permette di: cercare una scuola o un centro di formazione professionale regionale sul territorio nazionale; conoscere tutte le informazioni disponibili sugli istituti scolastici di ogni ordine e grado e sui centri di formazione professionale ricercati; mettere a confronto l’offerta formativa delle scuole e dei centri di formazione selezionati; acc",
+  "regione": "Campania",
+  "tema": "GOL",
+  "termini": [
+   "Formazione professionale"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/comunicazione/metti-luce-tue-capacita-certifica-tua-esperienza",
@@ -352,10 +446,31 @@
   "regione": "Piemonte",
   "tema": "GOL",
   "termini": [
-   "formazione professionale"
+   "Formazione professionale"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-2026-2027-lerogazione-contributi-recupero-dei-beni-confiscati-previsti-dalla-lr-142007-art-7",
+  "source": "Regione Piemonte · Bandi",
+  "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-2026-2027-lerogazione-contributi-recupero-dei-beni-confiscati-previsti-dalla-lr-142007-art-7",
+  "found": "2026-12-16",
+  "title": "Bando 2026-2027 per l’erogazione di contributi per il recupero dei beni confiscati previsti dalla L.R. 14/2007, art. 7 lett. a) e lett. c bis)",
+  "snippet": ".5 KB Allegato D - Rendicontazione finale application/vnd.oasis.opendocument.text - 62.22 KB Tutti Contributi e finanziamenti Gare d'appalto Nomine Concorsi, incarichi e stage Avvisi pubblici e per beni regionali",
+  "testo": "La legge regionale 18 giugno 2007, n. 14 “Interventi in favore della prevenzione della criminalità e istituzione della ‘Giornata regionale della memoria e dell'impegno in ricordo delle vittime delle mafie’”, all'articolo 7, comma 2, lettera a) e lett. c bis) prevede che la Regione, al fine di sostenere i progetti che prevedono il riutilizzo dei beni confiscati, interviene con l'erogazione di contributi per interventi volti a consentire il riutilizzo e la funzione sociale dei beni confiscati alla criminalità organizzata. Sulla base di tali criteri e delle disponibilità del bilancio regionale per l’annualità 2026-2027, pari a complessivi Euro 1.242.809,11 il presente bando prevede le condizioni ed i requisiti necessari per beneficiare dei contributi. a) spese connesse al recupero o all’adeguamento di beni volti a consentire il riutilizzo e la funzione sociale dei beni immobili confiscati; b) spese relative a progetti sociali nei beni immobili confiscati destinati a fini sociali. per spese di investimento (solo per comuni e unioni di comuni): 70% della spesa ritenuta ammissibile fino comunque ad un massimo di 100.000,00 euro per ciascun intervento; per i comuni con popolazione fino a 5.000 abitanti la percentuale è elevata al 90%, fermo restando il limite massimo di 100.000,00 per spese di parte corrente: 50% della spesa ritenuta ammissibile fino comunque ad un massimo di 30.000,00 euro per ciascun intervento; per i comuni con popolazione fino a 5.000 abitanti la percentuale è e",
+  "termini": [
+   "Avvisi pubblici formazione"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "FSE+",
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": []
  },
  {
   "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/conferenza-internazionale-g7-sociale-calderone-mobilita",
@@ -368,7 +483,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/storie-di-adi-dallaiuto-ricevuto-allaiuto-donato",
@@ -381,7 +500,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://lavoro.gov.it/stampa-e-media/comunicati/pagine/conferenza-internazionale-g7-sociale-calderone-mobilita",
@@ -394,7 +515,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://lavoro.gov.it/stampa-e-media/comunicati/pagine/storie-di-adi-dallaiuto-ricevuto-allaiuto-donato",
@@ -407,7 +532,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/piano-regionale-di-rafforzamento-dei-centri-per-l-impiego",
@@ -420,7 +547,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/3-giorni-con-la-scuola-pubblica-aperta-oggi-la-xxv-edizione-a-citta-della-scienza/",
@@ -433,7 +564,9 @@
   "tema": "FSE+",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/priorita/priorita-5-azioni-sociali-innovative/",
@@ -446,7 +579,9 @@
   "tema": "FSE+",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/inserimento-lavorativo-persone-con-disabilita/ser-cittadini-inserimento-socio-lavorativo-ifl",
@@ -459,7 +594,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/occupazione-femminile/verso-la-certificazione-della-parit--di-genere",
@@ -472,7 +609,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/cpi-centri-per-l-impiego/centri-per-l-impiego--i-servizi-erogati-ai-cittadini",
@@ -485,7 +624,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione",
@@ -498,7 +639,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/organizzazione/gabinetto-presidente-della-giunta-regionale",
@@ -511,7 +656,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/organizzazione/organismo-regionale-per-controllo-collaborativo-orecol",
@@ -524,7 +673,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/organizzazione/regione-piemonte-bruxelles",
@@ -537,7 +690,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/organizzazione/gestione-dei-controlli-interni-audit-fondi-europei",
@@ -550,7 +707,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/organizzazione/societa-partecipazione-regionale",
@@ -563,7 +724,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/regione-utile/ufficio-relazioni-pubblico",
@@ -576,7 +741,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/regione-utile/sanzioni-amministrative-non-tributarie",
@@ -589,7 +758,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/temi/strategia-sviluppo-sostenibile",
@@ -602,7 +775,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro",
@@ -615,7 +792,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/temi/fondi-progetti-europei/pon-governance/gli-uffici-prossimita-piemonte",
@@ -628,7 +807,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/temi/sanita/prevenzione/campagna-regionale-screening-dellepatite-c",
@@ -641,7 +824,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/protezione-civile/forza-della-prevenzione-conoscere-rischi-per-evitarli",
@@ -654,7 +841,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/temi/fondi-progetti-europei/fondo-sociale-europeo-fse/comunicazione-fse/persone-competenze-ce-formazione-formazione",
@@ -667,7 +856,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/comunicazione/futuro-piemonte-passa-per",
@@ -680,7 +871,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/239-programma-gol/2784-",
@@ -692,12 +887,16 @@
   "regione": "Campania",
   "tema": "GOL",
   "termini": [
-   "gol",
-   "ifts",
-   "alta formazione"
+   "Programma GOL",
+   "IFTS",
+   "Master universitari / Alta formazione"
   ],
-  "punteggio": 10,
-  "priorita": "alta"
+  "punteggio": 3,
+  "priorita": "alta",
+  "criteri": 3,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/239-programma-gol/2772-",
@@ -709,12 +908,16 @@
   "regione": "Campania",
   "tema": "GOL",
   "termini": [
-   "gol",
-   "ifts",
-   "alta formazione"
+   "Programma GOL",
+   "IFTS",
+   "Master universitari / Alta formazione"
   ],
-  "punteggio": 10,
-  "priorita": "alta"
+  "punteggio": 3,
+  "priorita": "alta",
+  "criteri": 3,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/239-programma-gol/2767-",
@@ -726,12 +929,16 @@
   "regione": "Campania",
   "tema": "GOL",
   "termini": [
-   "gol",
-   "ifts",
-   "alta formazione"
+   "Programma GOL",
+   "IFTS",
+   "Master universitari / Alta formazione"
   ],
-  "punteggio": 10,
-  "priorita": "alta"
+  "punteggio": 3,
+  "priorita": "alta",
+  "criteri": 3,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.invitalia.it/incentivi-e-strumenti/progetto-rete-giovani-competenze-lavoro",
@@ -741,10 +948,27 @@
   "title": "Progetto Rete – Giovani, competenze, lavoro",
   "snippet": "affianca i giovani in presenza o a distanza nella formazione , nell ’orientamento al lavoro, nella creazione di impresa e nella partecipazione a stage retribuiti . ATTIVITÀ Servizi di orientamento Un piano di sviluppo professionale personalizzato per costruire nuove opportunità di crescita. Formazione Corsi mirati per sviluppare competenze utili all’inserimento nel mondo del lavoro. Accompagnamento alla creazione d’impresa Percorsi formativi per chi vuole avviare un’attività, orientamento sugli incentivi. Stage 1.000 stage retribuiti in Italia e all’estero. Eventi e networking Esperienze",
   "termini": [
-   "orientamento"
+   "Orientamento professionale"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity",
+  "source": "Invitalia",
+  "url": "https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity",
+  "found": "2026-12-15",
+  "title": "Voucher cloud e cybersecurity",
+  "snippet": "Voucher cloud e cybersecurity. L’incentivo che favorisce la trasformazione digitale di Pmi e professionisti Voucher cloud e cybersecurity | Invitalia Questo sito utilizza cookie tecnici necessari per la fruizione dei contenuti. Cliccando",
+  "termini": [
+   "Voucher formativi"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.invitalia.it/incentivi-e-strumenti/cultura-cresce",
@@ -755,7 +979,11 @@
   "snippet": "terne 2021-2027 FAQ Normativa Servizio di accompagnamento Presenta la domanda Per le imprese ammesse Documenti per le imprese beneficiarie Tutoraggio Calendario eventi Video e materiali informativi Per saperne di più COS’È “Cultura Cresce” è l'incentivo che sostiene la nascita e la crescita di iniziative imprenditoriali, anche non profit, nelle filiere culturali e creative in Basilicata, Calabria, Campania, Molise, Puglia, Sardegna e Sicilia. È promosso e finanziato da",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.invitalia.it/incentivi-e-strumenti/contratto-di-sviluppo",
@@ -766,18 +994,9 @@
   "snippet": "cerca e sviluppo. COS'È Il contratto di sviluppo è l’incentivo per gli investimenti di grandi dimensioni nei settori industriale, agroindustriale, turistico e della tutela ambientale. L’investimento minimo richiesto è di 20 milioni di euro , che si riduce a 7,5 milioni di euro per progetti di trasformazione dei prodotti agricoli e per progetti turistici localizzati nelle aree interne del Paese o che riguardano il recupero di strutture dismesse. Per investimenti strategici di almeno 50 milioni di euro è prevista una procedura “fast track” con tempi di valutazione più rapidi. A CHI SI RIVOLGE Gli in",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
- },
- {
-  "id": "https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity",
-  "source": "Invitalia",
-  "url": "https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity",
-  "found": "2026-12-15",
-  "title": "Voucher cloud e cybersecurity",
-  "snippet": "Voucher cloud e cybersecurity. L’incentivo che favorisce la trasformazione digitale di Pmi e professionisti Voucher cloud e cybersecurity | Invitalia Questo sito utilizza cookie tecnici necessari per la fruizione dei contenuti. Cliccando",
-  "termini": [],
-  "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.invitalia.it/incentivi-e-strumenti/sviluppo-competenze-specialistiche-delle-pmi",
@@ -788,7 +1007,11 @@
   "snippet": "Sviluppo competenze specialistiche delle Pmi. L’incentivo per la formazione del personale dipendente delle imprese del Mezzogiorno Sviluppo competenze specialistiche delle Pmi | Invitalia Questo sito utilizza cookie tecnici necessari per l",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.invitalia.it/incentivi-e-strumenti/sapereconsumare",
@@ -799,7 +1022,11 @@
   "snippet": "ione di amministrazioni statali, autorità indipendenti ed enti pubblici di ricerca, accomunati dalla condivisione di quanto sia importante collaborare per diffondere il concetto e la pratica di una cittadinanza economica consapevole. Chiamati a guidare i docenti nel percorso di approfondimento e formazione, sono coinvolti fin dalla fase di co-progettazione dei contenuti info-formativi. Conducono i webinar pensati per un confronto diretto con i partecipanti e forniscono risposte alle domande più frequenti. Grazie al loro contributo di conoscenza, i docenti potranno trarre da Saper(e)Consumare il",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "formatore"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=75",
@@ -809,11 +1036,14 @@
   "title": "BURC n. 69, pag. 75",
   "snippet": "testimonianze e incontri tematici. La comunicazione riguarderà anche le opportunità offerte dal Piano regionale degli strumenti finanziari per l’occupazione e l’alta formazione, sostenuto con 70 milioni di euro del PR Campania FSE+ 2021–2027. Particolare attenzione sarà dedicata ai percorsi di formazione post-laurea e di inserimento lavorativo qualificato, attraverso informazioni rivolte ai giovani laureati sulle possibilità di accesso, sulle agevolazioni e sul collegamento con il sistema produttivo regionale. Tra le iniziative rivolte ai più giovani rientra inoltre la comunicazione sui voucher",
   "termini": [
-   "fse",
-   "alta formazione"
+   "FSE+",
+   "Voucher formativi",
+   "Master universitari / Alta formazione"
   ],
-  "punteggio": 5,
-  "priorita": "media"
+  "punteggio": 3,
+  "priorita": "alta",
+  "criteri": 3,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=177",
@@ -823,11 +1053,15 @@
   "title": "BURC n. 69, pag. 177",
   "snippet": "Giunta Regionale della Campania Direzione Generale Lavoro e Formazione Professionale 206.02.01 - Settore Programmazione, Sviluppo e Coordinamento del Sistema Integrato dei Servizi per il Lavoro UOS Politiche del Personale e Innovazione Organizzativa dei Centri per l’Impiego Collocamento Mirato di CASERTA 1 AVVISO PUBBLICO Procedura di avviamento numeric",
   "termini": [
-   "avviso pubblico",
-   "formazione professionale"
+   "Avvisi pubblici formazione",
+   "Formazione professionale"
   ],
-  "punteggio": 4,
-  "priorita": "media"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=192",
@@ -837,11 +1071,15 @@
   "title": "BURC n. 69, pag. 192",
   "snippet": "Giunta Regionale della Campania Direzione Generale Lavoro e Formazione Professionale 206.02.01 - Settore Programmazione, Sviluppo e Coordinamento del Sistema Integrato dei Servizi per il Lavoro UOS Politiche del Personale e Innovazione Organizzativa dei Centri per l’Impiego Centro per l'Impiego di AVERSA AVVISO PUBBLICO Avviamento a Selezione disposto ai se",
   "termini": [
-   "avviso pubblico",
-   "formazione professionale"
+   "Avvisi pubblici formazione",
+   "Formazione professionale"
   ],
-  "punteggio": 4,
-  "priorita": "media"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=583",
@@ -851,10 +1089,12 @@
   "title": "BURC n. 69, pag. 583",
   "snippet": "15 informativi sul sito istituzionale della Regione. All’esito delle procedure di selezione, il ROS individua il Responsabile Unico del Procedimento e, a conclusione dell’istruttoria, adotta il decreto di ammissione a finanziamento delle operazioni a valere sulle risorse del PR Campania FSE+, seguito dalla sot",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=49",
@@ -864,23 +1104,14 @@
   "title": "BURC n. 69, pag. 49",
   "snippet": "one e l’alta formazione, che prevede due linee di intervento: la prima, il sostegno per percorsi post-laurea e inserimento qualificato dei giovani laureati nel tessuto produttivo regionale, con la quale si intendono sostenere i giovani campani tramite prestiti a tasso zero per l’accesso all’alta formazione, e nell’ingresso nel mercato del lavoro tramite incentivi per l’assunzione alle aziende; la seconda linea, il sostegno per l'autoimpiego e l'inclusione attiva, prevede invece l'attivazione di uno strumento finanziario nella forma del piccolo prestito dedicato all'avvio e al consolidamento inizial",
   "termini": [
-   "alta formazione"
+   "Master universitari / Alta formazione"
   ],
-  "punteggio": 2,
-  "priorita": "bassa"
- },
- {
-  "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=51",
-  "source": "BURC Campania",
-  "url": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=51",
-  "found": "2026-12-14",
-  "title": "BURC n. 69, pag. 51",
-  "snippet": "scolastici regionali del progetto Orientalife 2025-2026, hanno animato l’intero territorio regionale. La comunicazione ha riguardato anche le Campania Academy Industria (CAI), contestualmente al finanziamento delle prime 20 Academy filiera, il nuovo modello che punta ad avvicinare sempre di più formazione e lavoro, costruendo competenze in linea con le professionalità richieste dal sistema produttivo regionale. Le CAI offrono percorsi rivolti sia all’aggiornamento e alla specializzazione dei lavoratori già occupati, sia alla qualificazione di persone inoccupate e disoccupate, con percorsi finaliz",
-  "termini": [
-   "academy"
-  ],
-  "punteggio": 2,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=79",
@@ -890,10 +1121,14 @@
   "title": "BURC n. 69, pag. 79",
   "snippet": "53 Ambito Obiettivo Descrizione delle azioni di comunicazione Alta formazione Favorire l’accesso dei giovani laureati all’alta specializzazione e a percorsi di inserimento lavorativo qualificato. Informazione sulle opportunità del Piano degli strumenti finanziari per l’occupazione: prestiti a tasso zero per master, corsi di alta specializzazione e percorsi professionalizzanti, anche fuori regione o all’estero, e incentivi alle imprese per l’assunzione dei laureati. I contenuti metteranno in evidenz",
   "termini": [
-   "alta formazione"
+   "Master universitari / Alta formazione"
   ],
-  "punteggio": 2,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=98",
@@ -903,10 +1138,27 @@
   "title": "BURC n. 69, pag. 98",
   "snippet": "ità e logistica, della salute, dell’agroalimentare, delle costruzioni, della meccatronica, della moda, dei servizi, della cultura, del turismo e del digitale. Alta formazione Favorire l’accesso dei giovani laureati all’alta specializzazione e a percorsi di inserimento lavorativo qualificato. Informazione sulle opportunità del Piano degli strumenti finanziari per l’occupazione: prestiti a tasso zero per master, corsi di alta specializzazione e percorsi professionalizzanti, anche fuori regione o all’estero, e incentivi alle imprese per l’assunzione dei laureati. I contenuti metteranno in evidenza",
   "termini": [
-   "alta formazione"
+   "Master universitari / Alta formazione"
   ],
-  "punteggio": 2,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=51",
+  "source": "BURC Campania",
+  "url": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=51",
+  "found": "2026-12-14",
+  "title": "BURC n. 69, pag. 51",
+  "snippet": "scolastici regionali del progetto Orientalife 2025-2026, hanno animato l’intero territorio regionale. La comunicazione ha riguardato anche le Campania Academy Industria (CAI), contestualmente al finanziamento delle prime 20 Academy filiera, il nuovo modello che punta ad avvicinare sempre di più formazione e lavoro, costruendo competenze in linea con le professionalità richieste dal sistema produttivo regionale. Le CAI offrono percorsi rivolti sia all’aggiornamento e alla specializzazione dei lavoratori già occupati, sia alla qualificazione di persone inoccupate e disoccupate, con percorsi finaliz",
+  "termini": [],
+  "punteggio": 0,
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=31",
@@ -917,7 +1169,9 @@
   "snippet": "mento tra finanziamenti, progetti realizzati e benefici per i territori. La costruzione del Piano ha seguito un percorso di analisi e di raccordo tra le strutture. Alla lettura dei principali documenti di indirizzo e programmazione regionale si sono affiancate la ricognizione delle attività di informazione e comunicazione realizzate nel 2026 e previste per il 2027, l'esame degli strumenti e dei canali istituzionali e l'analisi dei dati disponibili sul loro utilizzo. I contributi raccolti dalle strutture regionali sono stati organizzati per aree tematiche omogenee, mettendo in relazione obiettivi,",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=41",
@@ -928,7 +1182,11 @@
   "snippet": "to tra servizi e procedure. Imprese, professionisti, associazioni e Terzo settore. Il sistema produttivo e imprenditoriale comprende imprese, startup, operatori economici, artigiani, imprese agricole. I principali fabbisogni informativi riguardano bandi, incentivi, opportunità di finanziamento, formazione, innovazione, transizione digitale ed ecologica, programmi di sviluppo territoriale, semplificazione amministrativa e internazionalizzazione. Professionisti e ordini professionali necessitano soprattutto di aggiornamenti normativi e procedurali, informazioni sulle piattaforme e sui servizi regi",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=50",
@@ -939,7 +1197,9 @@
   "snippet": "ciazioni di categoria e Camere di commercio. E) OBIETTIVI, MODALITÀ E RISULTATI DI COMUNICAZIONE Le attività di comunicazione saranno orientate a rendere più riconoscibili opportunità, servizi e strumenti e a rafforzare i collegamenti tra i diversi segmenti della filiera della conoscenza, della formazione, del lavoro e dello sviluppo. Scuola. La comunicazione dovrà contribuire al contrasto dell’abbandono scolastico promuovendo la conoscenza e i benefici dei canali regionali alternativi per l’assolvimento dell’obbligo scolastico, con particolare riferimento al Sistema Duale; facilitare l’accesso",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=67",
@@ -950,7 +1210,9 @@
   "snippet": "fici, infrastrutture e servizi essenziali; le misure di sostegno e le modalità di accesso ai contributi. La diffusione di queste informazioni avviene attraverso i portali e i canali istituzionali, i social, materiali informativi, incontri con la cittadinanza, attività scolastiche e iniziative di formazione. Tra le azioni sviluppate o previste dal Piano dedicato ai Campi Flegrei rientrano pubblicazioni con informazioni pratiche come “Conoscere la Caldera”, le attività di “Io non rischio scuola”, prodotti divulgativi rivolti ai più giovani, incontri pubblici e campagne dedicate, insieme allo svilupp",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=68",
@@ -961,7 +1223,9 @@
   "snippet": ", la comunicazione accompagna l’attuazione delle misure e il progressivo ripristino dei servizi. In raccordo con i Comuni, gli aggiornamenti indicano quali interventi sono operativi, a chi si rivolgono e quali procedure, scadenze e recapiti utilizzare. Per le misure abitative, in particolare, l’informazione distingue il contributo di autonoma sistemazione dall’incentivo destinato ai proprietari che stipulano contratti a canone concordato in favore dei nuclei interessati e rinvia agli avvisi comunali per le modalità di accesso. 4.4.2 Rischio vulcanico: Vesuvio e Ischia La comunicazione relativa al",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=72",
@@ -972,7 +1236,9 @@
   "snippet": "re 1980. L’informazione collega il ricordo degli eventi alla conoscenza dei rischi e delle misure di prevenzione e preparazione. Naturalmente gli argomenti saranno valutati dalla regione in base alle effettive esigenze che si determineranno anche in linea con l’attualità. Ulteriori attività di informazione di servizio possono emergere in occasione della pubblicazione di bandi e avvisi della Direzione generale competente, ad esempio per la concessione di contributi per l’adeguamento sismico di edifici e infrastrutture strategiche o per l’assegnazione di mezzi di protezione civile. La comunicazione è",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=80",
@@ -983,7 +1249,9 @@
   "snippet": "54 Ambito Obiettivo Descrizione delle azioni di comunicazione Ricerca Far conoscere le opportunità del PR Campania FESR per la ricerca pubblica e il trasferimento tecnologico in ambito sanitario e biotecnologico. Informazione sull’avviso rivolto a enti pubblici di ricerca, università e IRCCS pubblici per progetti di immunoterapia, vaccini e viroterapia, medicina di precisione, diagnostica precoce e biopsia liquida, salute digitale, intelligenza artificiale e radiomica. Tabella 3 - mappa area \"Giovani, conoscenza, l",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=99",
@@ -994,7 +1262,11 @@
   "snippet": "73 Ambito Obiettivo Descrizione delle azioni di comunicazione Imprese Promuovere gli strumenti di “Campania Investe” per sostenere investimenti, innovazione, competitività e occupazione nelle micro, piccole e medie imprese. Informazione su contributi e strumenti finanziari di “Campania Investe”: “Campania Compete” per le filiere produttive; “Campania Artigiana e Commercio” per artigianato e commercio di prossimità; “Campania Innovativa” per i progetti STEP; “Campania delle Reti” per gli investimenti condivisi tra imprese. La co",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=100",
@@ -1005,7 +1277,9 @@
   "snippet": "amento dell'edilizia popolare al cambiamento climatico e sull'adozione di tecniche di isolamento termico e risparmio energetico. Mobilità Incentivare l'uso del Trasporto Pubblico Locale attraverso la promozione della mobilità sostenibile e la digitalizzazione dei servizi di viaggio Campagne informative e di sensibilizzazione sull'immissione in servizio di treni e bus di ultima generazione, guide all'uso dei sistemi di pagamento digitale Tap&Go, infografiche e video tutorial per l'utilizzo delle paline intelligenti e la fruibilità dei servizi. Valorizzazione ambientale Educare e responsabil",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=191",
@@ -1016,7 +1290,9 @@
   "snippet": "33 del 14 marzo 2013, bensì è soggetta alle forme di pubblicità previste dall’articolo 23 del medesimo decreto; di trasmettere il presente atto all’Assessore al Lavoro della Regione Campania, all’ufficio della Segreteria di Giunta per il seguito di competenza, alla Direzione Generale Istruzione, Formazione, Lavoro e Politiche Giovanili per la pubblicazione nella sezione “Lavoro e sviluppo” del portale istituzionale, al competente ufficio per la pubblicazione sul BURC e nella sezione relativa alla L.R. n. 23 del 28/07/2017 \"Regione Campania Casa di vetro” e all’ente richiedente l’avviso. Paolo GARG",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=215",
@@ -1027,7 +1303,9 @@
   "snippet": "il 16 ottobre dell'anno N – 1 e termina il 15 ottobre dell'anno N; “Azione”: sotto insieme di un intervento. Modalità con le quali si attuano gli interventi ammessi; “CAA”: Centri Autorizzati di Assistenza Agricola, coinvolti per l’apertura/gestione dei fascicoli aziendali; “SIAN”: Sistema Informativo Agricolo Nazionale; “Casi di forza maggiore e circostanze eccezionali”: ai fini del finanziamento, della gestione e del monitoraggio della PAC, sono gli accadimenti per i quali vengono riconosciute situazioni di agevolazione al beneficiario; “CUAA”: Codice Unico di identificazione delle Azie",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=223",
@@ -1038,7 +1316,9 @@
   "snippet": "i che hanno sottoposto a controllo anche le produzioni apistiche (la consultazione dell’elenco degli operatori biologici italiani validato dalle autorità competenti è disponibile al seguente indirizzo http://www.sian.it/aBiologicoPubb/start.do) 10 5 Richiedenti che hanno partecipato a corsi di formazione realizzati dalle FORME Associate di apicoltori nell'anno apistico 2025-2026 con i finanziamenti (Fondo FEAGA) per il settore Apicoltura - Sottoprogrammi regionali per almeno 10 ore; a tal fine gli apicoltori interessati allegano apposita attestazione rilasciata dalla Forma Associata. 5 6 Rich",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=228",
@@ -1049,7 +1329,9 @@
   "snippet": "dal Regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio del 27 aprile 2016, applicabile dal 25 maggio 2018, che i dati personali raccolti sono trattati, anche con strumenti informatici, esclusivamente nell'ambito del procedimento per il quale sono resi e di aver preso visione dell’Informativa per il trattamento dei dati personali resa disponibile sul Portale dell’Assessorato Agricoltura della Regione Campania all’indirizzo web http://www.agricoltura.regione.campania.it/api/apicoltura.html Per tutto quanto non espressamente previsto dal presente bando si rinvia alle vigenti disposizi",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=230",
@@ -1060,7 +1342,9 @@
   "snippet": "renza di risorse oppure di avervi rinunciato, nei termini, per finanziamento inferiore al progetto presentato; o di non aver aderito al bando della Regione Campania per il cofinanziamento (fondo FEAGA) dell'acquisto di arnie nell’anno apistico precedente (2026); o di aver partecipato a corsi di formazione, seminari e convegni tematici, incontri periodici in apiario, dimostrazioni pratiche ed interventi realizzate dalla Forma Associata _______________________ nell'anno apistico 2025 e/o 2026 con i finanziamenti di cui alla vigente normativa unionale e nazionale protempore per almeno 10 ore; si alle",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=233",
@@ -1071,7 +1355,11 @@
   "snippet": "torità di gestione regionale del FEASR; j. con D.G.R. n. 612 del 29/10/2026, è stato conferito l’incarico di Reggente della Direzione Generale Politiche agricole, alimentari e forestali; k. con il DD n. 621 del 23/10/2023 è stato approvato l’avviso per l’Istituzione dell'elenco degli Organismi di Formazione e di Consulenza Qualificati ai fini dell'attuazione degli interventi SRH 01; SRH 03; SRG 09 che prevede l’aggiornamento dell’elenco a cadenza semestrale nelle date del 30 giugno e del 31 dicembre di ciascun anno; l. con DD n. 211 del 09/04/2024 è stata nominata la Commissione di Riesame; m. con D",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=283",
@@ -1082,7 +1370,9 @@
   "snippet": "ni richieste e gli estratti o copie dei documenti o dei registri contabili. Articolo 8 Recuperi essere immediatamente rettificata e gli importi eventualmente già corrisposti dovranno essere recuperati dal ROS in conformità con la normativa di riferimento, secondo i rispettivi ordinamenti. ogni informazione in merito agli importi recuperati, agli importi da recuperare e agli importi non recuperabili. Articolo 9 Casi di revoca del finanziamento e risoluzione della Convenzione fonte: http://burc.regione.campania.it 10 Qualora l'attuazione dell'intervento dovesse procedere in sostanziale difformità dall",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=323",
@@ -1093,7 +1383,9 @@
   "snippet": "ni richieste e gli estratti o copie dei documenti o dei registri contabili. Articolo 8 Recuperi essere immediatamente rettificata e gli importi eventualmente già corrisposti dovranno essere recuperati dal ROS in conformità con la normativa di riferimento, secondo i rispettivi ordinamenti. ogni informazione in merito agli importi recuperati, agli importi da recuperare e agli importi non recuperabili. Articolo 9 Casi di revoca del finanziamento e risoluzione della Convenzione fonte: http://burc.regione.campania.it 10 Qualora l'attuazione dell'intervento dovesse procedere in sostanziale difformità dall",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=345",
@@ -1104,7 +1396,9 @@
   "snippet": "ni richieste e gli estratti o copie dei documenti o dei registri contabili. Articolo 8 Recuperi essere immediatamente rettificata e gli importi eventualmente già corrisposti dovranno essere recuperati dal ROS in conformità con la normativa di riferimento, secondo i rispettivi ordinamenti. ogni informazione in merito agli importi recuperati, agli importi da recuperare e agli importi non recuperabili. Articolo 9 Casi di revoca del finanziamento e risoluzione della Convenzione fonte: http://burc.regione.campania.it 10 Qualora l'attuazione dell'intervento dovesse procedere in sostanziale difformità dall",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=424",
@@ -1115,7 +1409,9 @@
   "snippet": "concorso per assegnare n. 20 borse di studio, per l’anno scolastico 2026/2027, alle scuole dell’infanzia, alle scuole primarie, secondarie di primo grado e secondarie di secondo grado della Regione Campania. Art. 2 – Finalità L’Osservatorio Regionale sulla Gestione Rifiuti contribuisce all’informazione e formazione degli studenti sul tema dei rifiuti attraverso iniziative dirette alla conoscenza del ciclo integrato dei rifiuti regionale, con particolare attenzione ai temi della sostenibilità ambientale e ai principi dell’economia circolare. Obiettivo dell’Avviso è sensibilizzare le nuove gene",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=440",
@@ -1126,7 +1422,9 @@
   "snippet": "incarico individuale di consulenza tecnico-scientifica indipendente, con i seguenti allegati, che costituiscono parte integrante e sostanziale del presente provvedimento: Allegato A – Quesiti tecnico-scientifici; Allegato B – Domanda di partecipazione e dichiarazioni; Allegato C – Informativa sul trattamento dei dati personali; b. l’Avviso individua una procedura comparativa aperta a persone fisiche di qualsiasi nazionalità, nel rispetto dei requisiti di alta qualificazione e delle condizioni di indipendenza ivi stabilite; disciplina la prestazione personale, il termine d",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=441",
@@ -1137,7 +1435,9 @@
   "snippet": "b. di dover approvare, quali parti integranti e sostanziali dell’Avviso, l’Allegato A – Quesiti tecnico-scientifici, l’Allegato B – Domanda di partecipazione e dichiarazioni e l’Allegato C – Informativa sul trattamento dei dati personali, nel testo allegato al presente decreto. c. di dover indire e avviare, con il presente provvedimento, la procedura comparativa pubblica disciplinata dall’Avviso, finalizzata alla selezione di un solo esperto indipendente e di precisare che il parere avrà es",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=442",
@@ -1148,7 +1448,9 @@
   "snippet": "ecifiche di un sistema di calcolo quantistico», ai sensi dell’art. 7, commi 6 e 6-bis, del D.Lgs. n. 165/2001; 2. di approvare, quali parti integranti e sostanziali dell’Avviso, l’Allegato A – Quesiti tecnico- scientifici, l’Allegato B – Domanda di partecipazione e dichiarazioni e l’Allegato C – Informativa sul trattamento dei dati personali, nel testo allegato al presente decreto. 3. di indire e avviare, con il presente provvedimento, la procedura comparativa pubblica disciplinata dall’Avviso, finalizzata alla selezione di un solo esperto indipendente e di precisare che il parere av",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=449",
@@ -1159,7 +1461,9 @@
   "snippet": "o di esecuzione. Art. 11 – Trattamento dei dati personali 1. I dati dei candidati sono trattati dalla Regione Campania quale titolare ai sensi del Regolamento (UE) 2016/679 e del D.Lgs. n. 196/2003 per la selezione, i controlli, il conferimento e gli adempimenti di legge. È resa disponibile l’informativa di cui all’Allegato C, che integra il presente avviso. 2. Saranno pubblicati solo gli atti e le informazioni previsti dalla normativa sulla trasparenza, con minimizzazione e oscuramento dei dati personali non pertinenti. Le dichiarazioni dettagliate sui conflitti di interessi non sono destinate",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=581",
@@ -1170,7 +1474,9 @@
   "snippet": "ture competenti secondo il Manuale dei controlli di primo livello, assicurando la separazione dalle attività di gestione e la tracciabilità degli esiti e delle azioni correttive. Unità per l’Attuazione della Strategia di Comunicazione (UASC) Supporta l’AdG nell’adempimento degli obblighi di informazione, comunicazione e pubblicità. Cura l’aggiornamento della strategia di comunicazione e la gestione del sito del Programma. Assicura l’informazione ai potenziali beneficiari sulle opportunità di finanziamento, la comunicazione dei risultati e dell’impatto degli interventi, nonché la pubblicazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=591",
@@ -1181,7 +1487,9 @@
   "snippet": "ai sensi dell’articolo 74 del Regolamento (UE) 2021/1060. Modalità, intensità, frequenza, strumenti, valutazione del rischio, esiti e follow-up sono disciplinati dal Manuale dei Controlli di Primo Livello. Previa iscrizione delle risorse in bilancio, il ROS trasmette all’AdG tramite il sistema informativo la proposta di impegno o prenotazione di impegno sui capitoli dell’Obiettivo Specifico/Azione. Il decreto riporta l’istruttoria, gli atti di programmazione e di ammissione a finanziamento, la coerenza con l’Obiettivo Specifico, il rispetto dei criteri di selezione approvati dal Comitato di Sorv",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=592",
@@ -1192,7 +1500,9 @@
   "snippet": "gli articoli 91 e 92 del RDC, comprendono le spese ammissibili sostenute e pagate dai beneficiari per operazioni che soddisfano o contribuiscono a soddisfare le condizioni abilitanti, l’assistenza tecnica e il contributo pubblico versato o da versare. L’Autorità Contabile (AC) apre nel sistema informativo la battuta di certificazione, fissando i termini per la convalida delle spese e la trasmissione delle dichiarazioni dei ROS. Entro tali termini, i ROS inviano le dichiarazioni relative agli Obiettivi Specifici di competenza, corredate dalle evidenze delle spese sostenute e delle verifiche ammin",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=809",
@@ -1203,7 +1513,9 @@
   "snippet": "O Area Tecnica P.zza San Francesco – 82016 Tel. 0824/892277 Avviso di Approvazione della Variante Urbanistica Semplificata ai sensi dell’art. 8 del D.P.R. 7 settembre 2010, n. 160, per la ristrutturazione edilizia e l’ampliamento di un opificio industriale destinato alla lavorazione e trasformazione delle patate, sito in via F. Caracciolo, area P.I.P. – Ditta Coppola S.r.l. IL RESPONSABILE DELL’AREA TECNICA • la Legge 17 agosto 1942, n. 1150, e s.m.i.; • il D.P.R. 6 giugno 2001, n. 380, e s.m.i.; • il D.P.R. 7 settembre 2010, n. 160; • la Legge 7 agosto 1990, n. 241; • la Legge",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=810",
@@ -1214,7 +1526,9 @@
   "snippet": "/comune.quarto.na.it/, nella sezione “Amministrazione Trasparente – Pianificazione e governo del territorio”. COMUNICA • Con riferimento al Piano Operativo adottato, che è la componente programmatico-operativa del P.U.C., di da avvio delle attività di “Partecipazione al procedimento di formazione del PUC” previste dall’art. 7 del R.R. 5/2011. • Entro il termine di 60 giorni dalla pubblicazione del presente avviso sul BUR Campania chiunque può presentare le proprie osservazioni al Piano, con le seguenti modalità: ◦ Via PEC all’indirizzo: protocollogenerale@pec.comune.quarto.na.it con ind",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=813",
@@ -1225,7 +1539,9 @@
   "snippet": "tecipa alle procedure di selezione, il possesso dei requisiti di priorità di cui al presente articolo è comprovato mediante la documenta- zione acquisita in base alla disciplina vigente nello Stato membro e avente la medesima finalità. (art. 55 comma 7 TU). CRITERI DI ASSEGNAZIONE DEI PUNTEGGI E FORMAZIONE DELLA GRADUATORIA La graduatoria degli aventi diritto e delle loro eventuali riserve sarà redatta entro 30 giorni dalla scadenza del bando. In caso di pluralità di domande concorrenti, il comune rilascia la concessione e la contestuale autorizzazione sulla base della graduatoria redatta secondo",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=830",
@@ -1236,7 +1552,11 @@
   "snippet": "ll’attribuzione dei punteggi di cui al successivo art. 8. 9. La presentazione della domanda di assegnazione comporta l’accettazione incondizionata del Piano di Insediamenti Produttivi cosi come approvato, del Regolamento e del Bando per l’assegnazione delle aree. Art. 6 CRITERI PER LA FORMAZIONE DELLA GRADUATORIA È data la preferenza, a parità di punteggio calcolato secondo i criteri di cui al successivo art. 7, ai sensi dell’art. 27 della Legge n. 865/1971, a Enti pubblici e aziende a partecipazione statale nell’ambito dei programmi già approvati dal C.I.P.E. ed ai soggett",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://burc.regione.campania.it/eBurcWeb/BurcPdfOutput/Burc_2026_12_14_15_38.pdf#page=832",
@@ -1247,7 +1567,9 @@
   "snippet": "TITOLARI DI ATTIVITA’ PRODUTTIVE, proprietari del terreno alla data di approvazione del PIP di VIA S. ANTONIO ABATE punti 2 DITTE / CONSORZI che usufruiscono di finanziamenti comunitari /statali/ regionali in atto punti 5 Art. 8 ESAME DELLE DOMANDE, VERIFICA DEI REQUISITI, FORMAZIONE ED APPROVAZIONE DELLA GRADUATORIA PER L’ASSEGNAZIONE DELLE AREE 1. Le istanze presentate ai fini dell’assegnazione delle aree verranno esaminate da un’apposita Commissione nominata ai sensi dell’art. 9 comma 1 del nuovo Regolamento PIP. 2. La Commissione si intende validamente costituita con la",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/its-academies-bandi-per-macchinisti/",
@@ -1259,10 +1581,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/si-e-chiusa-oggi-a-citta-della-scienza-3-giorni-con-la-scuola-pubblica/",
@@ -1274,10 +1598,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/cpi-centri-per-l-impiego",
@@ -1288,9 +1614,13 @@
   "snippet": "APPROFONDISCI APPROFONDISCI Bando Lombardia per le donne Lombardia per le donne – Voucher servizi di cura APPROFONDISCI APPROFONDISCI",
   "regione": "Lombardia",
   "tema": "Formazione",
-  "termini": [],
-  "punteggio": 0,
-  "priorita": "bassa"
+  "termini": [
+   "Voucher formativi"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/patti-territoriali",
@@ -1303,7 +1633,11 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/Determinazione-G16915-27-11-2026",
@@ -1316,7 +1650,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/Avviso-Pubblico-progettazione-Piani-Formativi-integrazione-potenziamento-interventi-PAR-GOL-GOL-4-II-EDIZIONE",
@@ -1328,13 +1664,17 @@
   "regione": "Lazio",
   "tema": "Formazione",
   "termini": [
-   "gol",
-   "pnrr",
-   "avviso pubblico",
-   "politiche attive"
+   "Programma GOL",
+   "PNRR",
+   "Avvisi pubblici formazione",
+   "Politiche attive del lavoro"
   ],
-  "punteggio": 10,
-  "priorita": "alta"
+  "punteggio": 4,
+  "priorita": "alta",
+  "criteri": 4,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/avviso-pubblico-acchiappa-talenti-comunicato",
@@ -1346,10 +1686,14 @@
   "regione": "Lazio",
   "tema": "Formazione",
   "termini": [
-   "avviso pubblico"
+   "Avvisi pubblici formazione"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/Avviso-Pubblico-apprendistato-professionalizzante-PR-FSE%2B21-27-III-edizione",
@@ -1361,12 +1705,16 @@
   "regione": "Lazio",
   "tema": "Formazione",
   "termini": [
-   "fse",
-   "avviso pubblico",
-   "apprendistato"
+   "FSE+",
+   "Avvisi pubblici formazione",
+   "Apprendistato / Tirocini formativi"
   ],
-  "punteggio": 8,
-  "priorita": "alta"
+  "punteggio": 3,
+  "priorita": "alta",
+  "criteri": 3,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.lavoro.gov.it/notizie/pagine/formazione-e-competenze-leve-strategiche-della-crescita",
@@ -1379,7 +1727,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://lavoro.gov.it/notizie/pagine/formazione-e-competenze-leve-strategiche-della-crescita",
@@ -1392,7 +1742,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/Comunicato-Pubblicazione-esiti-Avviso-Pubblico-GOL-4",
@@ -1404,13 +1756,17 @@
   "regione": "Lazio",
   "tema": "Formazione",
   "termini": [
-   "gol",
-   "pnrr",
-   "avviso pubblico",
-   "politiche attive"
+   "Programma GOL",
+   "PNRR",
+   "Avvisi pubblici formazione",
+   "Politiche attive del lavoro"
   ],
-  "punteggio": 10,
-  "priorita": "alta"
+  "punteggio": 4,
+  "priorita": "alta",
+  "criteri": 4,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/incentivi-allassunzione-in-favore-delle-imprese-decreto-di-liquidazione-i-e-ii-finestra-temporale-4/",
@@ -1422,10 +1778,14 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/its-academies-manifestazione-di-interesse-per-selezione-e-finanziamento-dei-percorsi-formativi/",
@@ -1437,11 +1797,15 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "its academy",
-   "academy"
+   "ITS Academy"
   ],
-  "punteggio": 4,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "formatore",
+   "progettista"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/its-academies-pubblicate-le-faqs-per-la-manifestazione-di-interesse/",
@@ -1453,10 +1817,14 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "formatore"
+  ]
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/comunicato-11-novembre-2026",
@@ -1468,10 +1836,14 @@
   "regione": "Lazio",
   "tema": "Formazione",
   "termini": [
-   "avviso pubblico"
+   "Avvisi pubblici formazione"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/scuola-viva-azioni-di-accompagnamento-ammissioni-definitive-e-schema-atto-di-concessione/",
@@ -1483,10 +1855,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/Progetti-integrati-tipo-educativo-formativo-Comunicato-16-11-2026",
@@ -1499,7 +1873,11 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "formatore"
+  ]
  },
  {
   "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/welfare-abitativo",
@@ -1511,10 +1889,12 @@
   "regione": "Piemonte",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/tirocinio",
@@ -1526,10 +1906,12 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "tirocin"
+   "Apprendistato / Tirocini formativi"
   ],
-  "punteggio": 4,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/contributi-sostegno-dei-santuari-animali",
@@ -1542,7 +1924,9 @@
   "tema": "FSE+",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lazio.it/notizie/formazione/avviso-music-onthe-road-variazione-di-diminuzione",
@@ -1555,7 +1939,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.lavoro.gov.it/notizie/pagine/calderone-il-salario-giusto-passa-dalla-buona-contrattazione-e-dal-welfare",
@@ -1568,7 +1954,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://lavoro.gov.it/notizie/pagine/calderone-il-salario-giusto-passa-dalla-buona-contrattazione-e-dal-welfare",
@@ -1581,7 +1969,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/edilizia-scolastica",
@@ -1594,7 +1984,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts",
@@ -1606,10 +1998,12 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "ifts"
+   "IFTS"
   ],
-  "punteggio": 4,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-per-il-lavoro",
@@ -1622,7 +2016,11 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/manifestazione-di-interesse-per-potenziamento-dellofferta-di-istruzione-tecnica-superiore-delle-fondazioni-its-in-campania/",
@@ -1634,12 +2032,15 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "its academy",
-   "istruzione tecnica superiore",
-   "academy"
+   "ITS Academy"
   ],
-  "punteggio": 8,
-  "priorita": "alta"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "formatore",
+   "progettista"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/attuazione-e-manualistica/",
@@ -1651,10 +2052,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/apprendistato",
@@ -1666,11 +2069,36 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "apprendistato",
-   "tirocin"
+   "Apprendistato / Tirocini formativi"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/cpi-centri-per-l-impiego/avviamento-a-selezione-di-operatori---ministero-giustizia-ufficio-centrale-degli-archivi-notarili---art--16-l--56-87",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/cpi-centri-per-l-impiego/avviamento-a-selezione-di-operatori---ministero-giustizia-ufficio-centrale-degli-archivi-notarili---art--16-l--56-87",
+  "found": "2026-08-04",
+  "title": "Avviamento a selezione di Operatori - Ministero Giustizia Ufficio Centrale degli Archivi Notarili - Art. 16 L. 56/87",
+  "snippet": "a svolgere i compiti previsti per il personale appartenente all’Area degli Operatori, famiglia professionale degli operatori dei servizi generali, e consiste in un breve colloquio conoscitivo e in una prova pratica di idoneità. Per approfondimenti sulla procedura si rimanda alla consultazione dell'Avviso pubblico. Consulta gli Avvisi Provincia di Bergamo: https://www.provincia.bergamo.it/cnvpbgrm/po/mostra_news.php?id=596&area=H Provincia di Como: https://lavoro.provincia.como.it/w/avviamento-a-selezione-duplica-2 Provincia di Pavia: https://www.provincia.pv.it/it/news/ministero-de",
+  "testo": "È pubblicato, a partire dal 3 agosto 2026 , sul SIUL e sui siti istituzionali delle Province Bergamo, Como, Pavia e Sondrio, l'Avviso di avviamento a selezione, ai sensi dell’art 16 della Legge 56/87, per l’assunzione di personale da inquadrarsi presso il Ministero della Giustizia - Ufficio Centrale degli Archivi Notarili , con contratto a tempo pieno e indeterminato, nella qualifica di Operatore (ex ausiliario area prima). Posti disponibili nel territorio lombardo 4 posti così distribuiti: I cittadini interessati devono essere in possesso dei requisiti generali previsti per l’assunzione presso il pubblico impiego, riportati nell' Avviso. Le candidature devono essere presentate esclusivamente in modalità telematica mediante la piattaforma regionale SIUL all’indirizzo: https://siul.servizirl.it , dal giorno 3 agosto 2026 ed entro e non oltre le ore 23.59 del giorno 1° settembre 2026 . Le graduatorie provinciali sono redatte sulla base dei seguenti parametri di valutazione: Il luogo, il giorno e l’ora di svolgimento delle prove di idoneità saranno resi noti ai candidati con comunicazione inviata alla posta elettronica certificata per chi ne è in possesso oppure in alternativa con posta raccomandata. La selezione si svolgerà a Roma presso la sede dell'Ufficio Centrale ed è mirata ad accertare l’idoneità del lavoratore a svolgere i compiti previsti per il personale appartenente all’Area degli Operatori, famiglia professionale degli operatori dei servizi generali, e consiste in un",
+  "termini": [
+   "Avvisi pubblici formazione",
+   "Apprendistato / Tirocini formativi"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 2,
+  "punteggio": 2,
+  "priorita": "media",
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/programma-scuola-viva-manifestazione-di-interesse-per-le-annualita-2027-e-2028/",
@@ -1682,10 +2110,14 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "formatore"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale",
@@ -1697,12 +2129,13 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "its academy",
-   "academy",
-   "formazione professionale"
+   "ITS Academy",
+   "Formazione professionale"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione",
@@ -1714,10 +2147,12 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "apprendistato"
+   "Apprendistato / Tirocini formativi"
   ],
-  "punteggio": 2,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/digitale-facile",
@@ -1729,10 +2164,12 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "competenze digitali"
+   "Competenze digitali / Soft skills / Hard skills"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/fse-campania-madre/fse-in-campania/",
@@ -1744,10 +2181,14 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/universita-e-formazione-accademica",
@@ -1760,7 +2201,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/percorsi-iefp-its-e-ifts/red-programm-iefp-26-27-ifl",
@@ -1772,10 +2215,12 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "formazione professionale"
+   "Formazione professionale"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche",
@@ -1788,7 +2233,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/opportunita/",
@@ -1800,10 +2247,33 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/sistema-integrato-0-6-anni/avviso-informativo-del-21-maggio-2026---aggiornamento-a-s--2025-2026",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/sistema-integrato-0-6-anni/avviso-informativo-del-21-maggio-2026---aggiornamento-a-s--2025-2026",
+  "found": "2026-05-21",
+  "title": "Avviso informativo del 21 maggio 2026 - Sezioni Primavera a.s. 2025/26 - Aggiornamento",
+  "snippet": "oriale, approvata in schema con D.G.R. n. 5224 del 27 ottobre 2025. Con provvedimento dell’Ufficio Scolastico regionale n. 760 del 21 maggio 2026, è stato approvato l’elenco delle 769 Sezioni Primavera che – nel periodo dal 16 febbraio al 25 marzo 2026 – hanno presentato richiesta, in risposta all’Avviso pubblico dell’Ufficio Scolastico Regionale n. 5783 del 3 febbraio 2026. Le risorse pubbliche assegnate alle Istituzioni educative per il funzionamento delle Sezioni Primavera, nell’anno scolastico 2025/2026, sono costituite da un finanziamento statale, pari ad euro 2.191.523,64, liquidato al",
+  "testo": "A seguito dell'Intesa siglata in sede di Conferenza Unificata in data 2 ottobre 2025 (rep. atti n. 131/CU), Regione Lombardia e Ufficio Scolastico Regionale per la Lombardia hanno sottoscritto l'Intesa territoriale, approvata in schema con D.G.R. n. 5224 del 27 ottobre 2025. Con provvedimento dell’Ufficio Scolastico regionale n. 760 del 21 maggio 2026, è stato approvato l’elenco delle 769 Sezioni Primavera che – nel periodo dal 16 febbraio al 25 marzo 2026 – hanno presentato richiesta, in risposta all’Avviso pubblico dell’Ufficio Scolastico Regionale n. 5783 del 3 febbraio 2026. Le risorse pubbliche assegnate alle Istituzioni educative per il funzionamento delle Sezioni Primavera, nell’anno scolastico 2025/2026, sono costituite da un finanziamento statale, pari ad euro 2.191.523,64, liquidato alle Istituzioni educative dall’Ufficio Scolastico Regionale, e da un cofinanziamento regionale pari a 500.000,00 euro, il cui importo è stato impegnato con decreto n. 8060 del 18 giugno 2026, a cui faranno seguito le liquidazioni, a completamento delle assegnazioni spettanti. Grazie per il tuo contributo! Ti va di rispondere a un’ultima domanda?",
+  "termini": [
+   "Avvisi pubblici formazione"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/inclusione-sociale-e-autonomia-delle-persone-con-disabilita-avviso/",
@@ -1815,10 +2285,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/prevenzione-e-inclusione-attiva-delle-persone-con-disturbi-della-salute-mentale-avviso/",
@@ -1830,10 +2302,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/prevenzione-dei-disturbi-del-neurosviluppo-incluso-lo-spettro-autistico-per-i-minori-da-0-a-36-mesi-avviso/",
@@ -1845,10 +2319,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/repertorio-regionale-delle-qualificazioni",
@@ -1861,7 +2337,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/presa-in-carico-e-accompagnamento-dei-soggetti-con-disturbi-del-neurosviluppo-incluso-lo-spettro-autistico-in-eta-di-transizione-16-21-anni-e-adulti-avviso/",
@@ -1874,7 +2352,9 @@
   "tema": "FSE+",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/contratti-formazione-e-lavoro",
@@ -1887,7 +2367,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/gol-garanzia-di-occupabilita-dei-lavoratori",
@@ -1899,12 +2381,15 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "gol",
-   "garanzia di occupabilit",
-   "riqualificazione"
+   "Programma GOL",
+   "Riqualificazione / Reskilling / Upskilling"
   ],
-  "punteggio": 13,
-  "priorita": "alta"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori",
@@ -1916,10 +2401,14 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "formazione professionale"
+   "Formazione professionale"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/buono-servizi-lavoro-persone-disabilita",
@@ -1932,7 +2421,11 @@
   "tema": "FSE+",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/dul-dote-unica-lavoro",
@@ -1944,11 +2437,14 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "gol",
-   "garanzia di occupabilit"
+   "Programma GOL"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/borse-di-studio-destinate-a-studenti-universitari-meritevoli-anno-accademico-2026-2027-avviso/",
@@ -1960,10 +2456,55 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/comunicato-ai-dipendenti,-agli-allievi-e-alle-famiglie-delle-fondazioni-ikaros,-et-labora,-jobs-academy-lombardia-e-jobs-academy-italia",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/comunicato-ai-dipendenti,-agli-allievi-e-alle-famiglie-delle-fondazioni-ikaros,-et-labora,-jobs-academy-lombardia-e-jobs-academy-italia",
+  "found": "2026-04-10",
+  "title": "Comunicato ai dipendenti, agli allievi e alle famiglie delle Fondazioni IKAROS, ET LABORA, JOBS ACADEMY LOMBARDIA E JOBS ACADEMY ITALIA",
+  "snippet": "ssati oltre 70 milioni di euro, di cui più di 31 milioni erogati a partire dal 2023. I pagamenti non si sono mai interrotti e il più recente risale al mese di marzo 2026, senza considerare, infine, le ulteriori risorse direttamente destinate dal Ministero dell’Istruzione alle Fondazioni ITS tramite PNRR. Purtroppo, ad esito delle verifiche puntuali sulla rendicontazione delle spese e sulla corretta destinazione delle risorse, si stanno riscontrando irregolarità e difformità rispetto a quanto previsto dalle regole per l’utilizzo delle risorse pubbliche, che costituiscono elementi di criticità,",
+  "testo": "In relazione alle recentissime notizie diffuse dai responsabili delle Fondazioni Ikaros, Et Labora ed ITS Jobs Academy circa la loro volontà di sospendere le attività, a causa di mancati pagamenti, Regione Lombardia ribadisce con fermezza la correttezza del proprio operato, improntato a criteri di trasparenza, responsabilità amministrativa e rigorosa tutela delle risorse pubbliche. Pur consapevoli delle difficoltà gestionali di questi Enti, tutti controllati direttamente o indirettamente dalle stesse persone, l’azione regionale si è sempre orientata a garantire continuità formativa agli studenti e stabilità al sistema, anche in presenza di criticità gestionali che stanno emergendo con drammatica evidenza. Dalle recenti analisi della situazione finanziaria degli enti, infatti, sono emersi elementi di fragilità risalenti nel tempo e indipendenti dall’azione regionale, tra cui esposizioni debitorie rilevanti verso fornitori e istituti bancari, mancati pagamenti a docenti e collaboratori come attestano i contenziosi aperti da molti anni, i cui esiti si vedono ora. Si tratta di situazioni che non trovano alcuna correlazione con il comportamento di Regione Lombardia, tanto meno nell’erogazione dei flussi finanziari, che al contrario ha assicurato negli anni. Indipendentemente dalle indagini in corso da parte della Magistratura su figure chiave di questi Enti, pur avendo assunto un doveroso atteggiamento prudenziale e di verifica, in costante dialogo con gli attuali legali rappresen",
+  "termini": [
+   "PNRR",
+   "Formazione professionale"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 2,
+  "punteggio": 2,
+  "priorita": "media",
+  "ruoli": [
+   "formatore"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/pubblicazione-elenco-operatori-cui-rivolgersi-per-i-servizi-per-il-lavoro",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/pubblicazione-elenco-operatori-cui-rivolgersi-per-i-servizi-per-il-lavoro",
+  "found": "2026-03-18",
+  "title": "Pubblicazione elenco operatori cui rivolgersi per i servizi per il lavoro",
+  "snippet": "Download Data di avviso 20 Marzo 2026 Si pubblica l’ Elenco degli Operatori cui rivolgersi per l’erogazione dei servizi di Assessment, Patto di Servizio Personalizzato (PSP) e servizi dotali per i destinatari del percorso 4 di GOL aggiornato al 18 marzo 2026. Allegati Elenco operatori ai servizi al lavoro aggiornato al 23 ottobre 2026 Documento XLS - 362Kb Documento XLS - 362Kilobyte",
+  "testo": "Si pubblica l’ Elenco degli Operatori cui rivolgersi per l’erogazione dei servizi di Assessment, Patto di Servizio Personalizzato (PSP) e servizi dotali per i destinatari del percorso 4 di GOL aggiornato al 18 marzo 2026. Grazie per il tuo contributo! Ti va di rispondere a un’ultima domanda?",
+  "termini": [
+   "Programma GOL"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/occupazione-femminile",
@@ -1976,7 +2517,11 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/occupazione-femminile/occupazione-femminile",
@@ -1989,7 +2534,11 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-per-il-lavoro/formazione-continua",
@@ -2002,7 +2551,11 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/dote-scuola/dote-scuola-2026",
@@ -2014,10 +2567,12 @@
   "regione": "Lombardia",
   "tema": "Formazione",
   "termini": [
-   "formazione professionale"
+   "Formazione professionale"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/regione-utile/pubblicita-legale-atti-altri-enti/atti-notifica-pubblicita-legale-atti-altri-enti",
@@ -2030,7 +2585,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/sicurezza-negli-ambienti-di-lavoro/formazione-e-competenze-in-salute-e-sicurezza-nei-luoghi-di-lavoro",
@@ -2043,7 +2602,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/apprendistato/i-cataloghi-provinciali-per-la-formazione-degli-apprendisti",
@@ -2056,7 +2617,31 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/incentivi-alle-assunzioni/percorsi-seam-extraobbligo-per-maggiorenni--indicazioni-operative",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/lavoro-e-occupazione/incentivi-alle-assunzioni/percorsi-seam-extraobbligo-per-maggiorenni--indicazioni-operative",
+  "found": "2025-07-25",
+  "title": "Percorsi SEAM Extraobbligo per Maggiorenni: Indicazioni Operative",
+  "snippet": "il percorso presso altro ente accreditato in Lombardia. Documentazione Necessaria Per favorire il riconoscimento, è necessario che ciascuna persona richieda a SEAM una dichiarazione formale relativa al percorso svolto, comprensiva del numero di ore effettivamente frequentate in aula, laboratorio e tirocinio. Compiti dell’Ente Subentrante L’ente accreditato che accoglie chi proviene da SEAM dovrà occuparsi di: Riconoscere i crediti formativi (fino al 50%) sulla base dei titoli di ingresso e della formazione certificata da SEAM; Verificare le competenze acquisite presso SEAM; Accertare che le o",
+  "testo": "Consulta le indicazioni operative di seguito riportate per i cittadini iscritti ai percorsi Percorsi SEAM Extraobbligo per Maggiorenni. Si comunica che l’ASSOCIAZIONE SEAM, ente che gestisce corsi per maggiorenni (acconciatura, estetista, ASA, OSS), è stata recentemente esclusa dall’Albo degli Operatori accreditati per i servizi di Istruzione e Formazione Professionale – sez. A, con Decreto n. 10641 del 25/07/2025. La delibera regionale n. 6696/2022 stabilisce che l’operatore sia responsabile della regolare conclusione dei percorsi già avviati, tutelando sia gli aspetti didattici che amministrativi per le persone coinvolte. Tuttavia, ad oggi, non si hanno riscontri da parte di Associazione SEAM sul rispetto di tali adempimenti. Sono attualmente in corso controlli sulle attività appena concluse o ancora in essere nei corsi per maggiorenni di estetista, acconciatore, ASA e OSS. È stato richiesto a SEAM di trasmettere tutta la documentazione sui percorsi attivati, ma al momento non è pervenuta alcuna risposta ufficiale. Tutte le persone iscritte ai percorsi SEAM possono, secondo il principio generale di riconoscimento crediti e il decreto n. 12453/2012, ottenere il riconoscimento fino al 50% dei crediti formativi maturati e completare regolarmente il percorso presso altro ente accreditato in Lombardia. Per favorire il riconoscimento, è necessario che ciascuna persona richieda a SEAM una dichiarazione formale relativa al percorso svolto, comprensiva del numero di ore effettivamen",
+  "termini": [
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 2,
+  "punteggio": 2,
+  "priorita": "media",
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/incentivi-allassunzione-in-favore-delle-imprese-decreti-di-liquidazione-i-e-ii-finestra-temporale-2/",
@@ -2068,10 +2653,14 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/home/academy-di-filiera/home-academy-di-filiera/faq-academy-2-nuova-versione",
@@ -2083,11 +2672,15 @@
   "regione": "Campania",
   "tema": "GOL",
   "termini": [
-   "avviso pubblico",
-   "academy"
+   "Avvisi pubblici formazione"
   ],
-  "punteggio": 7,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/accreditamento-delle-agenzie-formative",
@@ -2099,10 +2692,35 @@
   "regione": "Campania",
   "tema": "GOL",
   "termini": [
-   "orientamento"
+   "Orientamento professionale"
   ],
   "punteggio": 1,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori/sistema-di-accreditamento---indicazioni-agli-enti-accreditati-per-il-recupero-della-formazione-di-mcb-per-gli-ex-allievi-di-kern-school-s-r-l-",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori/sistema-di-accreditamento---indicazioni-agli-enti-accreditati-per-il-recupero-della-formazione-di-mcb-per-gli-ex-allievi-di-kern-school-s-r-l-",
+  "found": "2025-05-22",
+  "title": "Sistema di accreditamento - Indicazioni agli enti accreditati per il recupero della formazione di MCB per gli ex allievi di Kern School S.r.l.",
+  "snippet": "amente pronunciando sul ricorso e sui motivi aggiunti presentati, li ha dichiarati improcedibili per sopravvenuta carenza di interesse. L'improcedibilità del ricorso DRG n. 02536/2023 fa salvi i decreti di revoca n. 15554/2024 e n. 19905/2024. Le gravi violazioni accertate, specialmente riguardo ai tirocini, e gli esiti istruttori non permettono il riconoscimento della documentazione didattica attestante i corsi svolti da parte di KERN SCHOOL. Non essendosi pronunciato il TAR nel merito della vicenda, nessun corso oggetto di giudizio per Regione Lombardia può considerarsi legittimamente conclu",
+  "testo": "In riferimento al ricorso presentato da KERN SCHOOL contro i provvedimenti sanzionatori emessi dalla Regione Lombardia, si comunica che con Sentenza n. 01836 del 22/5/2025 emessa sul ricorso DRG n. 02536/2023, il Tribunale Amministrativo Regionale per la Lombardia (Sezione Seconda), definitivamente pronunciando sul ricorso e sui motivi aggiunti presentati, li ha dichiarati improcedibili per sopravvenuta carenza di interesse. L'improcedibilità del ricorso DRG n. 02536/2023 fa salvi i decreti di revoca n. 15554/2024 e n. 19905/2024. Le gravi violazioni accertate, specialmente riguardo ai tirocini, e gli esiti istruttori non permettono il riconoscimento della documentazione didattica attestante i corsi svolti da parte di KERN SCHOOL. Non essendosi pronunciato il TAR nel merito della vicenda, nessun corso oggetto di giudizio per Regione Lombardia può considerarsi legittimamente concluso, eccetto gli esami sostenuti con riserva, fatti esplicitamente salvi dal TAR, Per tali motivi, Regione Lombardia, con decreto n. 929/2024, ha aggiornato la procedura straordinaria del DDUO 19190/2024 per permettere la conclusione del percorso formativo agli ex allievi della KERN SCHOOL relativi ai corsi oggetto di giudizio. La presente procedura si applica pertanto esclusivamente ai seguenti corsi: Non può essere considerato valido il tirocinio fuori dalla Lombardia da parte degli allievi dei suddetti corsi. Si ricorda altresì, ai fini della validità del completamento dei corsi oggetto della prese",
+  "termini": [
+   "Apprendistato / Tirocini formativi"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/incentivi-allassunzione-in-favore-delle-imprese-avviso/",
@@ -2114,10 +2732,14 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://fse.regione.campania.it/voucher-per-laccesso-ai-nidi-anno-2025-2026-avviso/",
@@ -2128,9 +2750,57 @@
   "snippet": "dura il sistema informativo rilascia in automatico numero e data di acquisizione a sistema della domanda. Solo con il rilascio del numero di acquisizione a sistema, la domanda si intenderà correttamente presentata. A seguito dell’istruttoria, ai fini acceleratori del procedimento, si procederà alla formazione degli elenchi dei destinatari del voucher, così da rendere disponibili i voucher alle famiglie a copertura dei costi sostenuti. I soggetti presenti nella graduatoria degli ammessi dovranno presentare la richiesta di pagamento del voucher, on line, sulla piattaforma dedicata, compilando tutti gli a",
   "regione": "Campania",
   "tema": "FSE+",
-  "termini": [],
-  "punteggio": 0,
-  "priorita": "bassa"
+  "termini": [
+   "Voucher formativi"
+  ],
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori/comunicazione-agli-studenti-di-accademia-di-arte-estetica",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori/comunicazione-agli-studenti-di-accademia-di-arte-estetica",
+  "found": "2025-02-21",
+  "title": "Comunicazione agli studenti di Accademia di Arte Estetica",
+  "snippet": "corso formativo: il riconoscimento dei crediti formativi, non oltre il 50%, comprensivi della valutazione titoli di ingresso al percorso e della formazione attestata presso ACCADEMIA DI ARTE ESTETICA; la verifica delle competenze acquisite presso ACCADEMIA DI ARTE ESTETICA; la verifica delle ore di tirocinio effettuate tassativamente in Lombardia; La verifica rispetto alle ore svolte in modalità Fad sincrona che non possono superare il 30% delle ore di teoria il riconoscimento dei crediti fino al 50% potrà essere applicato anche alle allieve dei corsi ID 271628 - ID 26230 e ID 271971, oggetto",
+  "testo": "Si informano gli allievi di Accademia di Arte Estetica S.r.l. che l’ente è stato revocato dall’Albo degli Operatori accreditati per i servizi di Istruzione e Formazione Professionale – sez. B, con Decreto n. 2282 del 21 febbraio 2025. Premesso che il Decreto di revoca, in ottemperanza a quanto espressamente previsto dalla Dgr 6696/2022, fa salva la conclusione delle attività in corso nell’interesse dei destinatari, gli allievi potranno terminare presso la scuola i corsi già avviati. Si informa che, avendo Accademia di Arte Estetica promosso ricorso al decreto di revoca innanzi al TAR Milano, sono al momento inibiti gli esami dei corsi ID 271628 - ID 26230 e ID 271971, oggetto del ricorso pendente. Si informa altresì che, qualora gli studenti non intendano proseguire presso l’Accademia di Arte Estetica un corso già avviato o debbano iscriversi a una seconda annualità di un percorso biennale di estetista, potranno rivolgersi ad altri enti accreditati per proseguire il proprio percorso di studi. L’inserimento potrà avvenire previo riconoscimento, da parte della scuola che lo iscrive, dei crediti come stabilito dal decreto n. 12453/2012, che consente di ottenere un riconoscimento fino al 50% dei crediti formativi e concludere regolarmente il percorso di studi presso qualsiasi altro ente accreditato. Si precisa che restano in capo all'Operatore accreditato che prende in carico il discente per la conclusione del percorso formativo: Per tutti gli iscritti ad Accademia Arte Estetica ",
+  "termini": [
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 2,
+  "punteggio": 2,
+  "priorita": "media",
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
+  "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori/sistema-di-accreditamento---comunicazione-agli-operatori-accreditati-che-erogano-corsi-di-mcb-e-agli-studenti-di-kern-school-s-r-l-",
+  "source": "Regione Lombardia · Formazione e lavoro",
+  "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/accreditamento-operatori/sistema-di-accreditamento---comunicazione-agli-operatori-accreditati-che-erogano-corsi-di-mcb-e-agli-studenti-di-kern-school-s-r-l-",
+  "found": "2024-11-06",
+  "title": "Sistema di accreditamento - Comunicazione agli operatori accreditati che erogano corsi di MCB e agli studenti di Kern School S.r.l.",
+  "snippet": "arico il discente per la conclusione del percorso formativo: il riconoscimento dei crediti formativi, attualmente non oltre il 50%, comprensivi della valutazione titoli e della formazione attestata presso Kern School la verifica delle competenze acquisite presso Kern School la verifica delle ore di tirocinio effettuate in Lombardia la verifica riguardo al corso di provenienza svolto da Kern School, che non può essere in alcun modo uno dei corsi oggetto di giudizio pendente: ID n. 236347-249043 - 248816 - 256109 - 256107-241933 - 240375 - 239418 - 236346 - 236345 - 262304 - 262305 – 262307 - 26",
+  "testo": "L’Operatore Kern School S.r.l. è stato revocato dall’Albo degli Operatori accreditati per i servizi di Istruzione e Formazione Professionale – sez. B con Decreto n. 15554 del 17 ottobre 2024. Il Decreto di revoca, secondo quanto previsto dalla DGR 6696/2022, all.2, par. 5.8 stabilisce espressamente che: “Il provvedimento di sospensione o di revoca comporta l’immediato divieto per l’Accreditato di avviare l’erogazione di nuovi servizi, fatta salva la conclusione delle attività in corso nell’interesse dei destinatari”. Pertanto la decisione, comunicata dalla scuola a tutti gli allievi, di non continuare le attività è da imputarsi esclusivamente a scelte dell’operatore e non alla revoca dello stesso da parte di Regione Lombardia. Siamo a conoscenza che Kern School S.r.l. sta contattando i propri allievi per proporre la prosecuzione delle attività non concluse presso altre scuole accreditate. A tal proposito si informano gli enti accreditati e gli studenti che, tale suddetta prosecuzione presso altre scuole accreditate è attualmente preclusa per i corsi di seguito elencati a causa del giudizio attualmente pendente innanzi al TAR Lombardia: Invitiamo quindi gli enti e gli allievi frequentanti i suddetti corsi a non prendere accordi o proporre/accettare soluzioni sulla prosecuzione delle attività con altre scuole in quanto occorre attendere l’esito del giudizio pendente, la cui udienza di merito è fissata per il mese di aprile 2025. Si fa presente che Regione Lombardia si è già att",
+  "termini": [
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale"
+  ],
+  "full": true,
+  "regione": "Lombardia",
+  "tema": "Formazione",
+  "criteri": 2,
+  "punteggio": 2,
+  "priorita": "media",
+  "ruoli": [
+   "ente"
+  ]
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/home/servizi/la-rete-regionale-dei-servizi/rete-dei-servizi/avviamenti-a-selezione-di-cui-all-art-16-legge-n-56-87",
@@ -2143,7 +2813,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/regione-utile/osservatorio-contratti-pubblici",
@@ -2156,7 +2828,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/universita-e-formazione-accademica/riorientamento-drop-out-universitari",
@@ -2169,7 +2845,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/avviso-per-percorsi-triennali-iefp-sistema-duale-anni-formativi-2025-2028-e-2026-2029/",
@@ -2181,11 +2859,13 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse",
-   "formazione professionale"
+   "FSE+",
+   "Formazione professionale"
   ],
-  "punteggio": 4,
-  "priorita": "media"
+  "punteggio": 2,
+  "priorita": "media",
+  "criteri": 2,
+  "ruoli": []
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/home/pnrr/formazione-per-giardinieri-d-arte",
@@ -2197,10 +2877,12 @@
   "regione": "Campania",
   "tema": "GOL",
   "termini": [
-   "pnrr"
+   "PNRR"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://lavoro.regione.campania.it/index.php/home/formazione/formazione-professionale/esami-tav-tacit-percorsi-regionali",
@@ -2213,7 +2895,9 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/informazione-comunicazione-uso-del-marchio/",
@@ -2225,10 +2909,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 3,
-  "priorita": "bassa"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://fse.regione.campania.it/comitato-di-sorveglianza-por-fse-del-10-12-2020",
@@ -2240,10 +2926,12 @@
   "regione": "Campania",
   "tema": "FSE+",
   "termini": [
-   "fse"
+   "FSE+"
   ],
-  "punteggio": 6,
-  "priorita": "media"
+  "punteggio": 1,
+  "priorita": "bassa",
+  "criteri": 1,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/organizzazione/ufficio-transizione-al-digitale",
@@ -2256,7 +2944,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-professionale/calendario-scolastico-2026-2027",
@@ -2269,7 +2961,9 @@
   "tema": "Formazione",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": []
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/finanza-programmazione-statistica",
@@ -2282,7 +2976,11 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/regione-utile/marchio-ufficiale-regione-piemonte/logo-della-regione-piemonte",
@@ -2295,6 +2993,10 @@
   "tema": "GOL",
   "termini": [],
   "punteggio": 0,
-  "priorita": "bassa"
+  "priorita": "bassa",
+  "criteri": 0,
+  "ruoli": [
+   "progettista"
+  ]
  }
 ]
