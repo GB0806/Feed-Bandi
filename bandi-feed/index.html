@@ -92,7 +92,7 @@ function card(i) {
     chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
   a.append(top, m);
   for (const [t, c] of [[i.sintesi || (i.snippet && "…" + i.snippet + "…"), ""], [i.perche, "why"]]) if (t) a.append(el("p", c, t));
-  if ((i.termini || []).length) a.append(el("div", "chips")).lastChild.append(...i.termini.map(t => chip(t, "term")));
+  if ((i.termini || []).length) { const tc = el("div", "chips"); tc.append(...i.termini.map(t => chip(t, "term"))); a.append(tc); }
   return a;
 }
 
@@ -101,7 +101,7 @@ function render() {
   const q = $("q").value.toLowerCase();
   const rows = (f.tab === "salvate" ? Object.values(saved) : items)
     .filter(i => (!f.reg || i.regione === f.reg) && (!f.ruolo || (i.ruoli || []).includes(f.ruolo)) && (!f.alta || i.priorita === "alta") && JSON.stringify(i).toLowerCase().includes(q))
-    .sort(f.sort === "prio" ? (a, b) => (b.punteggio || 0) - (a.punteggio || 0) || b.found.localeCompare(a.found) : (a, b) => b.found.localeCompare(a.found));
+    .sort(f.sort === "prio" ? (a, b) => (b.punteggio || 0) - (a.punteggio || 0) || (b.found || "").localeCompare(a.found || "") : (a, b) => (b.found || "").localeCompare(a.found || ""));
   const list = $("list"); list.replaceChildren();
   if (!rows.length) { list.append(el("div", "empty", f.tab === "salvate" ? "Cartella vuota: usa «Salva» sulle schede di interesse." : items.length ? "Nessun risultato con questi filtri." : "Ancora nessun dato: premi «Aggiorna ora».")); return; }
   rows.forEach(i => list.append(card(i)));
@@ -139,7 +139,9 @@ async function refresh() {
   } catch (e) { status("Errore: " + e.message); } finally { $("go").disabled = false; }
 }
 $("go").onclick = refresh;
-fetch("data/items.json").then(r => r.json()).then(setItems).catch(() => status("Impossibile caricare data/items.json."));
+const BASE = /(\/|\.html)$/.test(location.pathname) ? "" : location.pathname.split("/").pop() + "/";   // funziona anche senza "/" finale
+fetch(BASE + "data/items.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+  .then(setItems, e => status("Impossibile caricare data/items.json (" + e.message + ")."));
 </script>
 </body>
 </html>
