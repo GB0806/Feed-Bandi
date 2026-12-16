@@ -5,38 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bandi e formazione</title>
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#667085;--line:#e3e6ea;--acc:#1553a6;--hi:#c2410c;--md:#b7791f;--ok:#2f855a;--chip:#eef1f5}
-@media(prefers-color-scheme:dark){:root{--bg:#101316;--card:#181c20;--fg:#e9ecef;--mut:#98a2ad;--line:#2a3036;--acc:#7db4ff;--hi:#fb923c;--md:#e3b341;--ok:#68d391;--chip:#232930}}
+:root{--bg:#f5f6f8;--card:#fff;--fg:#1b1f24;--mut:#667085;--line:#e3e6ea;--acc:#1553a6;--ok:#2f855a;--chip:#eef1f5;
+--g:#2e9d62;--o:#e87a1c;--y:#e2b100}
+@media(prefers-color-scheme:dark){:root{--bg:#101316;--card:#181c20;--fg:#e9ecef;--mut:#98a2ad;--line:#2a3036;--acc:#7db4ff;--ok:#68d391;--chip:#232930;
+--g:#4cc38a;--o:#f59a42;--y:#f2c94c}}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
 main{max-width:50rem;margin:0 auto;padding:1.25rem 1rem 3rem}
 header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
 h1{font-size:1.35rem;margin:0}
 button,input{font:inherit;color:var(--fg)}
-.btn{padding:.45rem .9rem;border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:8px;cursor:pointer}
+.btn{padding:.45rem .9rem;border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:8px;cursor:pointer;transition:background .2s}
+.btn:hover{background:color-mix(in srgb,var(--acc) 10%,transparent)}
 .btn:disabled{opacity:.5;cursor:wait}
 input[type=search]{width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .tabs{display:flex;gap:.25rem;margin:1rem 0 .6rem;border-bottom:1px solid var(--line)}
 .tab{padding:.45rem .9rem;border:0;background:none;color:var(--mut);cursor:pointer;border-bottom:2px solid transparent}
 .tab.on{color:var(--fg);border-color:var(--acc);font-weight:600}
 .row{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:.4rem 0}
-.row small{color:var(--mut);margin-right:.2rem}
+.row small{display:inline-block;min-width:4.2rem;color:var(--mut)}
+@media(max-width:559px){.row small{min-width:0;margin-right:.2rem}}
+@media(min-width:560px){#roles{padding-left:4.6rem}}
 .chip{display:inline-block;padding:.12rem .6rem;border-radius:999px;background:var(--chip);font-size:.82rem;color:var(--mut);border:1px solid transparent}
-button.chip{cursor:pointer;color:var(--fg)}
+button.chip{cursor:pointer;color:var(--fg);transition:background .2s}
 button.chip.on{background:var(--acc);color:var(--bg);font-weight:600}
-.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;padding:.9rem 1rem;margin:.7rem 0}
-.p-alta{border-left-color:var(--hi)}.p-media{border-left-color:var(--md)}
+
+/* card: colonna del pallino + contenuto */
+.card{--pc:var(--mut);display:grid;grid-template-columns:2.25rem 1fr;gap:.85rem;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.95rem 1rem;margin:.75rem 0;box-shadow:0 1px 2px rgba(0,0,0,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.lv-3{--pc:var(--g)}.lv-2{--pc:var(--o)}.lv-1{--pc:var(--y)}
+.card:hover,.card:focus-within{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,0,0,.35);
+  border-color:color-mix(in srgb,var(--pc) 55%,var(--line));
+  box-shadow:0 10px 28px -10px color-mix(in srgb,var(--pc) 60%,transparent),0 0 0 3px color-mix(in srgb,var(--pc) 15%,transparent)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-within{transform:none}.more{animation:none}}
+.dot{width:2.25rem;height:2.25rem;border-radius:50%;background:var(--pc);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums;box-shadow:0 0 0 4px color-mix(in srgb,var(--pc) 18%,transparent);cursor:help}
+.lv-1 .dot{color:#2b2100}
+@media(max-width:479px){.card{grid-template-columns:2rem 1fr;gap:.65rem;padding:.8rem}.dot{width:2rem;height:2rem;font-size:.85rem}}
+.body{min-width:0}
 .top{display:flex;justify-content:space-between;gap:.75rem;align-items:flex-start}
 .card h2{font-size:1.05rem;margin:0;line-height:1.35}
 .card a{color:var(--acc);text-decoration:none}.card a:hover{text-decoration:underline}
 .star{flex:none;border:1px solid var(--line);background:none;border-radius:8px;padding:.2rem .6rem;cursor:pointer;font-size:.85rem;color:var(--mut)}
-.star.on{color:var(--md);border-color:var(--md)}
+.star.on{color:var(--o);border-color:var(--o)}
 .chips{display:flex;gap:.35rem;flex-wrap:wrap;margin:.5rem 0 0}
-.date{color:var(--fg);font-weight:600}.reg{color:var(--acc)}
-.prio-alta{background:var(--hi);color:#fff}.prio-media{background:var(--md);color:#111}
-.role{color:var(--ok);border-color:var(--ok)}.warn{color:var(--hi);border-color:var(--hi)}.late{text-decoration:line-through}
-.term{font-size:.76rem}
-.card p{margin:.5rem 0 0;max-width:68ch}.why{color:var(--mut);font-size:.9rem}
+.date{color:var(--fg);font-weight:600}.reg{color:var(--acc)}.role{color:var(--ok);border-color:var(--ok)}
+.warn{color:var(--o);border-color:var(--o)}.late{text-decoration:line-through}.term{font-size:.76rem}
+.txt{margin:.6rem 0 0;max-width:68ch;line-height:1.6}
+.more{animation:fade .25s ease}@keyframes fade{from{opacity:0}to{opacity:1}}
+.link{background:none;border:0;padding:0;color:var(--acc);cursor:pointer;font-size:.9rem}.link:hover{text-decoration:underline}
+.why{margin:.4rem 0 0;color:var(--mut);font-size:.9rem}
 #status{color:var(--mut);font-size:.9rem;min-height:1.3rem}
 .empty{color:var(--mut);padding:2rem 0;text-align:center}
 </style>
@@ -46,7 +65,7 @@ button.chip.on{background:var(--acc);color:var(--bg);font-weight:600}
 <header><h1>Bandi e formazione</h1><button id="go" class="btn">Aggiorna ora</button></header>
 <input id="q" type="search" placeholder="Cerca per parola, ente, tema…" aria-label="Cerca">
 <div class="tabs" role="tablist"><button class="tab on" data-tab="tutte">Notizie</button><button class="tab" data-tab="salvate">Cartella priorità <span id="n"></span></button></div>
-<div class="row" id="roles"><small>Opportunità per</small></div>
+<div class="row" id="roles"></div>
 <div class="row" id="regs"><small>Regione</small></div>
 <div class="row" id="opts"><small>Ordina</small></div>
 <div id="status" role="status"></div>
@@ -60,48 +79,78 @@ const SUB = location.pathname.split("/").slice(2).filter(p => p && !p.endsWith("
 const read = () => { try { return JSON.parse(localStorage.getItem("salvate")) || {}; } catch { return {}; } };
 let items = [], saved = read(), f = {reg: "", ruolo: "", alta: false, sort: "data", tab: "tutte"};
 const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("it-IT", {day: "numeric", month: "short", year: "numeric"});
-const R = {"": "Tutte", formatore: "Formatore / docente", ente: "Ente di formazione", progettista: "Progettista / aziende"};
+const R = {"": "Tutti i ruoli", formatore: "Formatore / docente", ente: "Ente di formazione", progettista: "Progettista / aziende"};
 const status = t => $("status").textContent = t;
+const num = i => i.criteri ?? (i.termini || []).length;          // criteri soddisfatti
 
 function chip(text, cls) { return text ? el("span", "chip " + (cls || ""), text) : null; }
 function toggle(label, on, fn) { const b = el("button", "chip" + (on ? " on" : ""), label); b.onclick = fn; return b; }
 
 function controls() {
-  $("roles").replaceChildren($("roles").firstElementChild, ...Object.entries(R).map(([k, v]) => toggle(v, f.ruolo === k, () => { f.ruolo = k; render(); })));
+  $("roles").replaceChildren(...Object.entries(R).map(([k, v]) => toggle(v, f.ruolo === k, () => { f.ruolo = k; render(); })));
   const regs = ["", ...new Set(items.map(i => i.regione).filter(Boolean))];
   $("regs").replaceChildren($("regs").firstElementChild, ...regs.map(r => toggle(r || "Tutte", f.reg === r, () => { f.reg = r; render(); })));
   $("opts").replaceChildren($("opts").firstElementChild,
     toggle("Più recenti", f.sort === "data", () => { f.sort = "data"; render(); }),
     toggle("Priorità", f.sort === "prio", () => { f.sort = "prio"; render(); }),
-    toggle("Solo priorità alta", f.alta, () => { f.alta = !f.alta; render(); }));
+    toggle("Solo priorità alta (3+)", f.alta, () => { f.alta = !f.alta; render(); }));
   $("n").textContent = Object.keys(saved).length ? "(" + Object.keys(saved).length + ")" : "";
 }
 
+// taglia a fine frase (o parola) entro max caratteri, senza spezzare l'inizio
+function cut(s, max, min) {
+  if (s.length <= max) return [s, ""];
+  const w = s.slice(0, max), k = Math.max(w.lastIndexOf(". "), w.lastIndexOf("? "), w.lastIndexOf("! "));
+  const at = k >= min ? k + 1 : w.lastIndexOf(" ");
+  return [s.slice(0, at), s.slice(at)];
+}
+function preview(i) {   // [anteprima ~4-5 righe, seguito ~5-6 righe che riparte dal punto esatto]
+  const t = (i.testo || i.sintesi || i.snippet || "").replace(/\s+/g, " ").trim();
+  const small = innerWidth < 600, n1 = small ? 230 : 340, n2 = small ? 300 : 440;
+  const [a, rest] = cut(t, n1, n1 * .6), [b, tail] = cut(rest.trim(), n2, n2 * .6);
+  return [a, b ? " " + b + (tail ? "…" : "") : ""];
+}
+
 function card(i) {
-  const a = el("article", "card p-" + (i.priorita || "bassa")), top = el("div", "top"), h = el("h2"), l = el("a", "", i.title);
+  const n = num(i), a = el("article", "card lv-" + Math.min(n, 3)), body = el("div", "body");
+  const dot = el("div", "dot", n >= 3 ? "3+" : n ? String(n) : "–");
+  dot.title = n + (n === 1 ? " criterio soddisfatto" : " criteri soddisfatti") + (n ? ": " + i.termini.join(", ") : "");
+  dot.setAttribute("role", "img"); dot.setAttribute("aria-label", dot.title);
+  const top = el("div", "top"), h = el("h2"), l = el("a", "", i.title);
   l.href = i.url; l.target = "_blank"; l.rel = "noopener"; h.append(l);
   const s = el("button", "star" + (saved[i.id] ? " on" : ""), saved[i.id] ? "★ Salvata" : "☆ Salva");
-  s.title = "Salva tra le notizie di interesse";
+  s.title = "Salva nella cartella priorità";
   s.onclick = () => { saved[i.id] ? delete saved[i.id] : (saved[i.id] = i); localStorage.setItem("salvate", JSON.stringify(saved)); render(); };
   top.append(h, s);
-  const m = el("div", "chips");
   let sc = null;
   if (i.scadenza) { const d = Math.ceil((new Date(i.scadenza) - new Date()) / 864e5);
     sc = chip(d < 0 ? "Scaduta " + fmt(i.scadenza) : "Scade " + fmt(i.scadenza) + (d <= 14 ? " (" + d + " gg)" : ""), d < 0 ? "late" : d <= 14 ? "warn" : ""); }
-  m.append(...[chip(fmt(i.found), "date"), i.priorita && i.priorita !== "bassa" ? chip("Priorità " + i.priorita, "prio-" + i.priorita) : null,
-    chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
-  a.append(top, m);
-  for (const [t, c] of [[i.sintesi || (i.snippet && "…" + i.snippet + "…"), ""], [i.perche, "why"]]) if (t) a.append(el("p", c, t));
-  if ((i.termini || []).length) { const tc = el("div", "chips"); tc.append(...i.termini.map(t => chip(t, "term"))); a.append(tc); }
+  const m = el("div", "chips");
+  m.append(...[chip(fmt(i.found), "date"), chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
+  body.append(top, m);
+  const [pre, more] = preview(i);
+  if (pre) {
+    const p = el("p", "txt"); p.append(el("span", "", pre));
+    if (more) {
+      const ell = el("span", "", /[.!?;:]$/.test(pre) ? "" : "…"), ex = el("span", "more", more), t = el("button", "link", "Leggi di più");
+      ex.hidden = true; t.type = "button"; t.setAttribute("aria-expanded", "false");
+      t.onclick = () => { const open = ex.hidden; ex.hidden = !open; ell.hidden = open; t.textContent = open ? "Mostra meno" : "Leggi di più"; t.setAttribute("aria-expanded", String(open)); };
+      p.append(ell, ex, " ", t);
+    }
+    body.append(p);
+  }
+  if (i.perche) body.append(el("p", "why", i.perche));
+  if ((i.termini || []).length) { const tc = el("div", "chips"); tc.append(...i.termini.map(x => chip(x, "term"))); body.append(tc); }
+  a.append(dot, body);
   return a;
 }
 
 function render() {
   controls();
-  const q = $("q").value.toLowerCase();
+  const q = $("q").value.toLowerCase(), d = (a, b) => (b.found || "").localeCompare(a.found || "");
   const rows = (f.tab === "salvate" ? Object.values(saved) : items)
-    .filter(i => (!f.reg || i.regione === f.reg) && (!f.ruolo || (i.ruoli || []).includes(f.ruolo)) && (!f.alta || i.priorita === "alta") && JSON.stringify(i).toLowerCase().includes(q))
-    .sort(f.sort === "prio" ? (a, b) => (b.punteggio || 0) - (a.punteggio || 0) || (b.found || "").localeCompare(a.found || "") : (a, b) => (b.found || "").localeCompare(a.found || ""));
+    .filter(i => (!f.reg || i.regione === f.reg) && (!f.ruolo || (i.ruoli || []).includes(f.ruolo)) && (!f.alta || num(i) >= 3) && JSON.stringify(i).toLowerCase().includes(q))
+    .sort(f.sort === "prio" ? (a, b) => num(b) - num(a) || d(a, b) : d);
   const list = $("list"); list.replaceChildren();
   if (!rows.length) { list.append(el("div", "empty", f.tab === "salvate" ? "Cartella vuota: usa «Salva» sulle schede di interesse." : items.length ? "Nessun risultato con questi filtri." : "Ancora nessun dato: premi «Aggiorna ora».")); return; }
   rows.forEach(i => list.append(card(i)));
@@ -139,7 +188,7 @@ async function refresh() {
   } catch (e) { status("Errore: " + e.message); } finally { $("go").disabled = false; }
 }
 $("go").onclick = refresh;
-const BASE = /(\/|\.html)$/.test(location.pathname) ? "" : location.pathname.split("/").pop() + "/";   // funziona anche senza "/" finale
+const BASE = /(\/|\.html)$/.test(location.pathname) ? "" : location.pathname.split("/").pop() + "/";
 fetch(BASE + "data/items.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
   .then(setItems, e => status("Impossibile caricare data/items.json (" + e.message + ")."));
 </script>
