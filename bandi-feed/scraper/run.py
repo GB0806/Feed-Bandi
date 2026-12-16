@@ -16,7 +16,7 @@ AN = CFG["analysis"]
 ITEMS_F, SEEN_F = ROOT / "data" / "items.json", ROOT / "data" / "seen.json"
 def pat(t):
     t = t.lower()
-    return r"\b" + re.escape(t) + (r"\b" if len(t) <= 4 else "")
+    return r"\b" + re.escape(t) + (r"\b" if len(t) <= 4 and t[-1].isalnum() else "")
 
 
 TODAY = dt.date.today().isoformat()
@@ -36,23 +36,26 @@ MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno 
 
 
 def text_hits(text):
-    """(punti, termini) dei termini configurati trovati nel testo, in ordine di peso."""
-    low, pts, terms = text.lower(), 0, []
+    """(punti, criteri trovati, posizione del primo): ogni criterio conta una sola volta."""
+    low, pts, terms, pos = text.lower(), 0, [], None
     for g in CFG["priority"]:
-        for t in g["termini"]:
-            if re.search(pat(t), low):
+        for crit in g["termini"]:
+            variants = crit if isinstance(crit, list) else [crit]
+            ms = [m for m in (re.search(pat(v), low) for v in variants) if m]
+            if ms:
                 pts += g["peso"]
-                terms.append(t)
-    return pts, terms
+                terms.append(variants[0])
+                if pos is None:
+                    pos = min(m.start() for m in ms)
+    return pts, terms, pos
 
 
 def find_snippet(text, width=300):
-    """(estratto, termine) se il testo supera la soglia; l'estratto è centrato sul termine più pesante."""
-    pts, terms = text_hits(text)
+    """(estratto, criterio) se il testo supera la soglia; l'estratto è centrato sul criterio più pesante."""
+    pts, terms, pos = text_hits(text)
     if pts < CFG.get("soglia", 2):
         return None
-    m = re.search(pat(terms[0]), text.lower())
-    a, b = max(0, m.start() - width), min(len(text), m.end() + width)
+    a, b = max(0, pos - width), min(len(text), pos + width)
     return " ".join(text[a:b].split()), terms[0]
 
 
@@ -80,17 +83,14 @@ def page_date(soup, text):
 
 
 def score(it):
-    """Punteggio di priorità dai termini configurati (doppio se nel titolo)."""
-    text = " ".join(str(it.get(k) or "") for k in ("title", "sintesi", "snippet", "perche")).lower()
-    title = str(it.get("title") or "").lower()
-    pts, found = 0, []
-    for g in CFG["priority"]:
-        for t in g["termini"]:
-            if re.search(pat(t), text):
-                found.append(t)
-                pts += g["peso"] * (2 if re.search(pat(t), title) else 1)
-    it["termini"], it["punteggio"] = found[:8], pts
-    it["priorita"] = "alta" if pts >= 8 else "media" if pts >= 4 else "bassa"
+    """Criteri soddisfatti = criteri distinti trovati: 3+ alta (verde), 2 media (arancione), 1 bassa (gialla)."""
+    text = " ".join(str(it.get(k) or "") for k in ("title", "sintesi", "snippet", "perche", "testo")).lower()
+    if not it.get("full"):                      # i criteri delle pagine intere sono già stati calcolati
+        it["termini"] = text_hits(text)[1]
+    it["termini"] = list(dict.fromkeys(it.get("termini") or []))
+    n = len(it["termini"])
+    it["criteri"] = it["punteggio"] = n
+    it["priorita"] = "alta" if n >= 3 else "media" if n == 2 else "bassa"
     r = {x for x in (it.get("ruoli") or []) if x in CFG["ruoli"]}
     for ruolo, termini in CFG["ruoli"].items():
         if any(re.search(pat(t), text) for t in termini):
@@ -98,12 +98,14 @@ def score(it):
     it["ruoli"] = sorted(r)
 
 
-def to_items(source, url, date, text, title):
-    """Schede per un testo: con Claude se c'è la chiave, altrimenti solo l'estratto."""
+def to_items(source, url, date, text, title, body=None, terms=None):
+    """Schede per un testo: con Claude se c'è la chiave, altrimenti solo l'estratto.
+    body = inizio dell'articolo (per l'anteprima); terms = criteri trovati nel testo intero."""
     hit = find_snippet(text)
+    extra = {"termini": terms, "full": True} if terms else {}
     if not analyze.enabled():
         return [{"id": url, "source": source, "url": url, "found": date, "title": title,
-                 "snippet": hit[0]}] if hit else []
+                 "snippet": hit[0], "testo": body or hit[0], **extra}] if hit else []
     out = []
     for s in analyze.analyze(text, source, AN):
         try:
@@ -112,7 +114,8 @@ def to_items(source, url, date, text, title):
         except (TypeError, ValueError):
             continue
         out.append({"id": f"{url}::{str(s['titolo'])[:80]}", "source": source, "url": url,
-                    "found": date, "title": s["titolo"], **{k: s.get(k) for k in FIELDS}})
+                    "found": date, "title": s["titolo"], "testo": body or s.get("estratto"),
+                    **{k: s.get(k) for k in FIELDS}, **extra})
     return out
 
 
@@ -180,7 +183,10 @@ def scrape_site(src, seen):
             meta = soup.find("meta", attrs={"name": "description"})
             text = f"{title}. {meta.get('content', '') if meta else ''} {soup.get_text(' ')}"
             if find_snippet(text):
-                out += to_items(src["name"], u, page_date(soup, text) or TODAY, text, title)
+                box = soup.find("main") or soup.find("article") or soup
+                paras = [" ".join(p.get_text(" ").split()) for p in box.find_all("p")]
+                body = " ".join(p for p in paras if len(p) >= 60)[:1500] or None   # parte dal primo paragrafo vero
+                out += to_items(src["name"], u, page_date(soup, text) or TODAY, text, title, body, text_hits(text)[1])
             seen.add(u)
         except Exception as e:
             print(f"  {u}: {e}")
@@ -206,7 +212,7 @@ def main():
         items += [i for i in new if i["id"] not in known]
     for i in items:
         score(i)
-    items.sort(key=lambda i: (i["found"], i.get("punteggio") or 0), reverse=True)
+    items.sort(key=lambda i: (i["found"], i.get("criteri") or 0), reverse=True)
     ITEMS_F.write_text(json.dumps(items, ensure_ascii=False, indent=1), "utf-8")
     SEEN_F.write_text(json.dumps(sorted(seen), indent=0), "utf-8")
 
