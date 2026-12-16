@@ -1,20 +1,44 @@
 user_agent: "bandi-feed/0.3 (uso personale)"
 delay: 1
 
-# FILTRO E PRIORITÀ. Una notizia viene tenuta solo se contiene almeno uno di questi termini
-# con punteggio >= soglia. Ogni termine vale il peso del suo gruppo (doppio se è nel titolo).
-# Punteggio >= 8 priorità alta, >= 4 media. Termini di 4 lettere o meno (gol, fse, ifts) = parola intera.
+# CRITERI. Ogni voce è un criterio del tuo elenco: il primo nome è l'etichetta mostrata,
+# gli altri sono varianti dello STESSO criterio (non vengono mai contate due volte).
+# Priorità della notizia = numero di criteri distinti soddisfatti: 3+ verde, 2 arancione, 1 giallo.
+# Filtro: la notizia viene tenuta se la somma dei pesi dei criteri trovati è >= soglia
+# (peso 3 bandi/programmi, 2 corsi/percorsi, 1 termini generali). Parole di 4 lettere o meno = parola intera.
 soglia: 2
 priority:
   - gruppo: Bandi, finanziamenti e programmi
     peso: 3
-    termini: [gol, "garanzia di occupabilit", "fondi interprofessional", fondimpresa, fonarcom, fondirigenti, fse, pnrr, "avviso pubblico", "avvisi pubblici", "voucher formativ", "bando regional", "fondo nuove competenze", "formazione finanziata", "formazione gratuita", "corsi finanziati", "corsi gratuiti"]
+    termini:
+      - ["Programma GOL", gol, "garanzia di occupabilit"]
+      - ["Fondi interprofessionali", "fondi interprofessional", fondimpresa, fonarcom, fondirigenti]
+      - ["FSE+", fse, "fondo sociale europeo"]
+      - [PNRR]
+      - ["Avvisi pubblici formazione", "avviso pubblico", "avvisi pubblici"]
+      - ["Voucher formativi", voucher]
+      - ["Bando regionale formazione", "bando regional", "bandi regional"]
+      - ["Fondo Nuove Competenze"]
   - gruppo: Corsi e percorsi
     peso: 2
-    termini: ["its academy", "istruzione tecnica superiore", ifts, "master universitar", "alta formazione", bootcamp, academy, apprendistato, tirocin]
+    termini:
+      - ["Corsi di formazione finanziati / gratuiti", "corsi finanziati", "corsi gratuiti", "formazione finanziata", "formazione gratuita", "corsi di formazione gratuit"]
+      - ["ITS Academy", "istruzione tecnica superiore"]
+      - [IFTS, "istruzione e formazione tecnica superiore"]
+      - ["Master universitari / Alta formazione", "master universitar", "alta formazione"]
+      - [Bootcamp]
+      - ["Academy aziendali", "academy aziendal", "corporate academy"]
+      - ["Apprendistato / Tirocini formativi", apprendistato, tirocin]
   - gruppo: Termini generali e istituzionali
     peso: 1
-    termini: ["formazione professionale", "politiche attive", riqualificazione, reskilling, upskilling, orientamento, "competenze digitali", "soft skills", "hard skills", "apprendimento permanente", "lifelong learning", "certificazione delle competenze"]
+    termini:
+      - ["Formazione professionale"]
+      - ["Politiche attive del lavoro", "politiche attive"]
+      - ["Riqualificazione / Reskilling / Upskilling", riqualificazione, reskilling, upskilling]
+      - ["Orientamento professionale", orientamento]
+      - ["Competenze digitali / Soft skills / Hard skills", "competenze digitali", "soft skills", "hard skills"]
+      - ["Apprendimento permanente", "lifelong learning"]
+      - ["Certificazione delle competenze"]
 
 # RUOLI: per chi è l'opportunità (Claude li assegna, queste parole li completano).
 ruoli:
