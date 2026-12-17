@@ -121,6 +121,36 @@
   ]
  },
  {
+  "id": "https://www.regione.piemonte.it/web/temi/sviluppo/sviluppo-energetico-sostenibile",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/sviluppo/sviluppo-energetico-sostenibile",
+  "found": "2026-12-17",
+  "title": "Sviluppo energetico sostenibile",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Grazie al Piano energetico ambientale regionale, la Regione Piemonte, attraverso misure e progetti finanziati dai fondi europei, supporta i Comuni e attiva sistemi di incentivazione finalizzati all’aumento dell’efficienza energetica, all’utilizzo di fonti rinnovabili e al contenimento dei consumi, in linea con le strategie di politica energetica messe in campo dal Clean Energy Package, il Quadro per il clima e l’energia 2030. Regione Piemonte coordina inoltre la razionalizzazione e lo sviluppo di infrastrutture e reti energetiche sul territorio e promuove la sensibilizzazione sulle tematiche energetiche. Le Comunità dell’Energia Rinnovabile (CER) rappresentano un modello localmente efficace di ... Misura di accompagnamento alla progettazione di interventi strategici per l’efficientamento ... 400 milioni di euro di incentivi per interventi di efficienza energetica e produzione di energia ... Programma Interreg Francia-Italia ALCOTRA 2021-2027 Tematica: Cambiamenti climatici e rischi ... Un progetto finanziato dalla Commissione Europea per aumentare il tasso di riqualificazione ... Programma Interreg Francia-Italia ALCOTRA 2021-2027 Tematica: Energie rinnovabili Programma Interreg Spazio Alpino 2021-2027 Tematica: efficienza energetica Il progetto EU PEERS mira a creare una comunità europea di one-stop-shop (sportelli energia) con ... REAHUB ha ricevuto un finanziamento dal programma LIFE-2025-CET dell'Unione Europea nell'ambito ... Il SIPEE è la piattaforma informativa che ges",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Riqualificazione / Reskilling / Upskilling",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 9,
+  "punteggio": 9,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
   "id": "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro/istruzione/0-6-anni-servizi-contributi",
   "source": "Regione Piemonte · Programma GOL",
   "url": "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro/istruzione/0-6-anni-servizi-contributi",
@@ -1539,6 +1569,268 @@
   "priorita": "alta",
   "ruoli": [
    "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/mobilita-trasporti/opere-infrastrutturali-strategiche",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/mobilita-trasporti/opere-infrastrutturali-strategiche",
+  "found": "2026-12-17",
+  "title": "Opere infrastrutturali strategiche",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "La Regione Piemonte gestisce le procedure connesse alla realizzazione delle infrastrutture ritenute strategiche, provvedendo, sulla base della vigente normativa, ad intervenire nella realizzazione di queste grandi infrastrutture con tutte le attività necessarie alle loro diverse fasi di concerto con tutti gli altri soggetti coinvolti. Prolungamento Ovest della Linea 1 della Metropolitana di Torino Raddoppio dell'unico traforo stradale che collega Italia e Francia Il progetto della Nuova linea ferroviaria Torino Lione si inserisce nella rete di trasporto europea ... Nuova linea ferroviaria tra Liguria e Piemonte, di cui si prevede l'attivazione nel 2022",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/mobilita-trasporti/controllo-servizi-infrastrutture-tpl",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/mobilita-trasporti/controllo-servizi-infrastrutture-tpl",
+  "found": "2026-12-17",
+  "title": "Controllo su servizi e infrastrutture di TPL",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "L’attività regionale di controllo è rivolta ad accertare l'efficacia e l'efficienza dei servizi di trasporto pubblico locale e regionale, delle infrastrutture di supporto e dell’utilizzo dei finanziamenti destinati ai servizi di trasporto pubblico e alla realizzazione dei programmi di investimento settoriali. L’attività di controllo è svolta tramite indagini mirate con accessi ai veicoli, agli impianti, nonché alle infrastrutture a supporto dei servizi di TPL; viene inoltre condotto un approfondito monitoraggio per fornire una valutazione complessiva dei servizi, nella prospettiva di una piena tutela dell’interesse dei cittadini. Attività di controllo sui servizi di trasporto pubblico locale e regionale. L’attività di controllo, effettuata sulle infrastrutture regionali di interscambio ... Normativa sul controllo, monitoraggio e vigilanza sui servizi e le infrastrutture del TPL",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/calamita-naturali/emergenze-sismiche-censimento-danni",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/calamita-naturali/emergenze-sismiche-censimento-danni",
+  "found": "2026-12-17",
+  "title": "Emergenze sismiche, censimento danni",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "A seguito di un evento sismico risulta fondamentale la pianificazione delle attività dedicate al censimento dei danni agli edifici e, in particolare, alla raccolta delle richieste di sopralluogo da parte dei cittadini, alla gestione delle campagne di rilevamento finalizzate alle verifiche di agibilità delle strutture ed all’archiviazione dei relativi esiti, a supporto delle successive fasi post-evento (ricostruzione e ritorno alla normalità). Un fondamentale contributo al miglioramento delle connesse procedure è stato fornito dal sistema Erikus, realizzato da Regione Piemonte e Arpa Piemonte in collaborazione con il Dipartimento della Protezione Civile, già sperimentato ed utilizzato negli anni 2016, 2017 e 2018 in occasione di esercitazioni nazionali ed eventi sismici significativi (Centro Italia e Ischia). Il rilevamento dell’agibilità delle costruzioni e l'organizzazione e gestione della funzione ... Il sistema Erikus (Emergenze Richieste Unità Strutturali) consente, nell’ambito della Funzione ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/difesa-suolo/strumenti-per-difesa-suolo",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/difesa-suolo/strumenti-per-difesa-suolo",
+  "found": "2026-12-17",
+  "title": "Strumenti per la difesa del suolo",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "I principali strumenti per la difesa del suolo sono di carattere normativo, informativo e illustrativo. In particolare in questa sezione sono consultabili le deliberazioni della Giunta regionale, le informazioni relative al Piano di gstione del rischio alluvioni (PGRA) e le mappe relative al Piano di assetto idrogeologico (PAI) e alla direttiva alluvioni. La Rilocalizzazione degli insediamenti è un obiettivo del Piano stralcio per l’Assetto ... Il PAI è lo strumento giuridico per la difesa idrogeologica del territorio da frane e alluvioni Il SICOD raccoglie, organizza e gestisce le informazioni relative alle opere di difesa La direttiva promuove un approccio a livello comunitario nella valutazione dei rischi di alluvione Il PGRA orienta l'azione delle amministrazioni nella gestione del rischio alluvionale I Professionisti incaricati della progettazione idraulica di opere su corsi d'acqua piemontesi ... Il servizio fornito permette di consultare i temi della difesa del suolo disponibili sul geoportale.",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/protezione-civile/programmazione-pianificazione",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/protezione-civile/programmazione-pianificazione",
+  "found": "2026-12-17",
+  "title": "Programmazione e pianificazione",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "E' attraverso queste attività di prevenzione non strutturale, finalizzate alla conoscenza del territorio, sia in termini di rischio che di opportunità, che si definiscono le più ottimali strategie operative ed il modello d'intervento funzionali alla preparazione della risposta operativa di Protezione civile, per una più efficace ed efficiente gestione degli eventi calamitosi potenziali o in atto. Il disciplinare regolamenta l'emissione e la gestione delle allerte meteoidrologiche ... La sala operativa della protezione civile regionale è il cuore pulsante dell'attività ... Con i Piani Comunali si organizza l'attività di protezione civile in prevenzione e in emergenza A tre anni dalla prima approvazione delle \"Linee guida per la realizzazione di interventi di ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/protezione-civile/telecomunicazioni-sistema-informativo",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/protezione-civile/telecomunicazioni-sistema-informativo",
+  "found": "2026-12-17",
+  "title": "Telecomunicazioni e sistema informativo",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Uno dei requisiti fondamentali per una efficiente gestione degli eventi di Protezione civile è la possibilità di disporre, da parte degli organismi che controllano l’evoluzione delle emergenze e coordinano gli interventi e le risorse dispiegate sul territorio, di mezzi di comunicazione efficienti e sicuri, secondo standard di affidabilità e disponibilità che i sistemi ordinari non sono in grado di garantire. La protezione civile necessita di sistemi di comunicazione efficaci e sicuri anche in emergenza Il Sistena Informativo di PROtezione Civile (SIPROC) raccoglie i servizi erogati a supporto delle ... Le componenti satellitari del Settore Protezione Civile e Anti Incendi Boschivi della Regione ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/prevenzione-rischio-sismico",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/prevenzione-rischio-sismico",
+  "found": "2026-12-17",
+  "title": "Prevenzione del rischio sismico",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "In questa sezione sono richiamati i principali riferimenti normativi e le indicazioni tecnico-procedurali definite a partire dalla sismicità del territorio regionale e dalla classificazione sismica vigente. Sono inoltre descritte le ulteriori iniziative intraprese dall’Amministrazione regionale per quanto riguarda la ricerca, l'informazione e la definizione di adeguate politiche di intervento e gestione del territorio, con l’obiettivo di accrescere la cultura e la consapevolezza del rischio associato agli eventi sismici. Su tutto il territorio regionale ogni costruzione, riparazione e sopraelevazione di consistenza ... La vigilanza urbanistico-edilizia sul territorio è una competenza specifica del comune ma per ... A partire dagli studi di pericolosità sismica, le Regioni hanno il compito di classificare il ... Il Piemonte è caratterizzato da una sismicità relativamente frequente, anche se di intensità ... Il processo di sviluppo di una cultura della prevenzione del rischio sismico nella politica delle ... La Regione Piemonte, attraverso il Settore Sismico, partecipa all'attuazione del programma ... La Microzonazione Sismica (MS) rappresenta uno strumento di riconosciuta validità per analizzare ... L'analisi CLE dell’insediamento urbano viene condotta in concomitanza agli studi di ... Portale telematico per costruzioni in zona sismica - MUDE Open Per le pratiche strutturali in corso e depositate sino al 30.09.2019 in formato cartaceo, o ... A partire dal 1908, dopo lo storico",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/prevenzione-rischio-sismico/vulnerabilita-sismica-delle-costruzioni",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/prevenzione-rischio-sismico/vulnerabilita-sismica-delle-costruzioni",
+  "found": "2026-12-17",
+  "title": "Vulnerabilità sismica delle costruzioni",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "La vulnerabilità di una costruzione nei confronti di un evento sismico è rappresentata dalla sua predisposizione a subire danneggiamenti e crolli. Le procedure per la valutazione della vulnerabilità sismica possono essere condotte con diversi gradi di approfondimento e complessità di calcolo: da stime più qualitative, basate sul rilievo mediante schede delle principali caratteristiche degli elementi costitutivi dell’edificio, a complesse analisi numeriche (verifiche sismiche), secondo quanto previsto dalle norme tecniche per le costruzioni vigenti. Elenco dei finanziamenti pubblici destinati ad interventi di mitigazione del rischio sismico Al fine di migliorare la conoscenza sulla vulnerabilità degli edifici ed opere infrastrutturali ... L'attuazione di politiche di riduzione del rischio sismico non può prescindere dalla conoscenza ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/sanita/veterinaria-salute-alimentare",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/sanita/veterinaria-salute-alimentare",
+  "found": "2026-12-17",
+  "title": "Veterinaria e salute alimentare",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Il sistema dei controlli pubblici per la tutela della sicurezza alimentare dal luogo di produzione alla tavola dei consumatori. La salute e il benessere degli animali domestici e in allevamento. In questa area sono disponibili i principali strumenti di programmazione e gestione delle attività, atti di indirizzo regionali, modulistica e servizi. Manuali di buone pratiche per la gestione degli allevamenti e la tutela del benessere degli ... Il commercio e l’utilizzo dei prodotti fitosanitari, che proteggono i vegetali da parassiti e ... La Regione Piemonte programma i controlli ufficiali per la sicurezza alimentare e per il benessere ... Il benessere e il rispetto degli animali da compagnia sono condizioni indispensabili anche per la ... Consigli e raccomandazioni per una corretta gestione degli alimenti in ambito domestico La disciplina regionale delle attività e terapie assistite con animali (pet therapy) Norme regionali inerenti la notifica all’Asl dell’attività di produzione, trasporto, ... Norme e provvedimenti inerenti i laboratori che svolgono analisi per l’autocontrollo nelle ... Disposizioni per l’autorizzazione alla vendita di prodotti fitosanitari e relativi coadiuvanti - ... Modulistica necessaria per comunicare all’Asl e al SUAP l’attività di produzione, trasporto, ... Procedure e modulistica per la domanda di iscrizione all'elenco regionale dei laboratori che ... Modulistica da utilizzare per presentare la domanda di riconoscimento da parte di alcune tipologie ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "formatore",
    "progettista"
   ]
  },
@@ -3883,6 +4175,35 @@
   ]
  },
  {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/geologia-prevenzione-rischio-geologico",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/geologia-prevenzione-rischio-geologico",
+  "found": "2026-08-03",
+  "title": "Geologia e prevenzione del rischio geologico",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Per prevenzione del rischio geologico si intende un insieme di azioni volte a ridurre il livello di rischio connesso con processi naturali quali frane, attività fluviali e torrentizie, valanghe, che potrebbero causare danni a persone, attività e cose. In questo campo la Regione Piemonte interviene tramite azioni quali: lo sviluppo delle conoscenze e la strutturazione delle informazioni (piani, studi, monitoraggi, basi-dati); la pianificazione del territorio, per evitare la presenza di strutture o infrastrutture in aree potenzialmente coinvolte da eventi naturali; la programmazione delle opere ingegneristiche di contrasto; le misure di protezione civile (sistemi di allertamento, preparazione alle situazioni di emergenza, interventi in emergenza); la diffusione delle informazioni per lo sviluppo di una “cultura della prevenzione”. Le frane sono fenomeni molto diffusi in Piemonte; gli inventari regionali ne individuano circa 35000 I rischi idrogeologici devono essere affrontati tramite interventi strutturali e non strutturali Sono previste tre fasi: indagini, interpretazione e pianificazione Gli strumenti pianificatori sono fondamentali per la prevenzione del rischio geologico La Regione Piemonte esprime un parere che riassume le considerazioni di tipo geologico ed idraulico Le Commissioni Locali Valanghe sono organi tecnici consultivi che supportano i sindaci ... Attività di prevenzione svolte dalle strutture tecniche regionali per affrontare le problematiche ... Programma Inte",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
   "id": "https://fse.regione.campania.it/programma-scuola-viva-manifestazione-di-interesse-per-le-annualita-2027-e-2028/",
   "source": "Regione Campania · FSE+",
   "url": "https://fse.regione.campania.it/programma-scuola-viva-manifestazione-di-interesse-per-le-annualita-2027-e-2028/",
@@ -4615,6 +4936,35 @@
   ]
  },
  {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/calamita-naturali/danni-alle-strutture-infrastrutture-pubbliche",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/calamita-naturali/danni-alle-strutture-infrastrutture-pubbliche",
+  "found": "2025-04-17",
+  "title": "Danni alle strutture e infrastrutture pubbliche",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "In questa sezione vengono descritte le procedure generali da mettere in atto qualora, nel caso di calamità naturali, si verifichino danni alle strutture e infrastrutture pubbliche. Sono inoltre riportate informazioni dettagliate sugli ultimi accadimenti calamitosi in Piemonte. Il Dipartimento della Protezione Civile della Presidenza del Consiglio dei Ministri si occupa delle ... Il Dipartimento di Protezione Civile, nel caso di eventi calamitosi per i quali sia stato ... L'attività di ricognizione e di quantificazione dei danni, svolta dalle Amministrazioni competenti ... Lo stato di emergenza è una misura adottata dal Governo per fronteggiare, con mezzi e poteri ... Nelle giornate dal 15 al 17 aprile 2025 precipitazioni forti e localmente molto forti hanno ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
   "id": "https://fse.regione.campania.it/voucher-per-laccesso-ai-nidi-anno-2025-2026-avviso/",
   "source": "Regione Campania · FSE+",
   "url": "https://fse.regione.campania.it/voucher-per-laccesso-ai-nidi-anno-2025-2026-avviso/",
@@ -4689,6 +5039,35 @@
   "priorita": "bassa",
   "criteri": 0,
   "ruoli": []
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/tributi/tassa-automobilistica-bollo-auto",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/tributi/tassa-automobilistica-bollo-auto",
+  "found": "2023-12-31",
+  "title": "Tassa automobilistica (bollo auto)",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Guida alla tassa automobilistica: informazioni, normativa, modulistica e relativi servizi a disposizione dei contribuenti. Modalità di utilizzo del servizio di domiciliazione bancaria L’assistente digitale dedicato alla tassa automobilistica è sempre attivo Scadenze e termini ordinari di pagamento della tassa automobilistica Modalità di pagamento elettronico della tassa automobilistica Luoghi fisici e canali on-line presso cui è possibile pagare la tassa automobilistica Soggetti e veicoli che possono beneficiare delle esenzioni dal bollo auto per persone con ... Servizio di gestione dei pagamenti destinato alle società proprietarie di flotte di veicoli Sistema riservato ai rivenditori d'auto che hanno acquisito veicoli fino al 31/12/2023 Applicativo riservato ai rivenditori d'auto che acquisiscono veicoli dal 1° gennaio 2024",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.piemonte.it/web/amministrazione/regione-utile/osservatorio-contratti-pubblici",
@@ -4834,6 +5213,35 @@
   "ruoli": []
  },
  {
+  "id": "https://www.regione.piemonte.it/web/temi/sanita/organizzazione-strutture-sanitarie",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/sanita/organizzazione-strutture-sanitarie",
+  "found": "2021-05-18",
+  "title": "Organizzazione e strutture sanitarie",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Il modello organizzativo e le strutture del sistema sanitario regionale: indirizzi e recapiti di Aziende sanitarie locali, Aziende Ospedaliere e Aziende Ospedaliero Universitarie. Le modalità per il conferimento degli incarichi, le graduatorie e l’elenco delle zone carenti di assistenza, le strutture private accreditate col SSN. Le case di cura private sono stabilimenti sanitari gestiti da privati che provvedono a ricovero, ... La D.G.R. n. 11-3223 del 18/05/2021 stabilisce i criteri per il reclutamento temporaneo del ... I soggetti privati che intendono esercitare l'attività sanitaria devono avere specifica ... Le modalità per accedere al conferimento degli incarichi di Pediatria: requisiti di ammissione, ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
+ },
+ {
   "id": "https://fse.regione.campania.it/comitato-di-sorveglianza-por-fse-del-10-12-2020",
   "source": "Regione Campania · FSE+",
   "url": "https://fse.regione.campania.it/comitato-di-sorveglianza-por-fse-del-10-12-2020",
@@ -4849,6 +5257,35 @@
   "priorita": "bassa",
   "criteri": 1,
   "ruoli": []
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/prevenzione-rischio-sismico/procedure-ambito-edilizio-urbanistico",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/prevenzione-rischio-sismico/procedure-ambito-edilizio-urbanistico",
+  "found": "2019-09-30",
+  "title": "Procedure in ambito edilizio ed urbanistico",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "La classificazione sismica suddivide il territorio regionale, su base comunale, in zone a diversa pericolosità per le quali sono stabilite specifiche procedure di gestione e controllo, di severità proporzionata al terremoto atteso, sia sulle attività di pianificazione, sia sulle attività edilizie (costruzioni), verificando la corretta applicazione della normativa di settore. Su tutto il territorio regionale ogni costruzione, riparazione e sopraelevazione di consistenza ... Il processo di sviluppo di una cultura della prevenzione del rischio sismico nella politica delle ... La vigilanza urbanistico-edilizia sul territorio è una competenza specifica del comune ma per ... In molti comuni piemontesi vi sono delle frazioni definite \"abitati consolidare\", in cui è ... Portale telematico per costruzioni in zona sismica - MUDE Open Per le pratiche strutturali in corso e depositate sino al 30.09.2019 in formato cartaceo, o ... A partire dal 1908, dopo lo storico terremoto di Messina, la prevenzione sismica ha cominciato a ... Di seguito si riporta l'elenco dei modelli connessi alle nuove procedure di gestione e controllo ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
+  ]
  },
  {
   "id": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/formazione-per-il-lavoro/poc-spao---programma-operativo-complementare-al-programma-operativo-nazionale--sistemi-di-politiche-attive-per-l-occupazione-",
@@ -4915,6 +5352,35 @@
   "priorita": "bassa",
   "criteri": 0,
   "ruoli": [
+   "progettista"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/difesa-suolo/rendis-programmazione-degli-interventi/rendis-web",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/difesa-suolo/rendis-programmazione-degli-interventi/rendis-web",
+  "found": "2015-05-28",
+  "title": "RENDIS-web",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Repertorio dei progetti per la difesa del suolo di cui viene chiesto il finanziamento Repertorio Nazionale degli interventi per la Difesa del Suolo. Il sistema Rendis-web, previsto dal DPCM 28 maggio 2015, è il database informatico in gestione all’ISPRA (Istituto Superiore per la Protezione e la ricerca ambientale) e impiegato dal Ministero dell’Ambiente per ricevere dalle Regioni le proposte di finanziamento di interventi ai sensi del citato DPCM. L’accesso al sistema è riservato alle regioni, alle Autorità di distretto ed al Ministero dell’ Ambiente. Il sistema è schematizzato in diverse schede di dettaglio da compilare sulla base delle informazioni contenute negli elaborati progettuali o note agli uffici regionali, al fine di estrapolare un punteggio complessivo per ogni intervento, utile alla definizione di una graduatoria complessiva degli interventi stessi. Le informazioni richieste hanno un carattere prevalentemente tecnico-pianificatorio (classificazione dell’area, esposizione e vulnerabilità dell’area, effetti dell’intervento sul territorio con la valutazione della riduzione del rischio).",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
    "progettista"
   ]
  },
@@ -5018,6 +5484,35 @@
   "ruoli": [
    "ente",
    "formatore"
+  ]
+ },
+ {
+  "id": "https://www.regione.piemonte.it/web/temi/mobilita-trasporti/sistema-informativo-regionale-dei-trasporti",
+  "source": "Regione Piemonte · Programma GOL",
+  "url": "https://www.regione.piemonte.it/web/temi/mobilita-trasporti/sistema-informativo-regionale-dei-trasporti",
+  "found": "2000-01-04",
+  "title": "Sistema Informativo Regionale dei Trasporti",
+  "snippet": "per la competitività delle imprese MIP – Mettersi in proprio Sostegno all’imprenditorialità Ammortizzatori sociali Accreditamento dei servizi al lavoro Consigliera di parità Conciliazione e welfare aziendale Edilizia scolastica Orientamento Programma GOL Osservatorio regionale mercato del lavoro Mobilità e trasporti BIP - Biglietto Integrato Piemonte Mobilità Ciclistica Diritti dei passeggeri del Trasporto Pubblico Viabilità e Sicurezza stradale Rete ferroviaria Navigazione interna",
+  "testo": "Il Sistema Informativo Regionale Trasporti è lo strumento per l'esercizio delle funzioni istituzionali di pianificazione, programmazione e controllo in materia di trasporto pubblico locale e regionale della Regione Piemonte. Rilevazione e dati degli incidenti stradali sul territorio piemontese La legge regionale 4 gennaio 2000, n. 1 definisce gli strumenti e la governance del sistema ...",
+  "termini": [
+   "Programma GOL",
+   "FSE+",
+   "PNRR",
+   "Voucher formativi",
+   "Apprendistato / Tirocini formativi",
+   "Formazione professionale",
+   "Orientamento professionale",
+   "Certificazione delle competenze"
+  ],
+  "full": true,
+  "regione": "Piemonte",
+  "tema": "GOL",
+  "criteri": 8,
+  "punteggio": 8,
+  "priorita": "alta",
+  "ruoli": [
+   "ente",
+   "progettista"
   ]
  }
 ]
