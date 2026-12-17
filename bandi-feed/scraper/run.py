@@ -26,10 +26,17 @@ S.headers["User-Agent"] = CFG.get("user_agent", "bandi-feed")
 
 
 def get(url):
-    r = S.get(url, timeout=90)
-    r.raise_for_status()
-    time.sleep(CFG.get("delay", 1))
-    return r
+    """GET con 3 tentativi sui timeout/errori di connessione (gli errori HTTP come 403/404 non si ripetono)."""
+    for attempt in range(3):
+        try:
+            r = S.get(url, timeout=(15, 60))
+            r.raise_for_status()
+            time.sleep(CFG.get("delay", 1))
+            return r
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 2:
+                raise
+            time.sleep(4 * (attempt + 1))
 
 
 MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
