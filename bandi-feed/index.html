@@ -80,6 +80,8 @@ const read = () => { try { return JSON.parse(localStorage.getItem("salvate")) ||
 let items = [], saved = read(), f = {reg: "", ruolo: "", alta: false, sort: "data", tab: "tutte"};
 const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("it-IT", {day: "numeric", month: "short", year: "numeric"});
 const R = {"": "Tutti i ruoli", formatore: "Formatore / docente", ente: "Ente di formazione", progettista: "Progettista / aziende"};
+const TODAY = new Date().toISOString().slice(0, 10), CUTOFF = new Date(Date.now() - 183 * 864e5).toISOString().slice(0, 10);
+const alive = i => !(i.scadenza && i.scadenza < TODAY) && (i.found || "") >= CUTOFF;   // scadute o oltre 1 anno: nascoste (in cartella restano)
 const status = t => $("status").textContent = t;
 const num = i => i.criteri ?? (i.termini || []).length;          // criteri soddisfatti
 
@@ -126,7 +128,7 @@ function card(i) {
   if (i.scadenza) { const d = Math.ceil((new Date(i.scadenza) - new Date()) / 864e5);
     sc = chip(d < 0 ? "Scaduta " + fmt(i.scadenza) : "Scade " + fmt(i.scadenza) + (d <= 14 ? " (" + d + " gg)" : ""), d < 0 ? "late" : d <= 14 ? "warn" : ""); }
   const m = el("div", "chips");
-  m.append(...[chip(fmt(i.found), "date"), chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
+  m.append(...[(i.senza_data ? chip("Rilevata il " + fmt(i.found), "date") : chip(fmt(i.found), "date")), chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
   body.append(top, m);
   const [pre, more] = preview(i);
   if (pre) {
@@ -148,7 +150,7 @@ function card(i) {
 function render() {
   controls();
   const q = $("q").value.toLowerCase(), d = (a, b) => (b.found || "").localeCompare(a.found || "");
-  const rows = (f.tab === "salvate" ? Object.values(saved) : items)
+  const rows = (f.tab === "salvate" ? Object.values(saved) : items.filter(alive))
     .filter(i => (!f.reg || i.regione === f.reg) && (!f.ruolo || (i.ruoli || []).includes(f.ruolo)) && (!f.alta || num(i) >= 3) && JSON.stringify(i).toLowerCase().includes(q))
     .sort(f.sort === "prio" ? (a, b) => num(b) - num(a) || d(a, b) : d);
   const list = $("list"); list.replaceChildren();
