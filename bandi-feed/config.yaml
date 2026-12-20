@@ -97,7 +97,7 @@ sources:
 # La sezione "bandi" è quella configurata sopra (archivio data/items.json).
 sezioni:
   mepa:
-    analisi: false              # nessuna valutazione dell'AI: criteri e dati vengono solo dalle fonti
+    analisi: note               # se l'analisi di Claude è attiva aggiunge solo una nota (sintesi e motivo): criteri, priorità e dati restano quelli della fonte
     soglia: 1                   # basta 1 corrispondenza (giallo); 2 arancione; 3+ verde
     max_candidati: 1000
     tieni_se_aperta: true       # una procedura ancora aperta resta anche se pubblicata prima del limite di max_giorni
