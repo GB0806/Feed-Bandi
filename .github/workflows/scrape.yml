@@ -24,6 +24,8 @@ jobs:
           cache: pip
           cache-dependency-path: bandi/requirements.txt
       - run: pip install -r requirements.txt
+      - name: Browser per il MEPA (pagine caricate via JavaScript)
+        run: python -m playwright install --with-deps chromium
       - id: raccogli
         run: python scraper/run.py raccogli
       - name: Analisi con Claude (abbonamento)
