@@ -3,6 +3,11 @@ name: scrape
 on:
   schedule: [{cron: "0 5,17 * * *"}]     # due volte al giorno (05:00 e 17:00 UTC)
   workflow_dispatch:                     # avvio manuale e pulsante della pagina
+    inputs:
+      analisi_claude:
+        description: Esegui anche l'analisi con Claude (abbonamento)
+        type: boolean
+        default: false
 permissions:
   contents: write
   id-token: write                        # richiesto dall'azione di Claude Code
@@ -28,8 +33,9 @@ jobs:
         run: python -m playwright install --with-deps chromium
       - id: raccogli
         run: python scraper/run.py raccogli
-      - name: Analisi con Claude (abbonamento)
-        if: steps.raccogli.outputs.n != '0'
+      - name: Analisi con Claude (facoltativa, spenta di default)
+        # si attiva con la variabile del repository ANALISI_CLAUDE = true, oppure spuntando la casella in un avvio manuale
+        if: steps.raccogli.outputs.n != '0' && (inputs.analisi_claude == true || vars.ANALISI_CLAUDE == 'true')
         continue-on-error: true          # se fallisce, si tengono comunque gli estratti
         uses: anthropics/claude-code-action@v1
         with:
