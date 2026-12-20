@@ -91,3 +91,121 @@ sources:
   - {name: "Regione Piemonte · Bandi", regione: Piemonte, tema: FSE+, type: site, url: "https://bandi.regione.piemonte.it/", hosts: [regione.piemonte.it], max_pages_per_run: 30,
      listing_pages: ["https://bandi.regione.piemonte.it/contributi-finanziamenti"],
      link_patterns: ['bandi\.regione\.piemonte\.it/contributi-finanziamenti/[^/]+$']}
+
+# ====================== SEZIONI AGGIUNTIVE ======================
+# Ogni sezione ha fonti, criteri e archivio propri (data/<sezione>-items.json).
+# La sezione "bandi" è quella configurata sopra (archivio data/items.json).
+sezioni:
+  mepa:
+    analisi: false              # nessuna valutazione dell'AI: criteri e dati vengono solo dalle fonti
+    soglia: 1                   # basta 1 corrispondenza (giallo); 2 arancione; 3+ verde
+    max_candidati: 1000
+    tieni_se_aperta: true       # una procedura ancora aperta resta anche se pubblicata prima del limite di max_giorni
+    scadenza_da_testo: false    # la scadenza è solo quella dichiarata dalla fonte
+    dedup: true                 # stessa procedura da fonti diverse = un solo risultato (CIG o titolo+ente)
+    ruoli: {}
+    analysis: {min_rilevanza: 1, profile: "-"}
+    # Codici CPV verificati su documenti di gara e avvisi ufficiali (descrizioni quelle della nomenclatura CPV).
+    # Non aggiungere codici senza averne verificato la descrizione ufficiale.
+    cpv:
+      criterio: "CPV formazione"
+      codici:
+        "80500000-9": "Servizi di formazione"
+        "80530000-8": "Servizi di formazione professionale"
+        "79632000-3": "Servizi di formazione del personale"
+        "80420000-4": "Servizi di e-learning"
+        "80550000-4": "Servizi di formazione in materia di sicurezza"
+        "80510000-2": "Specialist training services (denominazione UE in inglese)"
+        "80531000-5": "Industrial and technical training services (denominazione UE in inglese)"
+        "80570000-0": "Personal development training services (denominazione UE in inglese)"
+    # Ogni voce = un criterio; il primo nome è l'etichetta, gli altri sono sinonimi dello stesso criterio.
+    priority:
+      - gruppo: Formazione e istruzione
+        tipo: diretta
+        peso: 1
+        termini:
+          - ["Servizi di formazione", "corsi di formazione", "attività di formazione", "attività formative"]
+          - ["Formazione professionale"]
+          - ["Formazione aziendale"]
+          - ["Formazione continua"]
+          - ["Formazione obbligatoria"]
+          - ["Formazione finanziata"]
+          - ["Formazione del personale"]
+          - ["Formazione dipendenti pubblici", "formazione dei dipendenti pubblici"]
+          - ["Formazione manageriale"]
+          - ["Formazione specialistica"]
+          - ["Formazione tecnica"]
+          - ["Formazione digitale"]
+          - ["Formazione informatica"]
+          - ["Formazione linguistica"]
+          - ["Aggiornamento professionale"]
+          - ["Riqualificazione professionale"]
+          - ["Addestramento"]
+          - ["Coaching"]
+          - ["Tutoraggio"]
+          - ["E-learning", "elearning", "e learning", "FAD", "formazione a distanza"]
+          - ["Didattica"]
+          - ["Docenza"]
+          - ["Servizi formativi"]
+          - ["Progettazione formativa"]
+      - gruppo: Sicurezza sul lavoro
+        tipo: diretta
+        peso: 1
+        termini:
+          - ["Formazione sicurezza", "formazione in materia di sicurezza", "formazione sulla sicurezza"]
+          - ["D.Lgs. 81/2008", "81/2008", "d.lgs 81/08", "testo unico sicurezza"]
+          - ["Formazione lavoratori", "formazione dei lavoratori", "formazione per i lavoratori", "formazione per lavoratori"]
+          - ["Formazione preposti", "formazione dei preposti", "formazione per preposti", "formazione per i preposti"]
+          - ["Formazione dirigenti", "formazione dei dirigenti", "formazione per dirigenti", "formazione per i dirigenti"]
+          - [RSPP]
+          - [ASPP]
+          - [RLS]
+          - [Antincendio]
+          - ["Primo soccorso"]
+          - ["PES/PAV/PEI", "pes pav", "pes e pav"]
+          - [HACCP]
+          - ["Aggiornamento sicurezza", "aggiornamento in materia di sicurezza"]
+      - gruppo: Consulenza e servizi collegati
+        tipo: correlata
+        peso: 1
+        termini:
+          - ["Progettazione corsi"]
+          - ["Organizzazione corsi"]
+          - ["Gestione attività formative"]
+          - ["Servizi di formazione e consulenza"]
+          - ["Analisi dei fabbisogni formativi", "fabbisogni formativi"]
+          - ["Valutazione delle competenze"]
+          - ["Orientamento professionale"]
+          - ["Bilancio delle competenze"]
+          - ["Certificazione delle competenze"]
+          - ["Servizi di accompagnamento al lavoro", "accompagnamento al lavoro"]
+          - ["Politiche attive del lavoro"]
+          - ["Riqualificazione e inserimento lavorativo", "inserimento lavorativo"]
+    sources:
+      - name: "MEPA · Acquisti in Rete PA"
+        type: mepa              # pagine caricate via JavaScript: serve un browser (Playwright)
+        fonte: MEPA
+        url: "https://www.acquistinretepa.it/"
+        listing_pages:                # elenchi pubblici; per altri filtri (es. Altri bandi) applicali sul sito e incolla qui l'indirizzo
+          - "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO"
+          - "https://www.acquistinretepa.it/opencms/vetrina_bandi.html"
+        max_pagine: 5                 # pagine di risultati lette per elenco
+        schede: ["https://www.acquistinretepa.it/opencms/opencms/scheda_bando.html?idBando=a3650b72ff192ef4"]
+        max_pages_per_run: 15
+      - name: "ANAC · Open Data (OCDS)"
+        type: anac_ocds
+        fonte: ANAC
+        url: "https://dati.anticorruzione.it/opendata"
+        # Il portale è basato su CKAN: l'elenco dei file si ottiene dall'API (come fa il Open Contracting Partnership).
+        api: "https://dati.anticorruzione.it/opendata/api/3/action/package_search?q=ocds&rows=100"
+        pagina: "https://dati.anticorruzione.it/opendata/ocds"   # alternativa: cerca i file nella pagina
+        schema_mensile: "https://dati.anticorruzione.it/opendata/download/dataset/ocds/filesystem/bulk/{anno}/{mese:02d}.json"   # schema storico, da verificare
+        files: []
+        max_file: 2
+        max_mb: 400
+  proloco:
+    attiva: false               # sezione predisposta, nessuna fonte ancora configurata
+    sources: []
+    ruoli: {}
+    priority: []
+    analysis: {min_rilevanza: 1, profile: "-"}
