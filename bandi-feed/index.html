@@ -12,12 +12,30 @@
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
 main{max-width:50rem;margin:0 auto;padding:1.25rem 1rem 3rem}
-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
-h1{font-size:1.35rem;margin:0}
 button,input{font:inherit;color:var(--fg)}
-.btn{padding:.45rem .9rem;border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:8px;cursor:pointer;transition:background .2s}
+
+/* header e menu */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:50rem;margin:0 auto;padding:.6rem 1rem;display:flex;align-items:center;gap:.9rem}
+.brand{font-weight:700;color:var(--fg);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:.25rem;margin-left:.5rem;flex:1}
+nav a{padding:.4rem .8rem;border-radius:8px;color:var(--mut);text-decoration:none;font-weight:600;font-size:.86rem;letter-spacing:.03em;transition:background .2s,color .2s}
+nav a:hover{background:var(--chip);color:var(--fg)}
+nav a.on{background:var(--acc);color:var(--bg)}
+.burger{display:none;border:1px solid var(--line);background:none;border-radius:8px;padding:.3rem .65rem;cursor:pointer;font-size:1.1rem;margin-left:auto}
+.btn{padding:.45rem .9rem;border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:8px;cursor:pointer;transition:background .2s;white-space:nowrap}
 .btn:hover{background:color-mix(in srgb,var(--acc) 10%,transparent)}
 .btn:disabled{opacity:.5;cursor:wait}
+@media(max-width:640px){
+  .burger{display:inline-block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;margin:0;padding:.4rem 1rem .7rem;background:var(--card);border-bottom:1px solid var(--line)}
+  nav.open{display:flex}
+  nav a{padding:.75rem .8rem;font-size:.95rem}
+  .brand{font-size:.95rem}
+}
+
+h1{font-size:1.35rem;margin:0 0 .25rem}
+.sub{margin:0 0 1rem;color:var(--mut);font-size:.92rem;max-width:62ch}
 input[type=search]{width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .tabs{display:flex;gap:.25rem;margin:1rem 0 .6rem;border-bottom:1px solid var(--line)}
 .tab{padding:.45rem .9rem;border:0;background:none;color:var(--mut);cursor:pointer;border-bottom:2px solid transparent}
@@ -25,7 +43,7 @@ input[type=search]{width:100%;padding:.55rem .8rem;border:1px solid var(--line);
 .row{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:.4rem 0}
 .row small{display:inline-block;min-width:4.2rem;color:var(--mut)}
 @media(max-width:559px){.row small{min-width:0;margin-right:.2rem}}
-@media(min-width:560px){#roles{padding-left:4.6rem}}
+@media(min-width:560px){.row.nolabel{padding-left:4.6rem}}
 .chip{display:inline-block;padding:.12rem .6rem;border-radius:999px;background:var(--chip);font-size:.82rem;color:var(--mut);border:1px solid transparent}
 button.chip{cursor:pointer;color:var(--fg);transition:background .2s}
 button.chip.on{background:var(--acc);color:var(--bg);font-weight:600}
@@ -52,51 +70,80 @@ button.chip.on{background:var(--acc);color:var(--bg);font-weight:600}
 .chips{display:flex;gap:.35rem;flex-wrap:wrap;margin:.5rem 0 0}
 .date{color:var(--fg);font-weight:600}.reg{color:var(--acc)}.role{color:var(--ok);border-color:var(--ok)}
 .warn{color:var(--o);border-color:var(--o)}.late{text-decoration:line-through}.term{font-size:.76rem}
+.src{color:var(--acc);border-color:var(--acc)}.dir{background:var(--ok);color:var(--bg);font-weight:600}.cor{border-color:var(--mut)}
+.cpv.on{color:var(--ok);border-color:var(--ok);font-weight:600}
 .txt{margin:.6rem 0 0;max-width:68ch;line-height:1.6}
 .more{animation:fade .25s ease}@keyframes fade{from{opacity:0}to{opacity:1}}
 .link{background:none;border:0;padding:0;color:var(--acc);cursor:pointer;font-size:.9rem}.link:hover{text-decoration:underline}
 .why{margin:.4rem 0 0;color:var(--mut);font-size:.9rem}
+.fonti-card{margin:.55rem 0 0;font-size:.82rem;color:var(--mut)}.fonti-card a{margin-right:.6rem}
 #status{color:var(--mut);font-size:.9rem;min-height:1.3rem}
 .empty{color:var(--mut);padding:2rem 0;text-align:center}
+.stato{margin:.4rem 0;font-size:.85rem;color:var(--mut)}.stato summary{cursor:pointer}
+.stato li{margin:.15rem 0}.on-ok{color:var(--ok)}.on-ko{color:var(--o)}
+.mods{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin-top:1rem}
+.mod{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:1rem}
+.mod h2{font-size:1rem;margin:0 0 .35rem}.mod p{margin:0 0 .6rem;color:var(--mut);font-size:.9rem}
 </style>
 </head>
 <body>
-<main>
-<header><h1>Bandi e formazione</h1><button id="go" class="btn">Aggiorna ora</button></header>
-<input id="q" type="search" placeholder="Cerca per parola, ente, tema…" aria-label="Cerca">
-<div class="tabs" role="tablist"><button class="tab on" data-tab="tutte">Notizie</button><button class="tab" data-tab="salvate">Cartella priorità <span id="n"></span></button></div>
-<div class="row" id="roles"></div>
-<div class="row" id="regs"><small>Regione</small></div>
-<div class="row" id="opts"><small>Ordina</small></div>
-<div id="status" role="status"></div>
-<div id="list"></div>
-</main>
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="#bandi">Bandi e formazione</a>
+  <button id="burger" class="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Sezioni">
+    <a href="#bandi" data-s="bandi">NEWS BANDI</a>
+    <a href="#mepa" data-s="mepa">MEPA</a>
+    <a href="#proloco" data-s="proloco">PROLOCO</a>
+  </nav>
+  <button id="go" class="btn">Aggiorna ora</button>
+</div></header>
+<main><div id="status" role="status"></div><div id="view"></div></main>
 <script>
 const $ = id => document.getElementById(id);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const OWNER = location.hostname.split(".")[0], REPO = location.pathname.split("/")[1];
 const SUB = location.pathname.split("/").slice(2).filter(p => p && !p.endsWith(".html")).join("/");
-const read = () => { try { return JSON.parse(localStorage.getItem("salvate")) || {}; } catch { return {}; } };
-let items = [], saved = read(), f = {reg: "", ruolo: "", alta: false, sort: "data", tab: "tutte"};
-const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("it-IT", {day: "numeric", month: "short", year: "numeric"});
-const R = {"": "Tutti i ruoli", formatore: "Formatore / docente", ente: "Ente di formazione", progettista: "Progettista / aziende"};
+const BASE = /(\/|\.html)$/.test(location.pathname) ? "" : location.pathname.split("/").pop() + "/";
 const TODAY = new Date().toISOString().slice(0, 10), CUTOFF = new Date(Date.now() - 183 * 864e5).toISOString().slice(0, 10);
-const alive = i => !(i.scadenza && i.scadenza < TODAY) && (i.found || "") >= CUTOFF;   // scadute o oltre 1 anno: nascoste (in cartella restano)
+const fmt = d => d ? new Date(d + "T00:00:00").toLocaleDateString("it-IT", {day: "numeric", month: "short", year: "numeric"}) : "";
+const eur = v => typeof v === "number" ? v.toLocaleString("it-IT", {style: "currency", currency: "EUR", maximumFractionDigits: 0}) : v;
+const R = {"": "Tutti i ruoli", formatore: "Formatore / docente", ente: "Ente di formazione", progettista: "Progettista / aziende"};
 const status = t => $("status").textContent = t;
 const num = i => i.criteri ?? (i.termini || []).length;          // criteri soddisfatti
 
+// ---- sezioni: ognuna con i propri dati; PROLOCO è solo una struttura a moduli
+const SEZ = {
+  bandi: {file: "data/items.json", salvate: "salvate", tab: "Notizie", titolo: "News bandi",
+    sotto: "Bandi, avvisi, finanziamenti e opportunità per la formazione: regionali, nazionali ed europee."},
+  mepa: {file: "data/mepa-items.json", salvate: "salvate-mepa", tab: "Opportunità", mepa: true, apertaResta: true, titolo: "MEPA e acquisti pubblici",
+    sotto: "Procedure di acquisto pertinenti ai servizi di formazione da Acquisti in Rete PA e dagli open data ANAC. Sono due fonti distinte: una procedura ANAC non è per questo un'opportunità MEPA."},
+  proloco: {titolo: "PROLOCO", sotto: "Sezione dedicata a bandi, finanziamenti e iniziative per le Pro Loco e le associazioni di promozione territoriale.",
+    moduli: [{titolo: "Fonti", testo: "Nessuna fonte configurata."}, {titolo: "Criteri di ricerca", testo: "Nessun criterio definito."},
+             {titolo: "Risultati", testo: "Non ci sono ancora risultati da mostrare."}]}
+};
+const read = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } };
+const S = {};
+for (const k in SEZ) S[k] = {items: null, miss: false, saved: SEZ[k].salvate ? read(SEZ[k].salvate) : {},
+  f: {reg: "", ruolo: "", pert: "", fonte: "", alta: false, sort: "data", tab: "tutte", q: ""}};
+let cur = "bandi", stato = {};
+
+const alive = (i, k) => !(i.scadenza && i.scadenza < TODAY) && ((SEZ[k].apertaResta && i.scadenza) || (i.found || "") >= CUTOFF);   // scadute o troppo vecchie: nascoste (in cartella restano)
 function chip(text, cls) { return text ? el("span", "chip " + (cls || ""), text) : null; }
 function toggle(label, on, fn) { const b = el("button", "chip" + (on ? " on" : ""), label); b.onclick = fn; return b; }
+function row(label, opts, key) {
+  const r = el("div", label ? "row" : "row nolabel"); if (label) r.append(el("small", "", label));
+  r.append(...opts.map(([v, t]) => toggle(t, S[cur].f[key] === v, () => { S[cur].f[key] = v; render(); })));
+  return r;
+}
 
 function controls() {
-  $("roles").replaceChildren(...Object.entries(R).map(([k, v]) => toggle(v, f.ruolo === k, () => { f.ruolo = k; render(); })));
-  const regs = ["", ...new Set(items.map(i => i.regione).filter(Boolean))];
-  $("regs").replaceChildren($("regs").firstElementChild, ...regs.map(r => toggle(r || "Tutte", f.reg === r, () => { f.reg = r; render(); })));
-  $("opts").replaceChildren($("opts").firstElementChild,
-    toggle("Più recenti", f.sort === "data", () => { f.sort = "data"; render(); }),
-    toggle("Priorità", f.sort === "prio", () => { f.sort = "prio"; render(); }),
-    toggle("Solo priorità alta (3+)", f.alta, () => { f.alta = !f.alta; render(); }));
-  $("n").textContent = Object.keys(saved).length ? "(" + Object.keys(saved).length + ")" : "";
+  const k = cur, s = SEZ[k], f = S[k].f, items = S[k].items || [], box = $("filters"); box.replaceChildren();
+  const uniq = key => ["", ...new Set(items.map(i => i[key]).filter(Boolean))].map(v => [v, v || "Tutte"]);
+  if (s.mepa) box.append(row("Pertinenza", [["", "Tutte"], ["diretta", "Diretta"], ["correlata", "Correlata"]], "pert"), row("Fonte", uniq("fonte_tipo"), "fonte"));
+  else box.append(row("", Object.entries(R), "ruolo"), row("Regione", uniq("regione"), "reg"));
+  const o = row("Ordina", [["data", "Più recenti"], ["prio", "Priorità"], ...(s.mepa ? [["scad", "Scadenza vicina"]] : [])], "sort");
+  o.append(toggle("Solo priorità alta (3+)", f.alta, () => { f.alta = !f.alta; render(); })); box.append(o);
+  $("n").textContent = Object.keys(S[k].saved).length ? "(" + Object.keys(S[k].saved).length + ")" : "";
 }
 
 // taglia a fine frase (o parola) entro max caratteri, senza spezzare l'inizio
@@ -113,22 +160,25 @@ function preview(i) {   // [anteprima ~4-5 righe, seguito ~5-6 righe che riparte
   return [a, b ? " " + b + (tail ? "…" : "") : ""];
 }
 
-function card(i) {
-  const n = num(i), a = el("article", "card lv-" + Math.min(n, 3)), body = el("div", "body");
+function card(i, k) {
+  const s = SEZ[k], st = S[k], n = num(i), a = el("article", "card lv-" + Math.min(n, 3)), body = el("div", "body");
   const dot = el("div", "dot", n >= 3 ? "3+" : n ? String(n) : "–");
   dot.title = n + (n === 1 ? " criterio soddisfatto" : " criteri soddisfatti") + (n ? ": " + i.termini.join(", ") : "");
   dot.setAttribute("role", "img"); dot.setAttribute("aria-label", dot.title);
   const top = el("div", "top"), h = el("h2"), l = el("a", "", i.title);
   l.href = i.url; l.target = "_blank"; l.rel = "noopener"; h.append(l);
-  const s = el("button", "star" + (saved[i.id] ? " on" : ""), saved[i.id] ? "★ Salvata" : "☆ Salva");
-  s.title = "Salva nella cartella priorità";
-  s.onclick = () => { saved[i.id] ? delete saved[i.id] : (saved[i.id] = i); localStorage.setItem("salvate", JSON.stringify(saved)); render(); };
-  top.append(h, s);
+  const sv = el("button", "star" + (st.saved[i.id] ? " on" : ""), st.saved[i.id] ? "★ Salvata" : "☆ Salva");
+  sv.title = "Salva nella cartella priorità";
+  sv.onclick = () => { st.saved[i.id] ? delete st.saved[i.id] : (st.saved[i.id] = i); localStorage.setItem(s.salvate, JSON.stringify(st.saved)); render(); };
+  top.append(h, sv);
   let sc = null;
   if (i.scadenza) { const d = Math.ceil((new Date(i.scadenza) - new Date()) / 864e5);
     sc = chip(d < 0 ? "Scaduta " + fmt(i.scadenza) : "Scade " + fmt(i.scadenza) + (d <= 14 ? " (" + d + " gg)" : ""), d < 0 ? "late" : d <= 14 ? "warn" : ""); }
+  const data = i.senza_data ? chip("Rilevata il " + fmt(i.found), "date") : chip((s.mepa ? "Pubblicata " : "") + fmt(i.found), "date");
   const m = el("div", "chips");
-  m.append(...[(i.senza_data ? chip("Rilevata il " + fmt(i.found), "date") : chip(fmt(i.found), "date")), chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
+  if (s.mepa) m.append(...[data, sc, i.fonte_tipo && chip(i.fonte_tipo, "src"), i.pertinenza && chip(i.pertinenza === "diretta" ? "Diretta" : "Correlata", i.pertinenza === "diretta" ? "dir" : "cor"),
+    chip(i.ente), chip(i.tipo), chip(eur(i.importo)), i.cig && chip("CIG " + i.cig)].filter(Boolean));
+  else m.append(...[data, chip(i.regione, "reg"), chip(i.source), ...(i.ruoli || []).map(r => chip(R[r], "role")), chip(i.tipo), sc, chip(i.importo)].filter(Boolean));
   body.append(top, m);
   const [pre, more] = preview(i);
   if (pre) {
@@ -142,30 +192,88 @@ function card(i) {
     body.append(p);
   }
   if (i.perche) body.append(el("p", "why", i.perche));
-  if ((i.termini || []).length) { const tc = el("div", "chips"); tc.append(...i.termini.map(x => chip(x, "term"))); body.append(tc); }
+  const tc = el("div", "chips");
+  tc.append(...(i.termini || []).map(x => chip(x, "term")), ...(i.cpv || []).map(c => chip("CPV " + c, "term cpv" + ((i.cpv_match || []).includes(c) ? " on" : ""))));
+  if (tc.children.length) body.append(tc);
+  if (s.mepa && (i.fonti || []).length) {
+    const f = el("div", "fonti-card", "Fonti ufficiali: ");
+    f.append(...i.fonti.map(x => { const a2 = el("a", "", x.nome); a2.href = x.url; a2.target = "_blank"; a2.rel = "noopener"; return a2; }));
+    body.append(f);
+  }
   a.append(dot, body);
   return a;
 }
 
-function render() {
-  controls();
-  const q = $("q").value.toLowerCase(), d = (a, b) => (b.found || "").localeCompare(a.found || "");
-  const rows = (f.tab === "salvate" ? Object.values(saved) : items.filter(alive))
-    .filter(i => (!f.reg || i.regione === f.reg) && (!f.ruolo || (i.ruoli || []).includes(f.ruolo)) && (!f.alta || num(i) >= 3) && JSON.stringify(i).toLowerCase().includes(q))
-    .sort(f.sort === "prio" ? (a, b) => num(b) - num(a) || d(a, b) : d);
-  const list = $("list"); list.replaceChildren();
-  if (!rows.length) { list.append(el("div", "empty", f.tab === "salvate" ? "Cartella vuota: usa «Salva» sulle schede di interesse." : items.length ? "Nessun risultato con questi filtri." : "Ancora nessun dato: premi «Aggiorna ora».")); return; }
-  rows.forEach(i => list.append(card(i)));
+function vuoto(k) {
+  const st = S[k], s = SEZ[k], fonti = Object.values(stato[k] || {});
+  if (st.f.tab === "salvate") return "Cartella vuota: usa «Salva» sulle schede di interesse.";
+  if (st.items === null) return "Caricamento…";
+  if (st.items.length && (st.items || []).some(i => alive(i, k))) return "Nessun risultato con questi filtri.";
+  if (fonti.length && fonti.every(x => !x.ok)) return "Dati non disponibili: nessuna fonte ha risposto. Dettagli in «Stato delle fonti».";
+  if (fonti.length) return s.mepa ? "Nessuna opportunità pertinente ai servizi di formazione trovata nelle fonti consultate." : "Nessun risultato al momento.";
+  return "Ancora nessun dato per questa sezione: premi «Aggiorna ora».";
 }
 
-document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
-  f.tab = b.dataset.tab; document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b)); render(); });
-$("q").oninput = render;
-function setItems(d) { items = d; render(); }
+function statoBox() {
+  const k = cur, box = $("stato"), fonti = Object.entries(stato[k] || {});
+  if (!box) return; box.replaceChildren();
+  if (!fonti.length) return;
+  const d = el("details", "stato"); d.append(el("summary", "", "Stato delle fonti"));
+  const ul = el("ul");
+  for (const [nome, v] of fonti) { const li = el("li"); li.append(el("span", v.ok ? "on-ok" : "on-ko", v.ok ? "● " : "▲ "), nome + ": " + (v.ok ? "consultata" : "non disponibile") + " (" + v.msg + (v.quando ? ", " + v.quando : "") + ")"); ul.append(li); }
+  d.append(ul); box.append(d);
+}
 
+function render() {
+  const k = cur, st = S[k], f = st.f; controls(); statoBox();
+  const q = f.q.toLowerCase(), d = (a, b) => (b.found || "").localeCompare(a.found || "");
+  const rows = (f.tab === "salvate" ? Object.values(st.saved) : (st.items || []).filter(i => alive(i, k)))
+    .filter(i => (!f.reg || i.regione === f.reg) && (!f.ruolo || (i.ruoli || []).includes(f.ruolo)) && (!f.pert || i.pertinenza === f.pert) &&
+      (!f.fonte || i.fonte_tipo === f.fonte || (i.fonti || []).some(x => x.nome.includes(f.fonte))) && (!f.alta || num(i) >= 3) && JSON.stringify(i).toLowerCase().includes(q))
+    .sort(f.sort === "prio" ? (a, b) => num(b) - num(a) || d(a, b) : f.sort === "scad" ? (a, b) => (a.scadenza || "9999").localeCompare(b.scadenza || "9999") : d);
+  const list = $("list"); list.replaceChildren();
+  if (!rows.length) { list.append(el("div", "empty", vuoto(k))); return; }
+  rows.forEach(i => list.append(card(i, k)));
+}
+
+function show(k) {
+  cur = k;
+  document.querySelectorAll("#nav a").forEach(a => { const on = a.dataset.s === k; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
+  $("nav").classList.remove("open"); $("burger").setAttribute("aria-expanded", "false");
+  const s = SEZ[k], v = $("view"); v.replaceChildren(); document.title = s.titolo + " · Bandi e formazione";
+  v.append(el("h1", "", s.titolo), el("p", "sub", s.sotto));
+  if (s.moduli) {                                  // struttura modulare, nessun contenuto simulato
+    const g = el("div", "mods");
+    for (const m of s.moduli) { const c = el("section", "mod"); c.append(el("h2", "", m.titolo), el("p", "", m.testo), chip("Da configurare")); g.append(c); }
+    v.append(g); return;
+  }
+  const q = el("input"); q.type = "search"; q.id = "q"; q.placeholder = "Cerca per parola, ente, codice…"; q.setAttribute("aria-label", "Cerca"); q.value = S[k].f.q;
+  q.oninput = () => { S[k].f.q = q.value; render(); };
+  const tabs = el("div", "tabs"); tabs.setAttribute("role", "tablist");
+  for (const [id, label] of [["tutte", s.tab], ["salvate", "Cartella priorità"]]) {
+    const b = el("button", "tab" + (S[k].f.tab === id ? " on" : ""), label + (id === "salvate" ? " " : "")); b.dataset.tab = id;
+    if (id === "salvate") { const sp = el("span"); sp.id = "n"; b.append(sp); }
+    b.onclick = () => { S[k].f.tab = id; tabs.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b)); render(); };
+    tabs.append(b);
+  }
+  const filters = el("div"); filters.id = "filters"; const sb = el("div"); sb.id = "stato"; const list = el("div"); list.id = "list";
+  v.append(q, tabs, filters, sb, list);
+  render();
+  if (S[k].items === null) load(k);
+}
+
+function load(k) {
+  const st = S[k];
+  fetch(BASE + SEZ[k].file).then(r => { if (r.status === 404) { st.miss = true; return []; } if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(d => { st.items = d; if (cur === k) render(); },
+          e => { st.items = []; status("Impossibile caricare " + SEZ[k].file + " (" + e.message + ")."); if (cur === k) render(); });
+}
+
+// ---- aggiornamento: avvia il workflow GitHub e rilegge i dati
 const gh = (path, opt = {}) => fetch(`https://api.github.com/repos/${OWNER}/${REPO}${path}`, {...opt,
   headers: {Authorization: "Bearer " + localStorage.getItem("ghToken"), Accept: "application/vnd.github+json", ...opt.headers}});
 const wait = ms => new Promise(r => setTimeout(r, ms));
+const apiJson = async f => { const r = await gh("/contents/" + (SUB ? SUB + "/" : "") + f, {headers: {Accept: "application/vnd.github.raw+json"}}); if (!r.ok) throw new Error(r.status); return r.json(); };
 async function refresh() {
   if (!localStorage.getItem("ghToken")) {
     const t = prompt("Token GitHub (fine-grained, solo questo repository, permesso Actions: lettura e scrittura):");
@@ -176,23 +284,28 @@ async function refresh() {
     const since = Date.now() - 60000;
     const r = await gh("/actions/workflows/scrape.yml/dispatches", {method: "POST", body: JSON.stringify({ref: "main"})});
     if (!r.ok) { if (r.status < 500) localStorage.removeItem("ghToken"); throw new Error("richiesta rifiutata (" + r.status + "): controlla token e permessi"); }
-    for (let n = 0; n < 60; n++) {
+    for (let n = 0; n < 90; n++) {
       await wait(10000); status("Ricerca in corso…");
       const runs = await (await gh("/actions/runs?event=workflow_dispatch&per_page=3")).json();
       const run = (runs.workflow_runs || []).find(x => Date.parse(x.created_at) >= since);
       if (run && run.status === "completed") {
         if (run.conclusion !== "success") throw new Error("la ricerca è terminata con errore: " + run.html_url);
-        const d = await (await gh("/contents/" + (SUB ? SUB + "/" : "") + "data/items.json", {headers: {Accept: "application/vnd.github.raw+json"}})).json();
-        setItems(d); status("Aggiornato."); return;
+        for (const k of Object.keys(SEZ).filter(k => SEZ[k].file)) { try { S[k].items = await apiJson(SEZ[k].file); } catch {} }
+        try { stato = await apiJson("data/stato.json"); } catch {}
+        render(); status("Aggiornato."); return;
       }
     }
     status("La ricerca richiede più tempo del previsto: ricarica la pagina tra poco.");
   } catch (e) { status("Errore: " + e.message); } finally { $("go").disabled = false; }
 }
+
+// ---- navigazione (nessun ricaricamento: cambia solo il #)
+const route = () => { const k = location.hash.slice(1); show(SEZ[k] ? k : "bandi"); };
+window.addEventListener("hashchange", route);
+$("burger").onclick = () => { const o = $("nav").classList.toggle("open"); $("burger").setAttribute("aria-expanded", String(o)); };
 $("go").onclick = refresh;
-const BASE = /(\/|\.html)$/.test(location.pathname) ? "" : location.pathname.split("/").pop() + "/";
-fetch(BASE + "data/items.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-  .then(setItems, e => status("Impossibile caricare data/items.json (" + e.message + ")."));
+fetch(BASE + "data/stato.json").then(r => r.ok ? r.json() : {}).then(d => { stato = d; if (SEZ[cur] && !SEZ[cur].moduli) render(); }).catch(() => {});
+route();
 </script>
 </body>
 </html>
