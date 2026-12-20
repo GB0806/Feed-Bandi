@@ -191,6 +191,7 @@ function card(i, k) {
     }
     body.append(p);
   }
+  if (s.mepa && i.sintesi) body.append(el("p", "why", "Analisi: " + i.sintesi));
   if (i.perche) body.append(el("p", "why", i.perche));
   const tc = el("div", "chips");
   tc.append(...(i.termini || []).map(x => chip(x, "term")), ...(i.cpv || []).map(c => chip("CPV " + c, "term cpv" + ((i.cpv_match || []).includes(c) ? " on" : ""))));
