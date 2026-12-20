@@ -105,6 +105,11 @@ sezioni:
     dedup: true                 # stessa procedura da fonti diverse = un solo risultato (CIG o titolo+ente)
     ruoli: {}
     analysis: {min_rilevanza: 1, profile: "-"}
+    # Termine generico: conta come UN criterio solo quando non ne è stato trovato nessun altro (così "Formazione professionale"
+    # resta 1 criterio e non 2). Un risultato solo generico è "correlato", non "diretto".
+    generico:
+      etichetta: "Formazione (termine generico)"
+      varianti: [formazione, formativo, formativa, formativi, formative]
     # Codici CPV verificati su documenti di gara e avvisi ufficiali (descrizioni quelle della nomenclatura CPV).
     # Non aggiungere codici senza averne verificato la descrizione ufficiale.
     cpv:
@@ -124,14 +129,14 @@ sezioni:
         tipo: diretta
         peso: 1
         termini:
-          - ["Servizi di formazione", "corsi di formazione", "attività di formazione", "attività formative"]
+          - ["Servizi di formazione", "servizio di formazione", "corsi di formazione", "corso di formazione", "attività di formazione", "attività formative", "attività formativa", "percorsi formativi", "percorso formativo", "percorsi di formazione", "percorso di formazione"]
           - ["Formazione professionale"]
           - ["Formazione aziendale"]
           - ["Formazione continua"]
           - ["Formazione obbligatoria"]
           - ["Formazione finanziata"]
-          - ["Formazione del personale"]
-          - ["Formazione dipendenti pubblici", "formazione dei dipendenti pubblici"]
+          - ["Formazione del personale", "formazione per il personale", "formazione al personale", "formazione di personale"]
+          - ["Formazione dipendenti pubblici", "formazione dei dipendenti pubblici", "formazione per i dipendenti pubblici", "formazione ai dipendenti pubblici"]
           - ["Formazione manageriale"]
           - ["Formazione specialistica"]
           - ["Formazione tecnica"]
@@ -146,13 +151,13 @@ sezioni:
           - ["E-learning", "elearning", "e learning", "FAD", "formazione a distanza"]
           - ["Didattica"]
           - ["Docenza"]
-          - ["Servizi formativi"]
+          - ["Servizi formativi", "servizio formativo"]
           - ["Progettazione formativa"]
       - gruppo: Sicurezza sul lavoro
         tipo: diretta
         peso: 1
         termini:
-          - ["Formazione sicurezza", "formazione in materia di sicurezza", "formazione sulla sicurezza"]
+          - ["Formazione sicurezza", "formazione in materia di sicurezza", "formazione sulla sicurezza", "corso sulla sicurezza", "corsi sulla sicurezza", "corsi di sicurezza", "corso di sicurezza"]
           - ["D.Lgs. 81/2008", "81/2008", "d.lgs 81/08", "testo unico sicurezza"]
           - ["Formazione lavoratori", "formazione dei lavoratori", "formazione per i lavoratori", "formazione per lavoratori"]
           - ["Formazione preposti", "formazione dei preposti", "formazione per preposti", "formazione per i preposti"]
@@ -169,9 +174,9 @@ sezioni:
         tipo: correlata
         peso: 1
         termini:
-          - ["Progettazione corsi"]
-          - ["Organizzazione corsi"]
-          - ["Gestione attività formative"]
+          - ["Progettazione corsi", "progettazione di corsi", "progettazione dei corsi"]
+          - ["Organizzazione corsi", "organizzazione di corsi", "organizzazione dei corsi"]
+          - ["Gestione attività formative", "gestione delle attività formative"]
           - ["Servizi di formazione e consulenza"]
           - ["Analisi dei fabbisogni formativi", "fabbisogni formativi"]
           - ["Valutazione delle competenze"]
