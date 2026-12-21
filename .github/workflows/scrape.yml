@@ -1,4 +1,5 @@
-# Va salvato come .github/workflows/scrape.yml nella RADICE del repository (il progetto sta in bandi/)
+# Va salvato come .github/workflows/scrape.yml nella RADICE del repository.
+# Trova da solo la cartella del progetto (quella che contiene scraper/run.py), qualunque nome abbia.
 name: scrape
 on:
   schedule: [{cron: "0 5,17 * * *"}]     # due volte al giorno (05:00 e 17:00 UTC)
@@ -10,41 +11,62 @@ on:
         default: false
 permissions:
   contents: write
-  id-token: write                        # richiesto dall'azione di Claude Code
+  id-token: write                        # richiesto dall'azione di Claude Code (usata solo se l'analisi è attiva)
   issues: write
   pull-requests: write
 concurrency: scrape
-defaults:
-  run:
-    working-directory: bandi
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      - name: Individua la cartella del progetto
+        run: |
+          trovati=$(find . -path '*/scraper/run.py' -not -path './.git/*')
+          f=$(echo "$trovati" | head -n 1)
+          if [ -z "$f" ]; then
+            echo "::error::Non trovo scraper/run.py nel repository: controlla che la cartella 'scraper' sia stata caricata"
+            exit 1
+          fi
+          if [ "$(echo "$trovati" | wc -l)" -gt 1 ]; then
+            echo "::error::Ci sono più cartelle di progetto, non so quale usare:"
+            echo "$trovati" | while read -r p; do echo "::error::  $p"; done
+            echo "::error::Lascia una sola cartella con scraper/run.py (elimina quella vecchia, dopo aver copiato la sua cartella data se ti serve)"
+            exit 1
+          fi
+          d=$(dirname "$(dirname "$f")")
+          if [ ! -f "$d/requirements.txt" ]; then
+            echo "::error::Manca requirements.txt nella cartella del progetto ($d): caricalo accanto a config.yaml"
+            exit 1
+          fi
+          echo "Cartella del progetto: $d"
+          echo "DIR=$d" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
-          cache-dependency-path: bandi/requirements.txt
       - run: pip install -r requirements.txt
+        working-directory: ${{ env.DIR }}
       - name: Browser per il MEPA (pagine caricate via JavaScript)
         run: python -m playwright install --with-deps chromium
+        working-directory: ${{ env.DIR }}
       - id: raccogli
         run: python scraper/run.py raccogli
+        working-directory: ${{ env.DIR }}
       - name: Analisi con Claude (facoltativa, spenta di default)
         # si attiva con la variabile del repository ANALISI_CLAUDE = true, oppure spuntando la casella in un avvio manuale
         if: steps.raccogli.outputs.n != '0' && (inputs.analisi_claude == true || vars.ANALISI_CLAUDE == 'true')
-        continue-on-error: true          # se fallisce, si tengono comunque gli estratti
+        continue-on-error: true          # se fallisce, si tengono comunque i dati raccolti
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          prompt: "Esegui le istruzioni contenute nel file bandi/analisi.md"
+          prompt: "Esegui le istruzioni contenute nel file ${{ env.DIR }}/analisi.md (i percorsi indicati lì sono relativi alla cartella che lo contiene)"
           claude_args: '--allowedTools "Read,Write" --max-turns 10 --model sonnet'
       - run: python scraper/run.py unisci
+        working-directory: ${{ env.DIR }}
       - run: |
           git config user.name "bandi-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data
           git diff --staged --quiet || (git commit -m "Aggiorna dati" && git pull --rebase && git push)
+        working-directory: ${{ env.DIR }}
