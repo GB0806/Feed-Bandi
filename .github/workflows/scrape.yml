@@ -45,7 +45,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
+      - name: Installa i pacchetti
+        # playwright e ijson sono indicati anche qui, così il workflow funziona anche con un requirements.txt vecchio
+        run: pip install -r requirements.txt playwright ijson
         working-directory: ${{ env.DIR }}
       - name: Browser per il MEPA (pagine caricate via JavaScript)
         run: python -m playwright install --with-deps chromium
