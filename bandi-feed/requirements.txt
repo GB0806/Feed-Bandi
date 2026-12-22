@@ -2,4 +2,5 @@ requests
 beautifulsoup4
 pypdf
 pyyaml
-anthropic
+ijson
+playwright
