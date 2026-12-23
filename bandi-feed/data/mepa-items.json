@@ -1,1 +1,75 @@
-[]
+[
+ {
+  "id": "mepa:RDO Aperte:7058649",
+  "source": "MEPA · Acquisti in Rete PA",
+  "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "found": "2026-12-22",
+  "title": "Incarico professionale di Direttore Tecnico, RSPP, RUP, DL, DEC e supporto tecnico-amministrativo della Ghelas Multiservizi S.p.A., per la durata di mesi dodici.",
+  "testo": "Servizi per il Funzionamento delle P.A. Ente committente: GHELAS MULTISERVIZI SPA.",
+  "snippet": "Servizi per il Funzionamento delle P.A. Ente committente: GHELAS MULTISERVIZI SPA.",
+  "termini": [
+   "RSPP"
+  ],
+  "full": true,
+  "scadenza": "2026-12-29",
+  "senza_data": false,
+  "cpv": [],
+  "cpv_match": [],
+  "pertinenza": "diretta",
+  "fonte_tipo": "MEPA",
+  "ente": "GHELAS MULTISERVIZI SPA",
+  "stazione": null,
+  "importo": 24960.0,
+  "tipo": "RDO Aperte",
+  "numero": "7058649",
+  "cig": null,
+  "regione": null,
+  "tema": null,
+  "fonti": [
+   {
+    "nome": "MEPA · Acquisti in Rete PA",
+    "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO"
+   }
+  ],
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": []
+ },
+ {
+  "id": "mepa:RDO aperta:7058649",
+  "source": "MEPA · Acquisti in Rete PA",
+  "url": "https://www.acquistinretepa.it/opencms/opencms/scheda_altri_bandi.html?idBando=54a2fb4a3919a1d8",
+  "found": "2026-12-22",
+  "title": "Incarico professionale di Direttore Tecnico, RSPP, RUP, DL, DEC e supp...",
+  "testo": "Servizi per il Funzionamento delle P.A. Ente committente: GHELAS MULTISERVIZI SPA.",
+  "snippet": "Servizi per il Funzionamento delle P.A. Ente committente: GHELAS MULTISERVIZI SPA.",
+  "termini": [
+   "RSPP"
+  ],
+  "full": true,
+  "scadenza": "2026-12-29",
+  "senza_data": false,
+  "cpv": [],
+  "cpv_match": [],
+  "pertinenza": "diretta",
+  "fonte_tipo": "MEPA",
+  "ente": "GHELAS MULTISERVIZI SPA",
+  "stazione": null,
+  "importo": 24960.0,
+  "tipo": "RDO aperta",
+  "numero": "7058649",
+  "regione": null,
+  "tema": null,
+  "fonti": [
+   {
+    "nome": "MEPA · Acquisti in Rete PA",
+    "url": "https://www.acquistinretepa.it/opencms/opencms/scheda_altri_bandi.html?idBando=54a2fb4a3919a1d8"
+   }
+  ],
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": []
+ }
+]
