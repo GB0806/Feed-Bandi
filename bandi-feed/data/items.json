@@ -1,5 +1,35 @@
 [
  {
+  "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-concessione-contributi-al-rafforzamento-comunita-energetiche-rinnovabili-esistenti",
+  "source": "Regione Piemonte · Bandi",
+  "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-concessione-contributi-al-rafforzamento-comunita-energetiche-rinnovabili-esistenti",
+  "found": "2026-12-23",
+  "title": "Avviso pubblico per la concessione di contributi al rafforzamento delle Comunità Energetiche Rinnovabili esistenti",
+  "testo": "Il Bando, adottato in attuazione della legge regionale n. 22 del 17 dicembre 2025 , “Promozione e sostegno delle comunità energetiche rinnovabili e dell'autoconsumo collettivo di energie rinnovabili” e delle relative disposizioni attuative approvate con Deliberazione della Giunta regionale n. 11-3133 del 5 ottobre 2026, è rivolto alle Comunità Energetiche Rinnovabili (CER) già costituite e operative sul territorio della Regione Piemonte e si articola su 3 linee di finanziamento : Ciascuna CER può presentare domanda su una o più Linee, purché possieda i requisiti specifici di ciascuna e nel rispetto del divieto di doppio finanziamento. CER esistenti , ossia i soggetti che, alla data di presentazione della domanda, possiedono cumulativamente i seguenti requisiti: a. essere costituiti al momento della presentazione della domanda come comunità energetica rinnovabile ai sensi dell'articolo 31 del D.Lgs. 199/2021 e del Decreto CACER, in forma di soggetto giuridico con statuto conforme alla normativa vigente; b. avere sede legale nel territorio della Regione Piemonte e una configurazione ricadente nel territorio regionale; c. essere operativi, ossia avere una configurazione attiva presso il GSE all’interno del territorio della regione Piemonte con relativo codice di configurazione accettata (CRIN); d. essere iscritti o impegnarsi a iscriversi al Registro regionale delle CER di cui all'articolo 6 della L.R. 22/2025 e al Capitolo 5 delle disposizioni attuative della legge regionale n.",
+  "snippet": "Avviso pubblico per la concessione di contributi al rafforzamento delle Comunità Energetiche Rinnovabili esistenti. Il Bando, adottato in attuazione della legge regionale n. 22 del 17 dicembre 2025, “Promozione e sostegno delle comunità energetiche rinnovabili e dell'autoconsumo collettivo di energi",
+  "termini": [
+   "Avvisi pubblici formazione"
+  ],
+  "full": true,
+  "scadenza": "2027-04-16",
+  "senza_data": false,
+  "regione": "Piemonte",
+  "tema": "FSE+",
+  "fonte_tipo": null,
+  "fonti": [
+   {
+    "nome": "Regione Piemonte · Bandi",
+    "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/avviso-pubblico-concessione-contributi-al-rafforzamento-comunita-energetiche-rinnovabili-esistenti"
+   }
+  ],
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": [
+   "ente"
+  ]
+ },
+ {
   "id": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-intervento-srg071-cooperazione-sistemi-cibo-filiere-mercati-locali",
   "source": "Regione Piemonte · Bandi",
   "url": "https://bandi.regione.piemonte.it/contributi-finanziamenti/csr-2023-2027-intervento-srg071-cooperazione-sistemi-cibo-filiere-mercati-locali",
@@ -5507,26 +5537,6 @@
   "priorita": "bassa",
   "criteri": 1,
   "ruoli": [],
-  "scadenza": null
- },
- {
-  "id": "https://fse.regione.campania.it/fse-campania-madre/fse-in-campania/",
-  "source": "Regione Campania · FSE+",
-  "url": "https://fse.regione.campania.it/fse-campania-madre/fse-in-campania/",
-  "found": "2026-06-22",
-  "title": "PR Campania FSE+ 2021-2027",
-  "snippet": "colare attenzione ai soggetti in condizioni di svantaggio), prevede l’attuazione di interventi finalizzati a migliorare l’accesso all’occupazione, promuovere l’adattamento di lavoratori e imprese ai cambiamenti, sostenere e qualificare il processo di trasformazione in atto nei sistemi di Istruzione-Formazione-Lavoro, così da favorire l’incontro tra domanda ed offerta di lavoro, aumentare le opportunità di impiego e reimpiego, sostenere la crescita del tessuto produttivo locale. Al contempo, gli interventi si pongono l’obiettivo di contribuire allo sviluppo sostenibile, alla transizione green e digitale,",
-  "regione": "Campania",
-  "tema": "FSE+",
-  "termini": [
-   "FSE+"
-  ],
-  "punteggio": 1,
-  "priorita": "bassa",
-  "criteri": 1,
-  "ruoli": [
-   "progettista"
-  ],
   "scadenza": null
  }
 ]
