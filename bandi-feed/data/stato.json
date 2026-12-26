@@ -3,59 +3,59 @@
   "BURC Campania": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:49 UTC"
+   "quando": "2026-12-26 11:21 UTC"
   },
   "Invitalia": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:49 UTC"
+   "quando": "2026-12-26 11:21 UTC"
   },
   "Ministero del Lavoro": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:49 UTC"
+   "quando": "2026-12-26 11:21 UTC"
   },
   "Regione Campania · Lavoro e GOL": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:49 UTC"
+   "quando": "2026-12-26 11:21 UTC"
   },
   "Regione Campania · FSE+": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:49 UTC"
+   "quando": "2026-12-26 11:21 UTC"
   },
   "Regione Lazio · Formazione": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:49 UTC"
+   "quando": "2026-12-26 11:21 UTC"
   },
   "Regione Lombardia · Formazione e lavoro": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:49 UTC"
+   "quando": "2026-12-26 11:22 UTC"
   },
   "Regione Piemonte · Programma GOL": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:51 UTC"
+   "quando": "2026-12-26 11:23 UTC"
   },
   "Regione Piemonte · Bandi": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-25 21:51 UTC"
+   "quando": "2026-12-26 11:23 UTC"
   }
  },
  "mepa": {
   "MEPA · Acquisti in Rete PA": {
    "ok": false,
    "msg": "RuntimeError: le pagine non si sono caricate nel browser (sito che blocca i robot o struttura cambiata): nessun dato MEPA disponibile",
-   "quando": "2026-12-25 21:59 UTC"
+   "quando": "2026-12-26 11:38 UTC"
   },
   "ANAC · Open Data (OCDS)": {
    "ok": false,
    "msg": "RuntimeError: 12.json: 403 Client Error: Forbidden for url: https://dati.anticorruzione.it/opendata/download/data; 11.json: 403 Client Error: Forbidden for url: https://dati.anticorruzione.it/opendata/download/data",
-   "quando": "2026-12-25 21:59 UTC"
+   "quando": "2026-12-26 11:38 UTC"
   }
  }
 }
