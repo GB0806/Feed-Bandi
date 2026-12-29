@@ -1,5 +1,78 @@
 [
  {
+  "id": "mepa:RDO Aperte:7069692",
+  "source": "MEPA · Acquisti in Rete PA",
+  "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "found": "2026-12-28",
+  "title": "Fornitura, consegna, installazione, collaudo e formazione del personale per n. 1 Sistema di Stimolazione Magnetica Transcranica Profonda (Deep TMS)",
+  "testo": "Ente committente: AZIENDA SANITARIA PROVINCIALE DI CROTONE.",
+  "snippet": "Ente committente: AZIENDA SANITARIA PROVINCIALE DI CROTONE.",
+  "termini": [
+   "Formazione del personale"
+  ],
+  "full": true,
+  "scadenza": "2027-01-08",
+  "senza_data": false,
+  "cpv": [],
+  "cpv_match": [],
+  "pertinenza": "diretta",
+  "fonte_tipo": "MEPA",
+  "ente": "AZIENDA SANITARIA PROVINCIALE DI CROTONE",
+  "stazione": null,
+  "importo": 139000.0,
+  "tipo": "RDO Aperte",
+  "numero": "7069692",
+  "cig": null,
+  "regione": null,
+  "tema": null,
+  "fonti": [
+   {
+    "nome": "MEPA · Acquisti in Rete PA",
+    "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO"
+   }
+  ],
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": []
+ },
+ {
+  "id": "mepa:RDO aperta:7069692",
+  "source": "MEPA · Acquisti in Rete PA",
+  "url": "https://www.acquistinretepa.it/opencms/opencms/scheda_altri_bandi.html?idBando=d331c9ce47825989",
+  "found": "2026-12-28",
+  "title": "Fornitura, consegna, installazione, collaudo e formazione del personal...",
+  "testo": "Ente committente: AZIENDA SANITARIA PROVINCIALE DI CROTONE.",
+  "snippet": "Ente committente: AZIENDA SANITARIA PROVINCIALE DI CROTONE.",
+  "termini": [
+   "Formazione (termine generico)"
+  ],
+  "full": true,
+  "scadenza": "2027-01-08",
+  "senza_data": false,
+  "cpv": [],
+  "cpv_match": [],
+  "pertinenza": "correlata",
+  "fonte_tipo": "MEPA",
+  "ente": "AZIENDA SANITARIA PROVINCIALE DI CROTONE",
+  "stazione": null,
+  "importo": 139000.0,
+  "tipo": "RDO aperta",
+  "numero": "7069692",
+  "regione": null,
+  "tema": null,
+  "fonti": [
+   {
+    "nome": "MEPA · Acquisti in Rete PA",
+    "url": "https://www.acquistinretepa.it/opencms/opencms/scheda_altri_bandi.html?idBando=d331c9ce47825989"
+   }
+  ],
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": []
+ },
+ {
   "id": "mepa:RDO Aperte:7066441",
   "source": "MEPA · Acquisti in Rete PA",
   "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
