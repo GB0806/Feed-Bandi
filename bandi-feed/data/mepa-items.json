@@ -1,5 +1,42 @@
 [
  {
+  "id": "mepa:RDO Aperte:7066441",
+  "source": "MEPA · Acquisti in Rete PA",
+  "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
+  "found": "2026-12-27",
+  "title": "Procedura aperta sottosoglia mediante RdO aperta sul MEPA di Consip, ai sensi dell’art. 71 del D.Lgs. 36/2023 per l’affidamento del servizio di supporto alla gestione economica del personale, formazio",
+  "testo": "Servizi per il Funzionamento delle P.A. Ente committente: COMUNE DI AGRIGENTO.",
+  "snippet": "Servizi per il Funzionamento delle P.A. Ente committente: COMUNE DI AGRIGENTO.",
+  "termini": [
+   "Formazione specialistica"
+  ],
+  "full": true,
+  "scadenza": "2027-02-04",
+  "senza_data": false,
+  "cpv": [],
+  "cpv_match": [],
+  "pertinenza": "diretta",
+  "fonte_tipo": "MEPA",
+  "ente": "COMUNE DI AGRIGENTO",
+  "stazione": null,
+  "importo": 55632.0,
+  "tipo": "RDO Aperte",
+  "numero": "7066441",
+  "cig": null,
+  "regione": null,
+  "tema": null,
+  "fonti": [
+   {
+    "nome": "MEPA · Acquisti in Rete PA",
+    "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO"
+   }
+  ],
+  "criteri": 1,
+  "punteggio": 1,
+  "priorita": "bassa",
+  "ruoli": []
+ },
+ {
   "id": "mepa:RDO Aperte:7058649",
   "source": "MEPA · Acquisti in Rete PA",
   "url": "https://www.acquistinretepa.it/opencms/opencms/vetrina_bandi.html?filter=RDO",
