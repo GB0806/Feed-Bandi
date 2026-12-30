@@ -3,59 +3,59 @@
   "BURC Campania": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:26 UTC"
   },
   "Invitalia": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:26 UTC"
   },
   "Ministero del Lavoro": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:26 UTC"
   },
   "Regione Campania · Lavoro e GOL": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:26 UTC"
   },
   "Regione Campania · FSE+": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:26 UTC"
   },
   "Regione Lazio · Formazione": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:26 UTC"
   },
   "Regione Lombardia · Formazione e lavoro": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:27 UTC"
   },
   "Regione Piemonte · Programma GOL": {
    "ok": true,
    "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "quando": "2026-12-30 12:27 UTC"
   },
   "Regione Piemonte · Bandi": {
    "ok": true,
-   "msg": "0 candidati",
-   "quando": "2026-12-29 22:31 UTC"
+   "msg": "4 candidati",
+   "quando": "2026-12-30 12:27 UTC"
   }
  },
  "mepa": {
   "MEPA · Acquisti in Rete PA": {
    "ok": true,
-   "msg": "2 candidati",
-   "quando": "2026-12-29 22:47 UTC"
+   "msg": "0 candidati",
+   "quando": "2026-12-30 12:42 UTC"
   },
   "ANAC · Open Data (OCDS)": {
    "ok": false,
    "msg": "RuntimeError: 12.json: 403 Client Error: Forbidden for url: https://dati.anticorruzione.it/opendata/download/data; 11.json: 403 Client Error: Forbidden for url: https://dati.anticorruzione.it/opendata/download/data",
-   "quando": "2026-12-29 22:47 UTC"
+   "quando": "2026-12-30 12:42 UTC"
   }
  }
 }
